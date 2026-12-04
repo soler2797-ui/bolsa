@@ -1,7 +1,7 @@
 {
  "pares_largo_corto": {
   "nombre": "pares_largo_corto",
-  "efectivo": 49874.353391000834,
+  "efectivo": 49874.15193269898,
   "capital_inicial": 50000.0,
   "posiciones": {
    "NVDA": {
@@ -34,9 +34,9 @@
      "abierto": {
       "dir": 1,
       "fecha": "2026-11-23",
-      "dias": 2
+      "dias": 3
      },
-     "z": 1.9
+     "z": 1.92
     },
     {
      "a": "CABK.MC",
@@ -56,7 +56,7 @@
      "p": 0.021639786973224003,
      "armado": 0,
      "abierto": null,
-     "z": -0.3
+     "z": -0.83
     },
     {
      "a": "ISP.MI",
@@ -76,7 +76,7 @@
      "p": 0.004901850774607461,
      "armado": 0,
      "abierto": null,
-     "z": 0.57
+     "z": 0.25
     }
    ],
    "ultima_revision": "2026-12-01"
@@ -142,6 +142,10 @@
    [
     "2026-12-02",
     49889.24
+   ],
+   [
+    "2026-12-03",
+    49795.99
    ]
   ],
   "operaciones": [
@@ -166,7 +170,7 @@
     "grupo": "AVGO|NVDA"
    }
   ],
-  "ultima_fecha": "2026-12-02"
+  "ultima_fecha": "2026-12-03"
  },
  "pares_solo_largo": {
   "nombre": "pares_solo_largo",
@@ -195,9 +199,9 @@
      "abierto": {
       "dir": 1,
       "fecha": "2026-11-23",
-      "dias": 2
+      "dias": 3
      },
-     "z": 1.9
+     "z": 1.92
     },
     {
      "a": "CABK.MC",
@@ -217,7 +221,7 @@
      "p": 0.021639786973224003,
      "armado": 0,
      "abierto": null,
-     "z": -0.3
+     "z": -0.83
     },
     {
      "a": "ISP.MI",
@@ -237,7 +241,7 @@
      "p": 0.004901850774607461,
      "armado": 0,
      "abierto": null,
-     "z": 0.57
+     "z": 0.25
     }
    ],
    "ultima_revision": "2026-12-01"
@@ -303,6 +307,10 @@
    [
     "2026-12-02",
     50154.35
+   ],
+   [
+    "2026-12-03",
+    50122.83
    ]
   ],
   "operaciones": [
@@ -317,7 +325,7 @@
     "grupo": "AVGO|NVDA"
    }
   ],
-  "ultima_fecha": "2026-12-02"
+  "ultima_fecha": "2026-12-03"
  },
  "pequenas_azar": {
   "nombre": "pequenas_azar",
@@ -340,8 +348,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 4.284810865657037,
-    "stop": 3.4278486925256297,
+    "maximo": 4.426183817112249,
+    "stop": 3.5409470536897993,
     "fase": 1
    },
    "SVV": {
@@ -360,8 +368,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 7.864428203447731,
-    "stop": 6.291542562758185,
+    "maximo": 7.912133353062113,
+    "stop": 6.32970668244969,
     "fase": 1
    },
    "RSGNZ.XC": {
@@ -494,6 +502,10 @@
    [
     "2026-12-02",
     9178.7
+   ],
+   [
+    "2026-12-03",
+    9170.85
    ]
   ],
   "operaciones": [
@@ -693,11 +705,11 @@
     "motivo": "pequeña al azar"
    }
   ],
-  "ultima_fecha": "2026-12-02"
+  "ultima_fecha": "2026-12-03"
  },
  "maximo_52s": {
   "nombre": "maximo_52s",
-  "efectivo": 6228.836410948577,
+  "efectivo": 4218.760180616986,
   "capital_inicial": 10000.0,
   "posiciones": {
    "MEDZ.XC": {
@@ -726,8 +738,8 @@
     "fecha_entrada": "2026-12-02",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 118.78735058067663,
-    "stop": 95.02988046454131,
+    "maximo": 119.05981044896946,
+    "stop": 95.24784835917558,
     "fase": 1
    },
    "LSEG.L": {
@@ -739,22 +751,29 @@
     "maximo": 126.58076521434953,
     "stop": 101.26461217147963,
     "fase": 1
+   },
+   "SGR-U.TO": {
+    "acciones": 85,
+    "precio_entrada": 11.803649105927933,
+    "fecha_entrada": "2026-12-03",
+    "comision_entrada": 2.0,
+    "dividendos": 0.0,
+    "maximo": 11.803649105927933,
+    "stop": 9.442919284742347,
+    "fase": 1
+   },
+   "VSTS": {
+    "acciones": 67,
+    "precio_entrada": 14.966657557130096,
+    "fecha_entrada": "2026-12-03",
+    "comision_entrada": 2.0,
+    "dividendos": 0.0,
+    "maximo": 14.966657557130096,
+    "stop": 11.973326045704077,
+    "fase": 1
    }
   },
-  "pendientes": [
-   {
-    "accion": "comprar",
-    "ticker": "SGR-U.TO",
-    "importe": 1008.2874433775756,
-    "motivo": "máximo 52 semanas, volumen x10.4"
-   },
-   {
-    "accion": "comprar",
-    "ticker": "VSTS",
-    "importe": 1008.2874433775756,
-    "motivo": "máximo 52 semanas, volumen x2.7"
-   }
-  ],
+  "pendientes": [],
   "extra": {},
   "vendidas": {},
   "historial": [
@@ -817,6 +836,10 @@
    [
     "2026-12-02",
     10082.87
+   ],
+   [
+    "2026-12-03",
+    10059.12
    ]
   ],
   "operaciones": [
@@ -855,9 +878,27 @@
     "precio": 126.5808,
     "comision": 2.0,
     "motivo": "máximo 52 semanas, volumen x1.6"
+   },
+   {
+    "fecha": "2026-12-03",
+    "tipo": "compra",
+    "ticker": "SGR-U.TO",
+    "acciones": 85,
+    "precio": 11.8036,
+    "comision": 2.0,
+    "motivo": "máximo 52 semanas, volumen x10.4"
+   },
+   {
+    "fecha": "2026-12-03",
+    "tipo": "compra",
+    "ticker": "VSTS",
+    "acciones": 67,
+    "precio": 14.9667,
+    "comision": 2.0,
+    "motivo": "máximo 52 semanas, volumen x2.7"
    }
   ],
-  "ultima_fecha": "2026-12-02"
+  "ultima_fecha": "2026-12-03"
  },
  "momentum": {
   "nombre": "momentum",
@@ -870,8 +911,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 55.71686640510121,
-    "stop": 44.57349312408097,
+    "maximo": 58.15141544829363,
+    "stop": 46.52113235863491,
     "fase": 1
    },
    "AMD": {
@@ -900,8 +941,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 269.02548381106965,
-    "stop": 215.22038704885574,
+    "maximo": 271.6960267103631,
+    "stop": 217.35682136829053,
     "fase": 1
    },
    "SU.TO": {
@@ -1030,6 +1071,10 @@
    [
     "2026-12-02",
     9769.49
+   ],
+   [
+    "2026-12-03",
+    9965.21
    ]
   ],
   "operaciones": [
@@ -1145,7 +1190,7 @@
     "motivo": "momentum 12-1: +77 %"
    }
   ],
-  "ultima_fecha": "2026-12-02"
+  "ultima_fecha": "2026-12-03"
  },
  "tendencia_200": {
   "nombre": "tendencia_200",
@@ -1228,8 +1273,8 @@
     "fecha_entrada": "2026-11-19",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 121.59441208847424,
-    "stop": 97.2755296707794,
+    "maximo": 126.52535320935105,
+    "stop": 101.22028256748085,
     "fase": 1
    },
    "6501.T": {
@@ -1238,8 +1283,8 @@
     "fecha_entrada": "2026-11-20",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 31.776687688648252,
-    "stop": 25.421350150918602,
+    "maximo": 33.12106260310037,
+    "stop": 26.496850082480297,
     "fase": 1
    },
    "CM.TO": {
@@ -1248,8 +1293,8 @@
     "fecha_entrada": "2026-11-30",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 96.75025220220178,
-    "stop": 77.40020176176142,
+    "maximo": 100.72646060911235,
+    "stop": 80.58116848728989,
     "fase": 1
    }
   },
@@ -1316,6 +1361,10 @@
    [
     "2026-12-02",
     10155.09
+   ],
+   [
+    "2026-12-03",
+    10309.08
    ]
   ],
   "operaciones": [
@@ -1410,14 +1459,21 @@
     "motivo": "cruza media 200"
    }
   ],
-  "ultima_fecha": "2026-12-02"
+  "ultima_fecha": "2026-12-03"
  },
  "rebote": {
   "nombre": "rebote",
   "efectivo": 10000.0,
   "capital_inicial": 10000.0,
   "posiciones": {},
-  "pendientes": [],
+  "pendientes": [
+   {
+    "accion": "comprar",
+    "ticker": "NKE",
+    "importe": 1000.0,
+    "motivo": "rebote, caída 78 % desde máximo 5 años"
+   }
+  ],
   "extra": {},
   "vendidas": {},
   "historial": [
@@ -1480,10 +1536,14 @@
    [
     "2026-12-02",
     10000.0
+   ],
+   [
+    "2026-12-03",
+    10000.0
    ]
   ],
   "operaciones": [],
-  "ultima_fecha": "2026-12-02"
+  "ultima_fecha": "2026-12-03"
  },
  "baja_volatilidad": {
   "nombre": "baja_volatilidad",
@@ -1536,8 +1596,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 120.9286213491956,
-    "stop": 96.74289707935648,
+    "maximo": 121.12573117222587,
+    "stop": 96.9005849377807,
     "fase": 1
    },
    "BNS.TO": {
@@ -1556,8 +1616,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 44.75820636040337,
-    "stop": 35.8065650883227,
+    "maximo": 44.81916433676182,
+    "stop": 35.85533146940946,
     "fase": 1
    },
    "SO": {
@@ -1566,8 +1626,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 88.30893034013683,
-    "stop": 70.64714427210946,
+    "maximo": 88.66569239330245,
+    "stop": 70.93255391464196,
     "fase": 1
    },
    "KO": {
@@ -1654,6 +1714,10 @@
    [
     "2026-12-02",
     9798.01
+   ],
+   [
+    "2026-12-03",
+    9777.75
    ]
   ],
   "operaciones": [
@@ -1748,11 +1812,11 @@
     "motivo": "volatilidad 20 % anual"
    }
   ],
-  "ultima_fecha": "2026-12-02"
+  "ultima_fecha": "2026-12-03"
  },
  "azar_grandes": {
   "nombre": "azar_grandes",
-  "efectivo": 382.21351522775205,
+  "efectivo": 404.9228019607627,
   "capital_inicial": 10000.0,
   "posiciones": {
    "AEM.TO": {
@@ -1761,8 +1825,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 160.3900263779579,
-    "stop": 128.31202110236632,
+    "maximo": 165.53798209060196,
+    "stop": 132.43038567248158,
     "fase": 1
    },
    "SSE.L": {
@@ -1790,7 +1854,7 @@
     "precio_entrada": 1.2229396593278297,
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
-    "dividendos": 0.0,
+    "dividendos": 22.709286733010636,
     "maximo": 1.2321693834714593,
     "stop": 0.9857355067771675,
     "fase": 1
@@ -1801,8 +1865,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 217.77466887319068,
-    "stop": 174.21973509855255,
+    "maximo": 219.5478717872669,
+    "stop": 175.63829742981352,
     "fase": 1
    },
    "NG.L": {
@@ -1921,6 +1985,10 @@
    [
     "2026-12-02",
     9657.55
+   ],
+   [
+    "2026-12-03",
+    9714.59
    ]
   ],
   "operaciones": [
@@ -2036,7 +2104,7 @@
     "motivo": "azar"
    }
   ],
-  "ultima_fecha": "2026-12-02"
+  "ultima_fecha": "2026-12-03"
  },
  "ref_mundo": {
   "nombre": "ref_mundo",
@@ -2114,6 +2182,10 @@
    [
     "2026-12-02",
     9919.68
+   ],
+   [
+    "2026-12-03",
+    9959.43
    ]
   ],
   "operaciones": [
@@ -2127,7 +2199,7 @@
     "motivo": "referencia"
    }
   ],
-  "ultima_fecha": "2026-12-02"
+  "ultima_fecha": "2026-12-03"
  },
  "ref_sp500": {
   "nombre": "ref_sp500",
@@ -2205,6 +2277,10 @@
    [
     "2026-12-02",
     9867.35
+   ],
+   [
+    "2026-12-03",
+    9884.1
    ]
   ],
   "operaciones": [
@@ -2218,7 +2294,7 @@
     "motivo": "referencia"
    }
   ],
-  "ultima_fecha": "2026-12-02"
+  "ultima_fecha": "2026-12-03"
  },
  "ref_mundo_sin_eeuu": {
   "nombre": "ref_mundo_sin_eeuu",
@@ -2296,6 +2372,10 @@
    [
     "2026-12-02",
     9943.88
+   ],
+   [
+    "2026-12-03",
+    9986.94
    ]
   ],
   "operaciones": [
@@ -2309,7 +2389,7 @@
     "motivo": "referencia"
    }
   ],
-  "ultima_fecha": "2026-12-02"
+  "ultima_fecha": "2026-12-03"
  },
  "ref_europa": {
   "nombre": "ref_europa",
@@ -2387,6 +2467,10 @@
    [
     "2026-12-02",
     9822.16
+   ],
+   [
+    "2026-12-03",
+    9927.16
    ]
   ],
   "operaciones": [
@@ -2400,7 +2484,7 @@
     "motivo": "referencia"
    }
   ],
-  "ultima_fecha": "2026-12-02"
+  "ultima_fecha": "2026-12-03"
  },
  "ref_bono_eeuu": {
   "nombre": "ref_bono_eeuu",
@@ -2478,6 +2562,10 @@
    [
     "2026-12-02",
     10188.26
+   ],
+   [
+    "2026-12-03",
+    10199.38
    ]
   ],
   "operaciones": [
@@ -2491,7 +2579,7 @@
     "motivo": "referencia"
    }
   ],
-  "ultima_fecha": "2026-12-02"
+  "ultima_fecha": "2026-12-03"
  },
  "ref_bono_china": {
   "nombre": "ref_bono_china",
@@ -2569,6 +2657,10 @@
    [
     "2026-12-02",
     10116.81
+   ],
+   [
+    "2026-12-03",
+    10180.08
    ]
   ],
   "operaciones": [
@@ -2582,7 +2674,7 @@
     "motivo": "referencia"
    }
   ],
-  "ultima_fecha": "2026-12-02"
+  "ultima_fecha": "2026-12-03"
  },
  "momentum_pequenas": {
   "nombre": "momentum_pequenas",
@@ -2605,8 +2697,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 24.03753131853634,
-    "stop": 19.230025054829074,
+    "maximo": 25.9220138597632,
+    "stop": 20.737611087810564,
     "fase": 1
    },
    "VSTS": {
@@ -2645,8 +2737,8 @@
     "fecha_entrada": "2026-11-30",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 2.8264265751964115,
-    "stop": 2.2611412601571295,
+    "maximo": 2.981031532069871,
+    "stop": 2.384825225655897,
     "fase": 1
    },
    "TSAT.TO": {
@@ -2665,8 +2757,8 @@
     "fecha_entrada": "2026-11-30",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 3.4553094208040553,
-    "stop": 2.7642475366432446,
+    "maximo": 3.6355625303558448,
+    "stop": 2.908450024284676,
     "fase": 1
    },
    "ECU.V": {
@@ -2685,8 +2777,8 @@
     "fecha_entrada": "2026-12-02",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 6.538673490291639,
-    "stop": 5.230938792233311,
+    "maximo": 6.768655074030192,
+    "stop": 5.414924059224154,
     "fase": 1
    }
   },
@@ -2757,6 +2849,10 @@
    [
     "2026-12-02",
     8961.75
+   ],
+   [
+    "2026-12-03",
+    9086.3
    ]
   ],
   "operaciones": [
@@ -2998,7 +3094,7 @@
     "motivo": "momentum 12-1: +77 %"
    }
   ],
-  "ultima_fecha": "2026-12-02"
+  "ultima_fecha": "2026-12-03"
  },
  "puntuacion_fija": {
   "nombre": "puntuacion_fija",
@@ -3011,8 +3107,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 55.71686640510121,
-    "stop": 44.57349312408097,
+    "maximo": 58.15141544829363,
+    "stop": 46.52113235863491,
     "fase": 1
    },
    "005930.KS": {
@@ -3061,8 +3157,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 269.02548381106965,
-    "stop": 215.22038704885574,
+    "maximo": 271.6960267103631,
+    "stop": 217.35682136829053,
     "fase": 1
    },
    "AAL.L": {
@@ -3081,8 +3177,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 93.42014982084252,
-    "stop": 74.73611985667402,
+    "maximo": 100.57077527286286,
+    "stop": 80.4566202182903,
     "fase": 1
    },
    "2330.TW": {
@@ -3091,8 +3187,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 64.65486751175138,
-    "stop": 51.72389400940111,
+    "maximo": 64.76974454482873,
+    "stop": 51.81579563586298,
     "fase": 1
    },
    "CPG.L": {
@@ -3167,6 +3263,10 @@
    [
     "2026-12-02",
     9702.55
+   ],
+   [
+    "2026-12-03",
+    10033.84
    ]
   ],
   "operaciones": [
@@ -3282,7 +3382,7 @@
     "motivo": "puntuación 0.82, tamaño x1.00"
    }
   ],
-  "ultima_fecha": "2026-12-02"
+  "ultima_fecha": "2026-12-03"
  },
  "puntuacion_tamano": {
   "nombre": "puntuacion_tamano",
@@ -3295,8 +3395,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 55.71686640510121,
-    "stop": 44.57349312408097,
+    "maximo": 58.15141544829363,
+    "stop": 46.52113235863491,
     "fase": 1
    },
    "005930.KS": {
@@ -3345,8 +3445,8 @@
     "fecha_entrada": "2026-11-30",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 263.0378524985189,
-    "stop": 210.4302819988151,
+    "maximo": 271.6960267103631,
+    "stop": 217.35682136829053,
     "fase": 1
    }
   },
@@ -3411,6 +3511,10 @@
    [
     "2026-12-02",
     9513.01
+   ],
+   [
+    "2026-12-03",
+    9916.69
    ]
   ],
   "operaciones": [
@@ -3490,7 +3594,7 @@
     "motivo": "puntuación 0.91, tamaño x1.74"
    }
   ],
-  "ultima_fecha": "2026-12-02"
+  "ultima_fecha": "2026-12-03"
  },
  "kronos_prevision": {
   "nombre": "kronos_prevision",
@@ -3543,8 +3647,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 159.23051010534272,
-    "stop": 127.38440808427418,
+    "maximo": 160.05933056558789,
+    "stop": 128.0474644524703,
     "fase": 1
    },
    "CAT": {
@@ -3553,8 +3657,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 539.8181308382076,
-    "stop": 431.8545046705661,
+    "maximo": 549.7088274047693,
+    "stop": 439.76706192381545,
     "fase": 1
    },
    "8035.T": {
@@ -3573,8 +3677,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 160.3900263779579,
-    "stop": 128.31202110236632,
+    "maximo": 165.53798209060196,
+    "stop": 132.43038567248158,
     "fase": 1
    },
    "ABX.TO": {
@@ -3583,8 +3687,8 @@
     "fecha_entrada": "2026-11-30",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 33.36860999931536,
-    "stop": 26.69488799945229,
+    "maximo": 34.288343734117134,
+    "stop": 27.43067498729371,
     "fase": 1
    },
    "0700.HK": {
@@ -3660,6 +3764,10 @@
    [
     "2026-12-02",
     9422.49
+   ],
+   [
+    "2026-12-03",
+    9626.96
    ]
   ],
   "operaciones": [
@@ -3796,7 +3904,7 @@
     "motivo": "Kronos prevé +10.7 % en 10 sesiones"
    }
   ],
-  "ultima_fecha": "2026-12-02"
+  "ultima_fecha": "2026-12-03"
  },
  "pequenas_azar_kronos": {
   "nombre": "pequenas_azar_kronos",
@@ -3819,8 +3927,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 4.284810865657037,
-    "stop": 3.4278486925256297,
+    "maximo": 4.426183817112249,
+    "stop": 3.5409470536897993,
     "fase": 1
    },
    "SVV": {
@@ -3839,8 +3947,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 7.864428203447731,
-    "stop": 6.291542562758185,
+    "maximo": 7.912133353062113,
+    "stop": 6.32970668244969,
     "fase": 1
    },
    "RSGNZ.XC": {
@@ -3969,6 +4077,10 @@
    [
     "2026-12-02",
     9178.7
+   ],
+   [
+    "2026-12-03",
+    9170.85
    ]
   ],
   "operaciones": [
@@ -4168,7 +4280,7 @@
     "motivo": "pequeña al azar"
    }
   ],
-  "ultima_fecha": "2026-12-02"
+  "ultima_fecha": "2026-12-03"
  },
  "momentum_pequenas_kronos": {
   "nombre": "momentum_pequenas_kronos",
@@ -4191,8 +4303,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 24.03753131853634,
-    "stop": 19.230025054829074,
+    "maximo": 25.9220138597632,
+    "stop": 20.737611087810564,
     "fase": 1
    },
    "VSTS": {
@@ -4231,8 +4343,8 @@
     "fecha_entrada": "2026-11-30",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 2.8264265751964115,
-    "stop": 2.2611412601571295,
+    "maximo": 2.981031532069871,
+    "stop": 2.384825225655897,
     "fase": 1
    },
    "TSAT.TO": {
@@ -4251,8 +4363,8 @@
     "fecha_entrada": "2026-11-30",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 3.4553094208040553,
-    "stop": 2.7642475366432446,
+    "maximo": 3.6355625303558448,
+    "stop": 2.908450024284676,
     "fase": 1
    },
    "ECU.V": {
@@ -4271,8 +4383,8 @@
     "fecha_entrada": "2026-12-02",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 6.538673490291639,
-    "stop": 5.230938792233311,
+    "maximo": 6.768655074030192,
+    "stop": 5.414924059224154,
     "fase": 1
    }
   },
@@ -4343,6 +4455,10 @@
    [
     "2026-12-02",
     8961.75
+   ],
+   [
+    "2026-12-03",
+    9086.3
    ]
   ],
   "operaciones": [
@@ -4584,11 +4700,11 @@
     "motivo": "momentum 12-1: +77 %"
    }
   ],
-  "ultima_fecha": "2026-12-02"
+  "ultima_fecha": "2026-12-03"
  },
  "maximo_52s_kronos": {
   "nombre": "maximo_52s_kronos",
-  "efectivo": 6228.836410948577,
+  "efectivo": 4218.760180616986,
   "capital_inicial": 10000.0,
   "posiciones": {
    "MEDZ.XC": {
@@ -4617,8 +4733,8 @@
     "fecha_entrada": "2026-12-02",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 118.78735058067663,
-    "stop": 95.02988046454131,
+    "maximo": 119.05981044896946,
+    "stop": 95.24784835917558,
     "fase": 1
    },
    "LSEG.L": {
@@ -4630,22 +4746,29 @@
     "maximo": 126.58076521434953,
     "stop": 101.26461217147963,
     "fase": 1
+   },
+   "SGR-U.TO": {
+    "acciones": 85,
+    "precio_entrada": 11.803649105927933,
+    "fecha_entrada": "2026-12-03",
+    "comision_entrada": 2.0,
+    "dividendos": 0.0,
+    "maximo": 11.803649105927933,
+    "stop": 9.442919284742347,
+    "fase": 1
+   },
+   "VSTS": {
+    "acciones": 67,
+    "precio_entrada": 14.966657557130096,
+    "fecha_entrada": "2026-12-03",
+    "comision_entrada": 2.0,
+    "dividendos": 0.0,
+    "maximo": 14.966657557130096,
+    "stop": 11.973326045704077,
+    "fase": 1
    }
   },
-  "pendientes": [
-   {
-    "accion": "comprar",
-    "ticker": "SGR-U.TO",
-    "importe": 1008.2874433775756,
-    "motivo": "máximo 52 semanas, volumen x10.4"
-   },
-   {
-    "accion": "comprar",
-    "ticker": "VSTS",
-    "importe": 1008.2874433775756,
-    "motivo": "máximo 52 semanas, volumen x2.7"
-   }
-  ],
+  "pendientes": [],
   "extra": {},
   "vendidas": {},
   "historial": [
@@ -4704,6 +4827,10 @@
    [
     "2026-12-02",
     10082.87
+   ],
+   [
+    "2026-12-03",
+    10059.12
    ]
   ],
   "operaciones": [
@@ -4742,9 +4869,27 @@
     "precio": 126.5808,
     "comision": 2.0,
     "motivo": "máximo 52 semanas, volumen x1.6"
+   },
+   {
+    "fecha": "2026-12-03",
+    "tipo": "compra",
+    "ticker": "SGR-U.TO",
+    "acciones": 85,
+    "precio": 11.8036,
+    "comision": 2.0,
+    "motivo": "máximo 52 semanas, volumen x10.4"
+   },
+   {
+    "fecha": "2026-12-03",
+    "tipo": "compra",
+    "ticker": "VSTS",
+    "acciones": 67,
+    "precio": 14.9667,
+    "comision": 2.0,
+    "motivo": "máximo 52 semanas, volumen x2.7"
    }
   ],
-  "ultima_fecha": "2026-12-02"
+  "ultima_fecha": "2026-12-03"
  },
  "momentum_kronos": {
   "nombre": "momentum_kronos",
@@ -4757,8 +4902,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 55.71686640510121,
-    "stop": 44.57349312408097,
+    "maximo": 58.15141544829363,
+    "stop": 46.52113235863491,
     "fase": 1
    },
    "AMD": {
@@ -4787,8 +4932,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 269.02548381106965,
-    "stop": 215.22038704885574,
+    "maximo": 271.6960267103631,
+    "stop": 217.35682136829053,
     "fase": 1
    },
    "SU.TO": {
@@ -4913,6 +5058,10 @@
    [
     "2026-12-02",
     9769.49
+   ],
+   [
+    "2026-12-03",
+    9965.21
    ]
   ],
   "operaciones": [
@@ -5028,7 +5177,7 @@
     "motivo": "momentum 12-1: +77 %"
    }
   ],
-  "ultima_fecha": "2026-12-02"
+  "ultima_fecha": "2026-12-03"
  },
  "tendencia_200_kronos": {
   "nombre": "tendencia_200_kronos",
@@ -5061,8 +5210,8 @@
     "fecha_entrada": "2026-11-19",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 121.59441208847424,
-    "stop": 97.2755296707794,
+    "maximo": 126.52535320935105,
+    "stop": 101.22028256748085,
     "fase": 1
    },
    "6501.T": {
@@ -5071,8 +5220,8 @@
     "fecha_entrada": "2026-11-20",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 31.776687688648252,
-    "stop": 25.421350150918602,
+    "maximo": 33.12106260310037,
+    "stop": 26.496850082480297,
     "fase": 1
    },
    "CM.TO": {
@@ -5081,8 +5230,8 @@
     "fecha_entrada": "2026-11-30",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 96.75025220220178,
-    "stop": 77.40020176176142,
+    "maximo": 100.72646060911235,
+    "stop": 80.58116848728989,
     "fase": 1
    },
    "FNV.TO": {
@@ -5091,8 +5240,8 @@
     "fecha_entrada": "2026-11-30",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 239.00727428537581,
-    "stop": 191.20581942830066,
+    "maximo": 242.80503202278487,
+    "stop": 194.2440256182279,
     "fase": 1
    },
    "SHOP.TO": {
@@ -5121,8 +5270,8 @@
     "fecha_entrada": "2026-11-30",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 217.59968803609192,
-    "stop": 174.07975042887355,
+    "maximo": 218.84703519762235,
+    "stop": 175.0776281580979,
     "fase": 1
    },
    "QCOM": {
@@ -5195,6 +5344,10 @@
    [
     "2026-12-02",
     10171.8
+   ],
+   [
+    "2026-12-03",
+    10361.23
    ]
   ],
   "operaciones": [
@@ -5289,14 +5442,21 @@
     "motivo": "cruza media 200"
    }
   ],
-  "ultima_fecha": "2026-12-02"
+  "ultima_fecha": "2026-12-03"
  },
  "rebote_kronos": {
   "nombre": "rebote_kronos",
   "efectivo": 10000.0,
   "capital_inicial": 10000.0,
   "posiciones": {},
-  "pendientes": [],
+  "pendientes": [
+   {
+    "accion": "comprar",
+    "ticker": "NKE",
+    "importe": 1000.0,
+    "motivo": "rebote, caída 78 % desde máximo 5 años"
+   }
+  ],
   "extra": {},
   "vendidas": {},
   "historial": [
@@ -5355,10 +5515,14 @@
    [
     "2026-12-02",
     10000.0
+   ],
+   [
+    "2026-12-03",
+    10000.0
    ]
   ],
   "operaciones": [],
-  "ultima_fecha": "2026-12-02"
+  "ultima_fecha": "2026-12-03"
  },
  "baja_volatilidad_kronos": {
   "nombre": "baja_volatilidad_kronos",
@@ -5411,8 +5575,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 120.9286213491956,
-    "stop": 96.74289707935648,
+    "maximo": 121.12573117222587,
+    "stop": 96.9005849377807,
     "fase": 1
    },
    "BNS.TO": {
@@ -5431,8 +5595,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 44.75820636040337,
-    "stop": 35.8065650883227,
+    "maximo": 44.81916433676182,
+    "stop": 35.85533146940946,
     "fase": 1
    },
    "SO": {
@@ -5441,8 +5605,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 88.30893034013683,
-    "stop": 70.64714427210946,
+    "maximo": 88.66569239330245,
+    "stop": 70.93255391464196,
     "fase": 1
    },
    "KO": {
@@ -5525,6 +5689,10 @@
    [
     "2026-12-02",
     9798.01
+   ],
+   [
+    "2026-12-03",
+    9777.75
    ]
   ],
   "operaciones": [
@@ -5619,11 +5787,11 @@
     "motivo": "volatilidad 20 % anual"
    }
   ],
-  "ultima_fecha": "2026-12-02"
+  "ultima_fecha": "2026-12-03"
  },
  "azar_grandes_kronos": {
   "nombre": "azar_grandes_kronos",
-  "efectivo": 382.21351522775205,
+  "efectivo": 404.9228019607627,
   "capital_inicial": 10000.0,
   "posiciones": {
    "AEM.TO": {
@@ -5632,8 +5800,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 160.3900263779579,
-    "stop": 128.31202110236632,
+    "maximo": 165.53798209060196,
+    "stop": 132.43038567248158,
     "fase": 1
    },
    "SSE.L": {
@@ -5661,7 +5829,7 @@
     "precio_entrada": 1.2229396593278297,
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
-    "dividendos": 0.0,
+    "dividendos": 22.709286733010636,
     "maximo": 1.2321693834714593,
     "stop": 0.9857355067771675,
     "fase": 1
@@ -5672,8 +5840,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 217.77466887319068,
-    "stop": 174.21973509855255,
+    "maximo": 219.5478717872669,
+    "stop": 175.63829742981352,
     "fase": 1
    },
    "NG.L": {
@@ -5788,6 +5956,10 @@
    [
     "2026-12-02",
     9657.55
+   ],
+   [
+    "2026-12-03",
+    9714.59
    ]
   ],
   "operaciones": [
@@ -5903,7 +6075,7 @@
     "motivo": "azar"
    }
   ],
-  "ultima_fecha": "2026-12-02"
+  "ultima_fecha": "2026-12-03"
  },
  "momentum_semaforo": {
   "nombre": "momentum_semaforo",
@@ -5916,8 +6088,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 55.71686640510121,
-    "stop": 44.57349312408097,
+    "maximo": 58.15141544829363,
+    "stop": 46.52113235863491,
     "fase": 1
    },
    "AMD": {
@@ -5946,8 +6118,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 269.02548381106965,
-    "stop": 215.22038704885574,
+    "maximo": 271.6960267103631,
+    "stop": 217.35682136829053,
     "fase": 1
    },
    "SU.TO": {
@@ -6015,13 +6187,14 @@
   "extra": {
    "semaforo": {
     "MU": {
-     "estado": "rojo",
-     "tipo": "nueva",
+     "estado": "amarillo",
+     "tipo": "rapida",
      "desde": "2026-11-20",
      "minimo": 0,
      "precio_stop": 534.4768,
      "precio_compra": 668.096,
-     "fuera": 0
+     "fuera": 0,
+     "liberada": "2026-12-03"
     }
    },
    "semaforo_ops": 12
@@ -6089,6 +6262,10 @@
    [
     "2026-12-02",
     9769.49
+   ],
+   [
+    "2026-12-03",
+    9965.21
    ]
   ],
   "operaciones": [
@@ -6204,7 +6381,7 @@
     "motivo": "momentum 12-1: +77 %"
    }
   ],
-  "ultima_fecha": "2026-12-02"
+  "ultima_fecha": "2026-12-03"
  },
  "momentum_reserva": {
   "nombre": "momentum_reserva",
@@ -6217,8 +6394,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 55.71686640510121,
-    "stop": 44.57349312408097,
+    "maximo": 58.15141544829363,
+    "stop": 46.52113235863491,
     "fase": 1
    },
    "AMD": {
@@ -6247,8 +6424,8 @@
     "fecha_entrada": "2026-11-16",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 269.02548381106965,
-    "stop": 215.22038704885574,
+    "maximo": 271.6960267103631,
+    "stop": 217.35682136829053,
     "fase": 1
    },
    "SU.TO": {
@@ -6306,13 +6483,14 @@
   "extra": {
    "semaforo": {
     "MU": {
-     "estado": "rojo",
-     "tipo": "nueva",
+     "estado": "amarillo",
+     "tipo": "rapida",
      "desde": "2026-11-20",
      "minimo": 0,
      "precio_stop": 534.4768,
      "precio_compra": 668.096,
-     "fuera": 0
+     "fuera": 0,
+     "liberada": "2026-12-03"
     }
    },
    "semaforo_ops": 11
@@ -6380,6 +6558,10 @@
    [
     "2026-12-02",
     9753.08
+   ],
+   [
+    "2026-12-03",
+    9968.06
    ]
   ],
   "operaciones": [
@@ -6486,6 +6668,6 @@
     "fecha_entrada": "2026-11-16"
    }
   ],
-  "ultima_fecha": "2026-12-02"
+  "ultima_fecha": "2026-12-03"
  }
 }
