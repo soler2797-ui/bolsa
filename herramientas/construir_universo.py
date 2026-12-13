@@ -270,6 +270,40 @@ SECTORES = [  # (palabras clave en inglés, sector) en orden de prioridad
 ]
 
 
+GRANDES_SECTORES = [  # sectores amplios tipo GICS, a partir de la clasificación que trae cada índice
+    (r"utilit|electric power|electricity|^gas$|water|power", "Eléctricas y agua"),
+    (r"real estate|propert|reit", "Inmobiliario"),
+    (r"bank|insur|financ|securities|investment|capital market|asset|brokerage|payment", "Financiero"),
+    (r"health|pharma|biotech|medical|life science", "Salud"),
+    (r"oil|gas|petroleum|energy|coal", "Energía"),
+    (r"material|mining|metal|steel|chemical|paper|pulp|glass|rubber|nonferrous|gold|basic resources|forest",
+     "Materiales"),
+    (r"\bit\b|information tech|technology|semiconductor|software|electronic|electric machinery|precision|"
+     r"hardware|computer", "Tecnología"),
+    (r"communication|telecom|media|internet|interactive", "Comunicaciones"),
+    (r"staples|food|beverage|tobacco|household|personal care|grocery|fishery|drug", "Consumo básico"),
+    (r"discretionary|cyclical|consumer|retail|auto|apparel|textile|leisure|travel|hotel|restaurant|luxury|"
+     r"personal goods", "Consumo discrecional"),
+    (r"industr|machinery|construction|engineering|transport|airline|air |rail|marine|shipbuilding|aerospace|"
+     r"defen|heavy|logistics|trading compan|services|conglomerate", "Industria"),
+]
+DESDE_ES = {"Banca": "Financiero", "Seguros": "Financiero", "Pagos": "Financiero", "Servicios financieros": "Financiero",
+            "Farmacia": "Salud", "Petróleo": "Energía", "Minería": "Materiales", "Oro": "Materiales",
+            "Semiconductores": "Tecnología", "Software": "Tecnología", "Tecnología": "Tecnología",
+            "Telecom": "Comunicaciones", "Eléctricas": "Eléctricas y agua", "Bebidas": "Consumo básico",
+            "Distribución": "Consumo básico", "Consumo": "Consumo discrecional", "Lujo": "Consumo discrecional",
+            "Automóvil": "Consumo discrecional", "Industria": "Industria", "Defensa": "Industria",
+            "Transporte": "Industria", "Infraestructuras": "Industria", "Inmobiliario": "Inmobiliario"}
+
+
+def sector_amplio(texto, sector_es_detallado=""):
+    s = (texto or "").lower()
+    for pat, sec in GRANDES_SECTORES:
+        if re.search(pat, s):
+            return sec
+    return DESDE_ES.get(sector_es_detallado, "Otros")
+
+
 def sector_es(texto):
     s = (texto or "").lower()
     for pat, sec in SECTORES:
@@ -380,7 +414,7 @@ def main():
                 s.add(t)
                 d = info.setdefault(t, dict(nombre=f["nombre"], sector="", indices=set()))
                 d["indices"].add(ind)
-                if f.get("sector") and not d["sector"]:
+                if f.get("sector") and not re.fullmatch(r"[\d?]*", f["sector"]):
                     d["sector"] = f["sector"]
                 if fecha == fechas[-1] and f["nombre"]:
                     d["nombre"] = f["nombre"]
@@ -453,8 +487,10 @@ def main():
     filas = []
     for t, d in sorted(info.items()):
         suf = t.rsplit(".", 1)[1] if "." in t else ""
+        sec = d.get("sector_es") or sector_es(d["sector"] + " " + d["nombre"])
         filas.append(dict(ticker=t, nombre=d["nombre"], pais=PAIS_SUFIJO.get(suf, "US"),
-                          sector=d.get("sector_es") or sector_es(d["sector"] + " " + d["nombre"]),
+                          sector=sec, sector_amplio=sector_amplio(d["sector"], sec),
+                          clasificacion=d["sector"],
                           moneda=monedas.get(t, ""), actual=int(t in actuales),
                           indices=" ".join(sorted(d["indices"]))))
     am = pd.DataFrame(filas)
