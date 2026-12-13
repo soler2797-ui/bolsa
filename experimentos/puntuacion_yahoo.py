@@ -28,12 +28,14 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import config  # noqa: E402
 import ejecutar  # noqa: E402
+from bolsa.estrategias import Momentum  # noqa: E402
 from bolsa.motor import nuevo_estado, procesar_dia  # noqa: E402
 from puntuacion_busqueda import BASE, PuntB, anual, caida, indicadores_extra  # noqa: E402
 
 HIST = "docs/experimentos/descargar_externos_hist"
 VARIANTES = ["base", "sorpresa_ranking", "sin_sorpresa_negativa", "sin_sorpresa_muy_neg", "sin_bajadas",
-             "cambios_ranking", "sin_neg_y_sin_bajadas"]
+             "cambios_ranking", "sin_neg_y_sin_bajadas",
+             "mom:base", "mom:sin_sorpresa_negativa", "mom:sin_bajadas", "mom:sin_neg_y_sin_bajadas"]
 PERIODOS = [("2016-21", None, "2021-12-31"), ("2022-25", "2021-12-31", "2025-12-31"), ("2026", "2025-12-31", None)]
 
 
@@ -100,6 +102,30 @@ class PuntY(PuntB):
         return fil
 
 
+def filtrar(modo, sen, d, res):
+    sor = sen["sor"].loc[d] if d in sen["sor"].index else pd.Series(dtype=float)
+    n30 = sen["neto30"].loc[d] if d in sen["neto30"].index else pd.Series(dtype=float)
+    fil = []
+    for c in res:
+        sv = sor.get(c[0], np.nan)
+        if modo in ("sin_sorpresa_negativa", "sin_neg_y_sin_bajadas") and sv == sv and sv < 0:
+            continue
+        if modo in ("sin_bajadas", "sin_neg_y_sin_bajadas") and n30.get(c[0], 0) < 0:
+            continue
+        fil.append(c)
+    return fil
+
+
+def crear(univ, modo, sen):
+    if not modo.startswith("mom:"):
+        return PuntY(univ, modo, sen)
+    e = Momentum(univ, modo, ("amplio",))
+    orig = e.candidatos
+    sub = modo[4:]
+    e.candidatos = lambda est, d, m, t: filtrar(sub, sen, d, orig(est, d, m, t))
+    return e
+
+
 def main(sal):
     t0 = time.time()
     os.makedirs(sal, exist_ok=True)
@@ -111,7 +137,7 @@ def main(sal):
     filas, curvas = [], {}
     for k in range(20):
         for modo in VARIANTES:
-            e = PuntY(univ, modo, sen)
+            e = crear(univ, modo, sen)
             est = nuevo_estado(modo)
             for d in fechas[fechas >= fechas[3 * k]]:
                 procesar_dia(est, e, d, m)
