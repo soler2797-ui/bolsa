@@ -1,4 +1,4 @@
 2016-01-01
 2025-12-31
-momentum,momentum_amplio,momentum_amplio_hoy,azar_grandes,azar_amplio
-control_hoy
+momentum,momentum_amplio,momentum_amplio_hoy_hist
+control_hoy_hist

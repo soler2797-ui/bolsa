@@ -677,6 +677,9 @@ def crear_estrategias(universos):
         "momentum_amplio_hoy": lambda: Momentum(universos, "momentum_amplio_hoy", ("amplio_hoy",),
                                                 Momentum.descripcion + ". Control: universo amplio de hoy, sin "
                                                 "pertenencia histórica (con sesgo de supervivencia)"),
+        "momentum_amplio_hoy_hist": lambda: Momentum(universos, "momentum_amplio_hoy_hist", ("amplio_hoy_hist",),
+                                                     Momentum.descripcion + ". Control: universo amplio de hoy, "
+                                                     "solo índices con historia, sin pertenencia histórica"),
         "azar_amplio": lambda: AzarGrandes(universos, "azar_amplio", ("amplio",),
                                            "Grupo de control del universo amplio: acciones al azar, cada semana se "
                                            "rellenan los huecos" + TXT_AMPLIO),

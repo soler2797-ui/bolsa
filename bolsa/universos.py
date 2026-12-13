@@ -91,6 +91,11 @@ def cargar(refrescar_pequenas=True, desde=None):
         from .datos import MONEDAS_CONOCIDAS
         a = pd.read_csv(F_AMPLIO, dtype=str).fillna("")
         universos["amplio_hoy"] = list(a.ticker[a.actual == "1"])  # lista de hoy, sin pertenencia (control)
+        # control: lista de hoy, solo los índices con historia (sin KOSPI 200 ni Stoxx 600 fuera de los nacionales)
+        con_historia = {t for t, ind in zip(pd.read_csv(F_PERTENENCIA, dtype=str).ticker,
+                                             pd.read_csv(F_PERTENENCIA, dtype=str).indice)
+                        if ind not in ("kospi200", "stoxx600", "grandes")} if os.path.exists(F_PERTENENCIA) else set()
+        universos["amplio_hoy_hist"] = [t for t in universos["amplio_hoy"] if t in con_historia]
         if desde is None:
             universos["amplio"] = list(a.ticker[a.actual == "1"])
         else:
@@ -102,7 +107,7 @@ def cargar(refrescar_pequenas=True, desde=None):
             if mo in MONEDAS_VALIDAS:
                 MONEDAS_CONOCIDAS[t] = mo
     else:
-        universos["amplio"] = universos["amplio_hoy"] = []
+        universos["amplio"] = universos["amplio_hoy"] = universos["amplio_hoy_hist"] = []
     if refrescar_pequenas:
         viejo = (not os.path.exists(F_PEQUENAS) or
                  (dt.datetime.now().timestamp() - os.path.getmtime(F_PEQUENAS)) / 86400 > config.PEQUENAS["dias_refresco"])
