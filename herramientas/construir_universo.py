@@ -13,6 +13,7 @@ Fuentes:
 
 Uso (en GitHub Actions, que llega a Wikipedia, GitHub y Yahoo):
   python herramientas/construir_universo.py --wiki carpeta_wiki --sp500 carpeta_fja
+(el workflow "Construir universo amplio" lo hace todo)
 """
 import argparse
 import collections

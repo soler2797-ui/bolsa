@@ -12,7 +12,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: universo
+  group: universo-construir
   cancel-in-progress: false
 
 jobs:
