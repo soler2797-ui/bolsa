@@ -1,0 +1,200 @@
+Descargando 2367 valores desde 2013-12-13...
+  ronda 1: 2367 pedidos
+  ronda 1: 14 pedidos
+inicio 0 2016-01-01 base: 44,315 €
+inicio 0 2016-01-01 vol_neutra: 30,653 €
+inicio 0 2016-01-01 vol_inversa: 19,912 €
+inicio 0 2016-01-01 semaforo: 31,497 €
+inicio 0 2016-01-01 reserva: 76,008 €
+inicio 0 2016-01-01 sector_stops: 74,113 €
+inicio 0 2016-01-01 sector_caida: 21,826 €
+inicio 0 2016-01-01 tope_sector: 50,135 €
+inicio 1 2016-01-06 base: 45,672 €
+inicio 1 2016-01-06 vol_neutra: 20,404 €
+inicio 1 2016-01-06 vol_inversa: 19,562 €
+inicio 1 2016-01-06 semaforo: 38,427 €
+inicio 1 2016-01-06 reserva: 82,201 €
+inicio 1 2016-01-06 sector_stops: 84,336 €
+inicio 1 2016-01-06 sector_caida: 22,137 €
+inicio 1 2016-01-06 tope_sector: 61,016 €
+inicio 2 2016-01-11 base: 58,242 €
+inicio 2 2016-01-11 vol_neutra: 38,710 €
+inicio 2 2016-01-11 vol_inversa: 19,870 €
+inicio 2 2016-01-11 semaforo: 31,955 €
+inicio 2 2016-01-11 reserva: 81,872 €
+inicio 2 2016-01-11 sector_stops: 69,305 €
+inicio 2 2016-01-11 sector_caida: 26,106 €
+inicio 2 2016-01-11 tope_sector: 49,848 €
+inicio 3 2016-01-14 base: 47,137 €
+inicio 3 2016-01-14 vol_neutra: 20,269 €
+inicio 3 2016-01-14 vol_inversa: 21,259 €
+inicio 3 2016-01-14 semaforo: 51,589 €
+inicio 3 2016-01-14 reserva: 79,993 €
+inicio 3 2016-01-14 sector_stops: 63,982 €
+inicio 3 2016-01-14 sector_caida: 26,251 €
+inicio 3 2016-01-14 tope_sector: 41,895 €
+inicio 4 2016-01-19 base: 51,857 €
+inicio 4 2016-01-19 vol_neutra: 20,261 €
+inicio 4 2016-01-19 vol_inversa: 19,335 €
+inicio 4 2016-01-19 semaforo: 34,237 €
+inicio 4 2016-01-19 reserva: 69,158 €
+inicio 4 2016-01-19 sector_stops: 76,449 €
+inicio 4 2016-01-19 sector_caida: 23,040 €
+inicio 4 2016-01-19 tope_sector: 48,578 €
+inicio 5 2016-01-22 base: 50,755 €
+inicio 5 2016-01-22 vol_neutra: 25,117 €
+inicio 5 2016-01-22 vol_inversa: 20,587 €
+inicio 5 2016-01-22 semaforo: 34,612 €
+inicio 5 2016-01-22 reserva: 71,929 €
+inicio 5 2016-01-22 sector_stops: 85,998 €
+inicio 5 2016-01-22 sector_caida: 22,455 €
+inicio 5 2016-01-22 tope_sector: 34,416 €
+inicio 6 2016-01-27 base: 53,249 €
+inicio 6 2016-01-27 vol_neutra: 34,823 €
+inicio 6 2016-01-27 vol_inversa: 19,694 €
+inicio 6 2016-01-27 semaforo: 38,082 €
+inicio 6 2016-01-27 reserva: 90,240 €
+inicio 6 2016-01-27 sector_stops: 69,484 €
+inicio 6 2016-01-27 sector_caida: 22,207 €
+inicio 6 2016-01-27 tope_sector: 54,007 €
+inicio 7 2016-02-01 base: 58,649 €
+inicio 7 2016-02-01 vol_neutra: 42,291 €
+inicio 7 2016-02-01 vol_inversa: 20,934 €
+inicio 7 2016-02-01 semaforo: 37,290 €
+inicio 7 2016-02-01 reserva: 88,333 €
+inicio 7 2016-02-01 sector_stops: 70,757 €
+inicio 7 2016-02-01 sector_caida: 27,706 €
+inicio 7 2016-02-01 tope_sector: 40,980 €
+inicio 8 2016-02-04 base: 46,188 €
+inicio 8 2016-02-04 vol_neutra: 42,744 €
+inicio 8 2016-02-04 vol_inversa: 20,398 €
+inicio 8 2016-02-04 semaforo: 32,371 €
+inicio 8 2016-02-04 reserva: 63,874 €
+inicio 8 2016-02-04 sector_stops: 76,974 €
+inicio 8 2016-02-04 sector_caida: 26,414 €
+inicio 8 2016-02-04 tope_sector: 41,666 €
+inicio 9 2016-02-09 base: 56,288 €
+inicio 9 2016-02-09 vol_neutra: 42,286 €
+inicio 9 2016-02-09 vol_inversa: 19,919 €
+inicio 9 2016-02-09 semaforo: 32,467 €
+inicio 9 2016-02-09 reserva: 82,202 €
+inicio 9 2016-02-09 sector_stops: 87,810 €
+inicio 9 2016-02-09 sector_caida: 22,455 €
+inicio 9 2016-02-09 tope_sector: 45,587 €
+inicio 10 2016-02-12 base: 53,571 €
+inicio 10 2016-02-12 vol_neutra: 48,005 €
+inicio 10 2016-02-12 vol_inversa: 20,906 €
+inicio 10 2016-02-12 semaforo: 34,585 €
+inicio 10 2016-02-12 reserva: 82,215 €
+inicio 10 2016-02-12 sector_stops: 69,680 €
+inicio 10 2016-02-12 sector_caida: 26,555 €
+inicio 10 2016-02-12 tope_sector: 54,055 €
+inicio 11 2016-02-17 base: 52,670 €
+inicio 11 2016-02-17 vol_neutra: 30,648 €
+inicio 11 2016-02-17 vol_inversa: 21,021 €
+inicio 11 2016-02-17 semaforo: 34,990 €
+inicio 11 2016-02-17 reserva: 81,763 €
+inicio 11 2016-02-17 sector_stops: 80,233 €
+inicio 11 2016-02-17 sector_caida: 26,472 €
+inicio 11 2016-02-17 tope_sector: 48,951 €
+inicio 12 2016-02-22 base: 54,572 €
+inicio 12 2016-02-22 vol_neutra: 30,604 €
+inicio 12 2016-02-22 vol_inversa: 19,867 €
+inicio 12 2016-02-22 semaforo: 43,840 €
+inicio 12 2016-02-22 reserva: 87,204 €
+inicio 12 2016-02-22 sector_stops: 80,237 €
+inicio 12 2016-02-22 sector_caida: 26,571 €
+inicio 12 2016-02-22 tope_sector: 60,262 €
+inicio 13 2016-02-25 base: 48,772 €
+inicio 13 2016-02-25 vol_neutra: 28,610 €
+inicio 13 2016-02-25 vol_inversa: 21,651 €
+inicio 13 2016-02-25 semaforo: 35,864 €
+inicio 13 2016-02-25 reserva: 82,209 €
+inicio 13 2016-02-25 sector_stops: 69,533 €
+inicio 13 2016-02-25 sector_caida: 22,731 €
+inicio 13 2016-02-25 tope_sector: 56,885 €
+inicio 14 2016-03-01 base: 54,335 €
+inicio 14 2016-03-01 vol_neutra: 30,608 €
+inicio 14 2016-03-01 vol_inversa: 19,457 €
+inicio 14 2016-03-01 semaforo: 43,841 €
+inicio 14 2016-03-01 reserva: 76,116 €
+inicio 14 2016-03-01 sector_stops: 76,428 €
+inicio 14 2016-03-01 sector_caida: 23,285 €
+inicio 14 2016-03-01 tope_sector: 53,773 €
+inicio 15 2016-03-04 base: 55,832 €
+inicio 15 2016-03-04 vol_neutra: 25,153 €
+inicio 15 2016-03-04 vol_inversa: 19,336 €
+inicio 15 2016-03-04 semaforo: 29,752 €
+inicio 15 2016-03-04 reserva: 65,519 €
+inicio 15 2016-03-04 sector_stops: 85,702 €
+inicio 15 2016-03-04 sector_caida: 19,800 €
+inicio 15 2016-03-04 tope_sector: 50,683 €
+inicio 16 2016-03-09 base: 38,156 €
+inicio 16 2016-03-09 vol_neutra: 37,449 €
+inicio 16 2016-03-09 vol_inversa: 21,302 €
+inicio 16 2016-03-09 semaforo: 31,469 €
+inicio 16 2016-03-09 reserva: 82,131 €
+inicio 16 2016-03-09 sector_stops: 70,692 €
+inicio 16 2016-03-09 sector_caida: 22,423 €
+inicio 16 2016-03-09 tope_sector: 46,153 €
+inicio 17 2016-03-14 base: 55,392 €
+inicio 17 2016-03-14 vol_neutra: 28,210 €
+inicio 17 2016-03-14 vol_inversa: 20,235 €
+inicio 17 2016-03-14 semaforo: 39,176 €
+inicio 17 2016-03-14 reserva: 80,183 €
+inicio 17 2016-03-14 sector_stops: 80,472 €
+inicio 17 2016-03-14 sector_caida: 26,842 €
+inicio 17 2016-03-14 tope_sector: 60,802 €
+inicio 18 2016-03-17 base: 57,809 €
+inicio 18 2016-03-17 vol_neutra: 28,831 €
+inicio 18 2016-03-17 vol_inversa: 20,873 €
+inicio 18 2016-03-17 semaforo: 38,081 €
+inicio 18 2016-03-17 reserva: 88,930 €
+inicio 18 2016-03-17 sector_stops: 80,528 €
+inicio 18 2016-03-17 sector_caida: 26,361 €
+inicio 18 2016-03-17 tope_sector: 58,494 €
+inicio 19 2016-03-22 base: 49,657 €
+inicio 19 2016-03-22 vol_neutra: 26,524 €
+inicio 19 2016-03-22 vol_inversa: 19,545 €
+inicio 19 2016-03-22 semaforo: 39,362 €
+inicio 19 2016-03-22 reserva: 82,202 €
+inicio 19 2016-03-22 sector_stops: 81,035 €
+inicio 19 2016-03-22 sector_caida: 23,042 €
+inicio 19 2016-03-22 tope_sector: 42,604 €
+estrategia       base  reserva  sector_caida  sector_stops  semaforo  tope_sector  vol_inversa  vol_neutra
+r_total    mean  16.3     21.1           8.5          20.7      12.7         15.9          6.7        10.9
+           std    1.2      1.1           1.0           1.0       1.4          1.7          0.4         2.6
+dd_total   mean -65.4    -40.8         -64.2         -46.7     -58.9        -54.0        -23.0       -53.7
+           std    0.2      0.4           0.5           0.3       3.4          0.2          1.0         0.5
+r_2016-21  mean  25.9     22.9          20.8          20.0      20.1         22.6          6.2         6.9
+           std    2.2      1.4           2.4           1.6       1.8          2.5          0.8         3.1
+dd_2016-21 mean -38.9    -31.8         -44.6         -44.0     -36.3        -39.8        -23.0       -50.6
+           std    2.6      1.5           2.4           2.9       0.8          1.5          1.0         2.5
+r_2022-25  mean  18.3     18.0           6.0          26.4      11.9         14.8          3.9        19.9
+           std    0.6      1.6           0.5           1.2       1.4          3.2          0.3         3.7
+dd_2022-25 mean -34.3    -40.8         -44.6         -28.4     -38.2        -43.8        -20.5       -27.1
+           std    0.2      0.4           0.2           0.1       1.0          3.1          0.3         0.9
+r_2026     mean -32.3     21.8         -37.0           2.7     -20.9        -13.9         21.8         0.5
+           std    0.5      0.3           1.7           0.8       3.6          0.3          0.3         3.0
+dd_2026    mean -65.4    -36.7         -64.2         -46.7     -58.9        -54.0         -6.6       -53.7
+           std    0.2      0.1           0.5           0.3       3.4          0.2          0.1         0.5
+2017       mean  23.7     18.8          22.4          24.7      19.5         21.3          3.9        38.2
+           std    3.5      3.4           4.8           5.1       3.7          6.7          3.0        10.0
+2018       mean -14.0    -18.7         -13.5         -19.3     -13.6        -18.3         -0.9       -31.0
+           std    2.4      1.9           3.7           2.4       0.5          3.8          3.0         2.9
+2019       mean  26.3     26.3          23.2          27.6      27.3         22.8         21.4        18.0
+           std    4.4      6.2           5.0           6.3       2.7          2.5          2.1         4.4
+2020       mean  36.2     32.4           6.9           9.9      22.5         37.2         -3.8         3.2
+           std    5.2      3.2           1.6          10.4       2.3          5.7          2.3         4.1
+2021       mean  48.8     44.3          51.8          47.7      25.7         49.0         18.4        13.2
+           std    2.7      3.1           3.1           8.4       6.5          1.6          3.7         3.6
+2022       mean  34.7      2.9           2.8          33.0      -5.4          2.5        -14.1        22.7
+           std    2.3      4.6           0.2           4.7       2.4          0.7          0.9         8.4
+2023       mean -11.3     -6.8         -19.5          -7.4      -7.4        -15.8          8.8         9.4
+           std    0.3      0.3           0.6           0.3       0.8          7.2          0.8         2.3
+2024       mean  26.0     35.7          26.4          41.7      37.5         52.6         16.4        24.4
+           std    0.2      1.7           1.5           0.1       3.5          6.8          1.0         8.4
+2025       mean  30.2     49.1          20.9          46.3      30.4         32.3          7.2        24.1
+           std    0.8      3.7           0.3           0.3       3.3          0.6          0.5         4.0
+2026       mean -32.3     21.8         -37.0           2.7     -20.9        -13.9         21.8         0.5
+           std    0.5      0.3           1.7           0.8       3.6          0.3          0.3         3.0
