@@ -45,7 +45,16 @@ SECTORES = {
     "Consumo discrecional": r"\bcars?\b|\bauto(mobile|s)?\b|\bev\b|\belectric vehicles?\b",
     "Industria": r"\bdefen[cs]e\b|\bmilitary\b|\bshipbuilding\b|\baircraft\b|\bboeing\b",
 }
-ARANCELES = r"\btariffs?\b|\btrade war\b|\bsanctions?\b|\bduties\b|\bembargo\b"
+ARANCELES = r"\btariffs?\b|\btrade war\b|\bsanctions?\b|\bduties\b|\bembargo\b|\bexport controls?\b|\bban\b"
+# Palabras corrientes que coinciden con el principio del nombre de alguna empresa y no la identifican
+COMUNES = set("""great american america united national general first new energy power world global golden
+state states international royal standard capital central western eastern southern northern pacific atlantic
+china japan korea india canada europe european british swiss french german security secure trust heritage
+liberty freedom victory patriot eagle summit alpha beta prime premier universal public smart future service
+services home sun star north south east west best real true good total fair free fortune legacy legal
+medical health life love peace people city country market markets money bank banks first mutual federal
+republic democrat democrats president white house news media digital data simply citizen citizens champion
+nation nations patriot""".split())
 
 
 def _ruta(carpeta_estado, nombre):
@@ -194,18 +203,23 @@ def trump(ruta, nombres):
         df = df[~df.id.isin(set(pd.read_csv(ruta, dtype=str).id))]
     if not len(df):
         return
-    # empresas: nombres de más de 4 letras que aparecen tal cual (Apple, Intel, Boeing...)
+    # empresas: primera palabra del nombre (5 letras o más, no corriente) escrita con mayúscula en el post
+    # (dos palabras si el nombre tiene dos: "Champion Iron", "James Hardie"; una si es una marca: "Nvidia")
     marcas = {}
     for t, n in nombres.items():
         ws = _palabras_nombre(n)
-        if ws and len(ws[0]) > 4:
+        if len(ws) >= 2:
+            marcas.setdefault(" ".join(ws[:2]), t)
+        elif ws and len(ws[0]) >= 5 and ws[0] not in COMUNES and not ws[0].isdigit():
             marcas.setdefault(ws[0], t)
     filas = []
     for _, r in df.iterrows():
         txt = (r.texto or "").lower()
         paises = [p for p, pat in PAISES.items() if re.search(pat, txt)]
         sectores = [s for s, pat in SECTORES.items() if re.search(pat, txt)]
-        empresas = sorted({t for w, t in marcas.items() if re.search(rf"\b{re.escape(w)}\b", txt)})
+        original = r.texto or ""
+        empresas = sorted({t for w, t in marcas.items()
+                           if re.search(rf"\b{re.escape(w.title())}\b|\b{re.escape(w.upper())}\b", original)})
         filas.append(dict(id=r.id, fecha=r.fecha, texto=(r.texto or "")[:600], aranceles=int(bool(re.search(ARANCELES, txt))),
                           paises=" ".join(paises), sectores="|".join(sectores), empresas=" ".join(empresas[:10])))
     out = pd.DataFrame(filas)
@@ -227,7 +241,8 @@ def interesantes(estados, estrategias, m, d, n=40):
                 ts |= {c[0] for c in cands[:n]}
             except Exception as ex:
                 print(f"  aviso: candidatos de {e.nombre}: {ex}")
-    return sorted(t for t in ts if t in m.close.columns and not t.startswith("^") and "=" not in t)
+    refs = {v[0] for v in config.REFERENCIAS.values()}
+    return sorted(t for t in ts if t in m.close.columns and t not in refs and not t.startswith("^") and "=" not in t)
 
 
 def actualizar(carpeta_estado, estados, estrategias, m, univ):
@@ -289,10 +304,16 @@ class Senales:
             sec = self.sectores.get(t, "")
             x = self.trump[(self.trump.f > d0) & (self.trump.f <= d + pd.Timedelta(days=1))]
             for _, r in x.iterrows():
+                # solo cuenta lo que puede mover la acción: que la nombre, o aranceles/sanciones que tocan su país
+                # o su sector (los posts sobre la Fed o de política no cuentan para los bancos)
                 paises = str(r.paises if r.paises == r.paises else "").split()
-                toca = (t in str(r.empresas).split()) \
-                    or (sec and sec in str(r.sectores).split("|") and (not paises or pais in paises)) \
-                    or (int(float(r.aranceles or 0)) and pais in paises)
+                aranceles = int(float(r.aranceles or 0))
+                # (que la nombre se apunta para el informe, pero no bloquea: FinBERT lee mal el tono de sus posts,
+                # p. ej. un post a favor de Nvidia que habla de "damage" sale negativo)
+                if t in str(r.empresas).split():
+                    s["trump_textos"].append(str(r.texto)[:120])
+                toca = (aranceles and pais in paises) \
+                    or (aranceles and sec and sec in str(r.sectores).split("|") and (not paises or pais in paises))
                 if toca and r.tono == r.tono:
                     s["trump"] += float(r.tono)
                     s["trump_textos"].append(str(r.texto)[:120])
