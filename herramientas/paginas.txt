@@ -32,3 +32,4 @@ en|PSI-20
 en|ISEQ 20
 en|KOSPI 200
 en|STOXX Europe 600
+
