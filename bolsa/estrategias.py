@@ -687,6 +687,41 @@ def con_externos(base, nombre):
     return base
 
 
+def con_yahoo(base, nombre, regla):
+    """Filtros probados en el backtest con datos históricos de Yahoo (experimentos/puntuacion_yahoo.py):
+    'sorpresa': no compra si los últimos resultados (de los 3 meses anteriores) quedaron más de un 5 % por debajo
+                de lo esperado; 'bajadas': no compra si en 30 días ha tenido más bajadas que subidas de
+                recomendación (solo EE. UU. y Canadá)."""
+    import os
+    from . import externos
+    raiz = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    original = base.candidatos
+
+    def candidatos(est, d, m, tickers):
+        clave = str(d.date())
+        if clave not in _SENALES:
+            _SENALES.clear()
+            _SENALES[clave] = externos.Senales(os.path.join(raiz, "estado"), base.universos.get("sector_amplio", {}))
+        sen = _SENALES[clave]
+        res = []
+        for c in original(est, d, m, tickers):
+            if regla == "sorpresa":
+                sv = sen.sorpresa(c[0], d)
+                if sv is not None and sv < -0.05:
+                    continue
+            if regla == "bajadas" and sen.cambios_netos(c[0], d) < 0:
+                continue
+            res.append(c)
+        return res
+    base.candidatos = candidatos
+    base.nombre = nombre
+    base.solo_diario = True
+    base.descripcion += (". No compra si los últimos resultados quedaron más de un 5 % por debajo de lo esperado"
+                         if regla == "sorpresa" else
+                         ". No compra si en 30 días ha tenido más bajadas que subidas de recomendación (EE. UU. y Canadá)")
+    return base
+
+
 def crear_estrategias(universos):
     disponibles = {
         "pares_largo_corto": lambda: Pares(universos, solo_largo=False),
@@ -726,6 +761,10 @@ def crear_estrategias(universos):
                                                                   "momentum_externa_amplio")
     disponibles["puntuacion_externa_amplio"] = lambda: con_externos(disponibles["puntuacion_fija_amplio"](),
                                                                     "puntuacion_externa_amplio")
+    disponibles["puntuacion_sorpresa_amplio"] = lambda: con_yahoo(disponibles["puntuacion_fija_amplio"](),
+                                                                  "puntuacion_sorpresa_amplio", "sorpresa")
+    disponibles["momentum_analistas_amplio"] = lambda: con_yahoo(disponibles["momentum_amplio"](),
+                                                                 "momentum_analistas_amplio", "bajadas")
     for clave, (ticker, desc) in config.REFERENCIAS.items():
         disponibles[clave] = (lambda c=clave, t=ticker, de=desc: ComprarMantener(universos, c, t, de))
     for n in list(disponibles):

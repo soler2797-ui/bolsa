@@ -173,6 +173,29 @@ def resultados(tickers, ruta):
     _anadir(ruta, pd.DataFrame(filas), "clave")
 
 
+def cambios_analistas(tickers, ruta):
+    """Subidas y bajadas de recomendación (Yahoo solo las tiene de EE. UU. y Canadá)."""
+    import yfinance as yf
+    filas = []
+    for t in tickers:
+        if "." in t and not t.endswith(".TO"):
+            continue
+        try:
+            ud = yf.Ticker(t).get_upgrades_downgrades()
+        except Exception:
+            ud = None
+        if ud is not None and len(ud):
+            ud = ud.reset_index()
+            fcol = [c for c in ud.columns if "date" in c.lower()][0]
+            ud = ud[pd.to_datetime(ud[fcol]) >= pd.Timestamp.today() - pd.Timedelta(days=120)]
+            for _, r in ud.iterrows():
+                filas.append(dict(clave=f"{t}|{r[fcol]}|{r.get('Firm', '')}", ticker=t, fecha=str(r[fcol])[:19],
+                                  firma=r.get("Firm", ""), accion=r.get("Action", ""),
+                                  de=r.get("FromGrade", ""), a=r.get("ToGrade", "")))
+        time.sleep(0.3)
+    _anadir(ruta, pd.DataFrame(filas), "clave")
+
+
 def _leer_rss(url):
     with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
         raiz = ET.fromstring(r.read())
@@ -258,6 +281,7 @@ def actualizar(carpeta_estado, estados, estrategias, m, univ):
         noticias(ts, univ["nombres"], _ruta(carpeta_estado, "noticias.csv"))
         analistas(ts, _ruta(carpeta_estado, "analistas.csv"), hoy)
         resultados(ts, _ruta(carpeta_estado, "resultados.csv"))
+        cambios_analistas(ts, _ruta(carpeta_estado, "cambios_analistas.csv"))
         trump(_ruta(carpeta_estado, "trump.csv"), univ["nombres"])
     except Exception as e:
         print(f"  aviso: fallo en la información externa: {e}")
@@ -287,6 +311,29 @@ class Senales:
             self.res["f"] = pd.to_datetime(self.res.fecha, errors="coerce")
             self.res["sorpresa_pct"] = pd.to_numeric(self.res.sorpresa_pct, errors="coerce")
         self.ana = leer("analistas.csv")
+        self.cam = leer("cambios_analistas.csv")
+        if len(self.cam):
+            self.cam["f"] = pd.to_datetime(self.cam.fecha, errors="coerce")
+            self.cam["v"] = self.cam.accion.map({"up": 1, "down": -1}).fillna(0)
+        if len(self.res):
+            est = pd.to_numeric(self.res.eps_estimado, errors="coerce")
+            real = pd.to_numeric(self.res.eps_real, errors="coerce")
+            self.res["sorpresa"] = (real - est) / est.abs().where(est.abs() > 1e-9)
+
+    def sorpresa(self, t, d, dias=91):
+        """Última sorpresa de resultados (fracción) de los últimos `dias` días, como en el backtest."""
+        if not len(self.res):
+            return None
+        x = self.res[(self.res.ticker == t) & (self.res.f < d) & (self.res.f > d - pd.Timedelta(days=dias))
+                     & self.res.sorpresa.notna()]
+        return float(x.sort_values("f").sorpresa.iloc[-1]) if len(x) else None
+
+    def cambios_netos(self, t, d, dias=30):
+        """Subidas menos bajadas de recomendación de los últimos `dias` días."""
+        if not len(self.cam):
+            return 0
+        x = self.cam[(self.cam.ticker == t) & (self.cam.f < d) & (self.cam.f >= d - pd.Timedelta(days=dias))]
+        return int(x.v.sum())
 
     def de(self, t, d, dias=5):
         cfg = config.EXTERNOS
