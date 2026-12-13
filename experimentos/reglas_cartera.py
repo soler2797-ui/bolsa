@@ -31,8 +31,8 @@ from bolsa.estrategias import Momentum, primer_dia  # noqa: E402
 from bolsa.motor import nuevo_estado, procesar_dia, tickers_ocupados  # noqa: E402
 from puntuacion_busqueda import BASE, PuntB, anual, caida, indicadores_extra  # noqa: E402
 
-REGLAS = ["curva_ma100", "curva_ma100_vende", "freno_dd20", "vol_objetivo", "correlacion", "salida_ranking",
-          "pais_tendencia", "sector_tendencia"]
+REGLAS = os.environ.get("REGLAS", "curva_ma100,curva_ma100_vende,freno_dd20,vol_objetivo,correlacion,"
+                        "salida_ranking,pais_tendencia,sector_tendencia").split(",")
 EXCLUYENTES = [{"curva_ma100", "curva_ma100_vende", "freno_dd20"}]
 PERIODOS = [("2016-21", None, "2021-12-31"), ("2022-25", "2021-12-31", "2025-12-31"), ("2026", "2025-12-31", None)]
 
@@ -41,8 +41,15 @@ def pais(t):
     return t.rsplit(".", 1)[1] if "." in t else "US"
 
 
+def _nueva(univ, base):
+    return PuntB(univ, dict(BASE)) if base == "puntuacion" else Momentum(univ, "m", ("amplio",))
+
+
 def crear(univ, base, reglas):
-    e = PuntB(univ, dict(BASE)) if base == "puntuacion" else Momentum(univ, "m", ("amplio",))
+    e = _nueva(univ, base)
+    # Las reglas de curva miran una cartera "sombra" que sigue la estrategia base sin reglas: si mirasen la propia
+    # cartera, al quedarse en efectivo la curva se aplana y no vuelve a cruzar nunca su media.
+    sombra = dict(e=_nueva(univ, base), est=nuevo_estado("sombra"), ultimo=None)
     e.nombre = f"{base}:{'+'.join(sorted(reglas)) or 'base'}"
     orig_cand, orig_cierre = e.candidatos, e.al_cierre
     sec = univ["sector_amplio"]
@@ -56,6 +63,12 @@ def crear(univ, base, reglas):
     def curva(est):
         h = est["historial"]
         return pd.Series([v for _, v in h]) if h else pd.Series(dtype=float)
+
+    def curva_sombra(d, m):
+        if sombra["ultimo"] != d:
+            procesar_dia(sombra["est"], sombra["e"], d, m)
+            sombra["ultimo"] = d
+        return curva(sombra["est"])
 
     def candidatos(est, d, m, tickers):
         res = orig_cand(est, d, m, tickers)
@@ -92,7 +105,8 @@ def crear(univ, base, reglas):
         return res
 
     def al_cierre(est, d, m):
-        s = curva(est)
+        usa_sombra = any(r in reglas for r in ("curva_ma100", "curva_ma100_vende", "freno_dd20"))
+        s = curva_sombra(d, m) if usa_sombra else curva(est)
         ordenes = []
         if "salida_ranking" in reglas and primer_dia(m, d, "W") and est["posiciones"]:
             rk = ranking(d, m)
@@ -110,7 +124,7 @@ def crear(univ, base, reglas):
                                 for t in est["posiciones"] if not any(o["ticker"] == t for o in ordenes)]
         if "freno_dd20" in reglas and len(s) > 50:
             fr = est["extra"].get("freno", False)
-            if s.iloc[-1] < 0.8 * s.max():
+            if s.iloc[-1] < 0.8 * s.max():  # (curva de la sombra)
                 fr = True
             elif fr and s.iloc[-1] > s.iloc[-50:].mean():
                 fr = False
