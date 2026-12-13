@@ -189,47 +189,36 @@ def yahoo_sp(t):
 # ---------------------------------------------------------------------------
 # Yahoo
 def comprobar_yahoo(tickers, inicio="2013-06-01"):
-    """{ticker: número de cierres} para los que Yahoo devuelve datos."""
-    import yfinance as yf
-    res = {}
-    tickers = sorted(set(tickers))
-    for i in range(0, len(tickers), 100):
-        lote = tickers[i:i + 100]
-        for intento in range(3):
-            try:
-                df = yf.download(lote, start=inicio, auto_adjust=False, progress=False, threads=True,
-                                 group_by="column", multi_level_index=True)
-                break
-            except Exception as e:
-                print("  aviso Yahoo:", e)
-                df = None
-        if df is None or not len(df):
-            continue
-        c = df["Close"]
-        for t in lote:
-            if t in c.columns:
-                n = int(c[t].notna().sum())
-                if n > 0:
-                    res[t] = n
-        print(f"  Yahoo {i + len(lote)}/{len(tickers)}: {len(res)} con datos", flush=True)
-    return res
+    """{ticker: número de cierres} para los que Yahoo devuelve datos (con reintentos de bolsa.datos)."""
+    sys.path.insert(0, RAIZ)
+    from bolsa.datos import _descargar_yahoo
+    crudo = _descargar_yahoo(sorted(set(tickers)), inicio, rondas=4)
+    c = crudo.get("close", pd.DataFrame())
+    return {t: int(c[t].notna().sum()) for t in c.columns if c[t].notna().sum() > 0}
 
 
 def monedas_yahoo(tickers):
     import yfinance as yf
     from concurrent.futures import ThreadPoolExecutor
 
+    import time
+
     def una(t):
-        for _ in range(2):
+        for i in range(3):
             try:
                 tk = yf.Ticker(t)
                 tk.history(period="5d")
-                return t, tk.history_metadata.get("currency", "")
+                mo = tk.history_metadata.get("currency", "")
+                if mo:
+                    return t, mo
             except Exception:
                 pass
+            time.sleep(2 * (i + 1))
         return t, ""
-    with ThreadPoolExecutor(8) as ex:
-        return dict(ex.map(una, sorted(tickers)))
+    with ThreadPoolExecutor(4) as ex:
+        res = dict(ex.map(una, sorted(tickers)))
+    print(f"  moneda conocida en {sum(1 for v in res.values() if v)} de {len(res)}")
+    return res
 
 
 # ---------------------------------------------------------------------------

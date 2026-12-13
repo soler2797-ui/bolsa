@@ -32,12 +32,12 @@ def moneda(ticker):
     return "USD"
 
 
-def _descargar_yahoo(tickers, inicio):
+def _descargar_lotes(tickers, inicio, tam=80, pausa=1.0):
     import yfinance as yf
     trozos = []
-    tickers = list(tickers)
-    for i in range(0, len(tickers), 80):
-        lote = tickers[i:i + 80]
+    for i in range(0, len(tickers), tam):
+        lote = tickers[i:i + tam]
+        df = None
         for intento in range(3):
             try:
                 df = yf.download(lote, start=inicio, auto_adjust=False, actions=True,
@@ -47,12 +47,36 @@ def _descargar_yahoo(tickers, inicio):
             except Exception as e:  # red caída, límite de peticiones...
                 print(f"  aviso: fallo descargando lote {i}: {e}; reintento")
                 time.sleep(5 * (intento + 1))
-                df = None
         if df is not None and len(df):
             trozos.append(df)
+        if pausa and i + tam < len(tickers):
+            time.sleep(pausa)
+    return trozos
+
+
+def _descargar_yahoo(tickers, inicio, rondas=3):
+    """Descarga por lotes. Yahoo corta cuando se le piden muchos valores seguidos y devuelve columnas vacías
+    sin avisar: los que llegan vacíos se vuelven a pedir, más despacio, hasta `rondas` veces."""
+    tickers = list(tickers)
+    pendientes, trozos = tickers, []
+    for ronda in range(rondas):
+        if ronda:
+            print(f"  {len(pendientes)} valores sin datos; se vuelven a pedir (ronda {ronda + 1})")
+            time.sleep(30 * ronda)
+        nuevos = _descargar_lotes(pendientes, inicio, tam=80 if ronda == 0 else 40, pausa=1.0 + 2 * ronda)
+        trozos += nuevos
+        con = set()
+        for df in nuevos:
+            if "Close" in df.columns.get_level_values(0):
+                c = df["Close"]
+                con |= {t for t in c.columns if c[t].notna().any()}
+        pendientes = [t for t in pendientes if t not in con]
+        if not pendientes:
+            break
     if not trozos:
         return {}
     df = pd.concat(trozos, axis=1)
+    df = df.loc[:, ~df.columns.duplicated(keep="last")]  # un valor repetido entre rondas: vale la última
     df.index = pd.to_datetime(df.index).tz_localize(None).normalize()
     campos = {"Open": "open", "High": "high", "Low": "low", "Close": "close",
               "Volume": "volume", "Dividends": "div", "Stock Splits": "split"}
