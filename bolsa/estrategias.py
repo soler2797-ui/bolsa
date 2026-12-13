@@ -534,8 +534,8 @@ class ConKronos(Base):
 class MomentumSemaforo(Momentum):
     nombre = "momentum_semaforo"
 
-    def __init__(self, universos, nombre=None, **ajustes):
-        super().__init__(universos)
+    def __init__(self, universos, nombre=None, universo=None, **ajustes):
+        super().__init__(universos, universo=universo)
         self.cfg = dict(config.SEMAFORO, **ajustes)
         if nombre:
             self.nombre = nombre
@@ -547,13 +547,14 @@ class MomentumSemaforo(Momentum):
             f"inicial del {round(100 * c['stop_amarillo_rapida'])} % (rápidas) o {round(100 * c['stop_amarillo_lenta'])} % "
             f"(lentas). Si una amarilla vuelve a perder: rojo al menos {c['rojo_recaida_rapida']} sesiones (rápida) o "
             f"{c['rojo_recaida_lenta']} (lenta), y después como lenta. Tras {c['sesiones_fuera']} sesiones seguidas fuera del top {c['top']} del ranking se borra el punto"
-            + ("; una roja que entraría por ranking no se compra pero reserva su hueco en efectivo" if c.get("reservar") else ""))
+            + ("; una roja que entraría por ranking no se compra pero reserva su hueco en efectivo" if c.get("reservar") else "")
+            + (TXT_AMPLIO if universo and "amplio" in universo else ""))
         self._rank_dia = (None, {})
 
     # --- utilidades ---
     def _ranking(self, d, m):
         if self._rank_dia[0] != d:
-            mom = m.ind("mom12_1").loc[d].reindex(self.tickers_necesarios())
+            mom = m.ind("mom12_1").loc[d].reindex(self.validos(d))
             mom = mom[mom > 0].sort_values(ascending=False)
             self._rank_dia = (d, {t: i + 1 for i, t in enumerate(mom.index)})
         return self._rank_dia[1]
@@ -666,6 +667,10 @@ def crear_estrategias(universos):
         "momentum": lambda: Momentum(universos),
         "momentum_semaforo": lambda: MomentumSemaforo(universos),
         "momentum_reserva": lambda: MomentumSemaforo(universos, nombre="momentum_reserva", reservar=True),
+        "momentum_semaforo_amplio": lambda: MomentumSemaforo(universos, nombre="momentum_semaforo_amplio",
+                                                             universo=("amplio",)),
+        "momentum_reserva_amplio": lambda: MomentumSemaforo(universos, nombre="momentum_reserva_amplio",
+                                                            universo=("amplio",), reservar=True),
         "tendencia_200": lambda: Tendencia200(universos),
         "rebote": lambda: Rebote(universos),
         "baja_volatilidad": lambda: BajaVolatilidad(universos),
