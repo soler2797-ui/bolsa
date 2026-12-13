@@ -1,0 +1,221 @@
+pendientes 1405
+000670.KS: No earnings dates found, symbol may be delisted
+002840.KS: No earnings dates found, symbol may be delisted
+002960.KS: No earnings dates found, symbol may be delisted
+003090.KS: No earnings dates found, symbol may be delisted
+004490.KS: No earnings dates found, symbol may be delisted
+005250.KS: No earnings dates found, symbol may be delisted
+005420.KS: No earnings dates found, symbol may be delisted
+006110.KS: No earnings dates found, symbol may be delisted
+007340.KS: No earnings dates found, symbol may be delisted
+009420.KS: No earnings dates found, symbol may be delisted
+014820.KS: No earnings dates found, symbol may be delisted
+022100.KS: No earnings dates found, symbol may be delisted
+0241.HK: No earnings dates found, symbol may be delisted
+026960.KS: No earnings dates found, symbol may be delisted
+031210.KS: No earnings dates found, symbol may be delisted
+  15 vacíos seguidos (0 nuevos, quedan 1405); espera 60 s
+0316.HK: No earnings dates found, symbol may be delisted
+0881.HK: No earnings dates found, symbol may be delisted
+093370.KS: No earnings dates found, symbol may be delisted
+137310.KS: No earnings dates found, symbol may be delisted
+2003.HK: No earnings dates found, symbol may be delisted
+267250.KS: No earnings dates found, symbol may be delisted
+268280.KS: No earnings dates found, symbol may be delisted
+271940.KS: No earnings dates found, symbol may be delisted
+280360.KS: No earnings dates found, symbol may be delisted
+285130.KS: No earnings dates found, symbol may be delisted
+298020.KS: No earnings dates found, symbol may be delisted
+298050.KS: No earnings dates found, symbol may be delisted
+300720.KS: No earnings dates found, symbol may be delisted
+450080.KS: No earnings dates found, symbol may be delisted
+456040.KS: No earnings dates found, symbol may be delisted
+  15 vacíos seguidos (0 nuevos, quedan 1405); espera 120 s
+457190.KS: No earnings dates found, symbol may be delisted
+489790.KS: No earnings dates found, symbol may be delisted
+CAM: No earnings dates found, symbol may be delisted
+CSG.AS: No earnings dates found, symbol may be delisted
+CSRA: No earnings dates found, symbol may be delisted
+DPW.F: No earnings dates found, symbol may be delisted
+DQ7A.IR: No earnings dates found, symbol may be delisted
+EG7.IR: No earnings dates found, symbol may be delisted
+EMC: No earnings dates found, symbol may be delisted
+FCIT.L: No earnings dates found, symbol may be delisted
+GRP.IR: No earnings dates found, symbol may be delisted
+IBS.LS: No earnings dates found, symbol may be delisted
+INFO: No earnings dates found, symbol may be delisted
+JIOFIN.NS: No earnings dates found, symbol may be delisted
+JUVE.MI: No earnings dates found, symbol may be delisted
+LISP.SW: No earnings dates found, symbol may be delisted
+MIO.IR: No earnings dates found, symbol may be delisted
+MLC.IR: No earnings dates found, symbol may be delisted
+MS.MI: No earnings dates found, symbol may be delisted
+NFX: No earnings dates found, symbol may be delisted
+OIZ.IR: No earnings dates found, symbol may be delisted
+PCL: No earnings dates found, symbol may be delisted
+PCT.L: No earnings dates found, symbol may be delisted
+POM: No earnings dates found, symbol may be delisted
+RO.SW: No earnings dates found, symbol may be delisted
+SMDS.L: No earnings dates found, symbol may be delisted
+SMT.L: No earnings dates found, symbol may be delisted
+SPLS: No earnings dates found, symbol may be delisted
+STI: No earnings dates found, symbol may be delisted
+TDSA.LS: No earnings dates found, symbol may be delisted
+UPR.IR: No earnings dates found, symbol may be delisted
+000670.KS: No earnings dates found, symbol may be delisted
+002840.KS: No earnings dates found, symbol may be delisted
+002960.KS: No earnings dates found, symbol may be delisted
+003090.KS: No earnings dates found, symbol may be delisted
+004490.KS: No earnings dates found, symbol may be delisted
+005250.KS: No earnings dates found, symbol may be delisted
+005420.KS: No earnings dates found, symbol may be delisted
+006110.KS: No earnings dates found, symbol may be delisted
+007340.KS: No earnings dates found, symbol may be delisted
+009420.KS: No earnings dates found, symbol may be delisted
+014820.KS: No earnings dates found, symbol may be delisted
+022100.KS: No earnings dates found, symbol may be delisted
+0241.HK: No earnings dates found, symbol may be delisted
+  15 vacíos seguidos (1344 nuevos, quedan 61); espera 60 s
+026960.KS: No earnings dates found, symbol may be delisted
+031210.KS: No earnings dates found, symbol may be delisted
+0316.HK: No earnings dates found, symbol may be delisted
+0881.HK: No earnings dates found, symbol may be delisted
+093370.KS: No earnings dates found, symbol may be delisted
+137310.KS: No earnings dates found, symbol may be delisted
+2003.HK: No earnings dates found, symbol may be delisted
+267250.KS: No earnings dates found, symbol may be delisted
+268280.KS: No earnings dates found, symbol may be delisted
+271940.KS: No earnings dates found, symbol may be delisted
+280360.KS: No earnings dates found, symbol may be delisted
+285130.KS: No earnings dates found, symbol may be delisted
+298020.KS: No earnings dates found, symbol may be delisted
+298050.KS: No earnings dates found, symbol may be delisted
+300720.KS: No earnings dates found, symbol may be delisted
+  15 vacíos seguidos (1344 nuevos, quedan 61); espera 120 s
+450080.KS: No earnings dates found, symbol may be delisted
+456040.KS: No earnings dates found, symbol may be delisted
+457190.KS: No earnings dates found, symbol may be delisted
+489790.KS: No earnings dates found, symbol may be delisted
+CAM: No earnings dates found, symbol may be delisted
+CSG.AS: No earnings dates found, symbol may be delisted
+CSRA: No earnings dates found, symbol may be delisted
+DPW.F: No earnings dates found, symbol may be delisted
+DQ7A.IR: No earnings dates found, symbol may be delisted
+EG7.IR: No earnings dates found, symbol may be delisted
+EMC: No earnings dates found, symbol may be delisted
+FCIT.L: No earnings dates found, symbol may be delisted
+GRP.IR: No earnings dates found, symbol may be delisted
+IBS.LS: No earnings dates found, symbol may be delisted
+INFO: No earnings dates found, symbol may be delisted
+  15 vacíos seguidos (1344 nuevos, quedan 61); espera 240 s
+JIOFIN.NS: No earnings dates found, symbol may be delisted
+JUVE.MI: No earnings dates found, symbol may be delisted
+LISP.SW: No earnings dates found, symbol may be delisted
+MIO.IR: No earnings dates found, symbol may be delisted
+MLC.IR: No earnings dates found, symbol may be delisted
+MS.MI: No earnings dates found, symbol may be delisted
+NFX: No earnings dates found, symbol may be delisted
+OIZ.IR: No earnings dates found, symbol may be delisted
+PCL: No earnings dates found, symbol may be delisted
+PCT.L: No earnings dates found, symbol may be delisted
+POM: No earnings dates found, symbol may be delisted
+RO.SW: No earnings dates found, symbol may be delisted
+SMDS.L: No earnings dates found, symbol may be delisted
+SMT.L: No earnings dates found, symbol may be delisted
+SPLS: No earnings dates found, symbol may be delisted
+  15 vacíos seguidos (1344 nuevos, quedan 61); espera 480 s
+STI: No earnings dates found, symbol may be delisted
+TDSA.LS: No earnings dates found, symbol may be delisted
+UPR.IR: No earnings dates found, symbol may be delisted
+000670.KS: No earnings dates found, symbol may be delisted
+002840.KS: No earnings dates found, symbol may be delisted
+002960.KS: No earnings dates found, symbol may be delisted
+003090.KS: No earnings dates found, symbol may be delisted
+004490.KS: No earnings dates found, symbol may be delisted
+005250.KS: No earnings dates found, symbol may be delisted
+005420.KS: No earnings dates found, symbol may be delisted
+006110.KS: No earnings dates found, symbol may be delisted
+007340.KS: No earnings dates found, symbol may be delisted
+009420.KS: No earnings dates found, symbol may be delisted
+014820.KS: No earnings dates found, symbol may be delisted
+022100.KS: No earnings dates found, symbol may be delisted
+  15 vacíos seguidos (1344 nuevos, quedan 49); espera 900 s
+0241.HK: No earnings dates found, symbol may be delisted
+026960.KS: No earnings dates found, symbol may be delisted
+031210.KS: No earnings dates found, symbol may be delisted
+0316.HK: No earnings dates found, symbol may be delisted
+0881.HK: No earnings dates found, symbol may be delisted
+093370.KS: No earnings dates found, symbol may be delisted
+137310.KS: No earnings dates found, symbol may be delisted
+2003.HK: No earnings dates found, symbol may be delisted
+267250.KS: No earnings dates found, symbol may be delisted
+268280.KS: No earnings dates found, symbol may be delisted
+271940.KS: No earnings dates found, symbol may be delisted
+280360.KS: No earnings dates found, symbol may be delisted
+285130.KS: No earnings dates found, symbol may be delisted
+298020.KS: No earnings dates found, symbol may be delisted
+298050.KS: No earnings dates found, symbol may be delisted
+  15 vacíos seguidos (1344 nuevos, quedan 34); espera 900 s
+300720.KS: No earnings dates found, symbol may be delisted
+450080.KS: No earnings dates found, symbol may be delisted
+456040.KS: No earnings dates found, symbol may be delisted
+457190.KS: No earnings dates found, symbol may be delisted
+489790.KS: No earnings dates found, symbol may be delisted
+CAM: No earnings dates found, symbol may be delisted
+CSG.AS: No earnings dates found, symbol may be delisted
+CSRA: No earnings dates found, symbol may be delisted
+DPW.F: No earnings dates found, symbol may be delisted
+DQ7A.IR: No earnings dates found, symbol may be delisted
+EG7.IR: No earnings dates found, symbol may be delisted
+EMC: No earnings dates found, symbol may be delisted
+FCIT.L: No earnings dates found, symbol may be delisted
+GRP.IR: No earnings dates found, symbol may be delisted
+IBS.LS: No earnings dates found, symbol may be delisted
+  15 vacíos seguidos (1344 nuevos, quedan 19); espera 900 s
+INFO: No earnings dates found, symbol may be delisted
+JIOFIN.NS: No earnings dates found, symbol may be delisted
+JUVE.MI: No earnings dates found, symbol may be delisted
+LISP.SW: No earnings dates found, symbol may be delisted
+MIO.IR: No earnings dates found, symbol may be delisted
+MLC.IR: No earnings dates found, symbol may be delisted
+MS.MI: No earnings dates found, symbol may be delisted
+NFX: No earnings dates found, symbol may be delisted
+OIZ.IR: No earnings dates found, symbol may be delisted
+PCL: No earnings dates found, symbol may be delisted
+PCT.L: No earnings dates found, symbol may be delisted
+POM: No earnings dates found, symbol may be delisted
+RO.SW: No earnings dates found, symbol may be delisted
+SMDS.L: No earnings dates found, symbol may be delisted
+SMT.L: No earnings dates found, symbol may be delisted
+  15 vacíos seguidos (1344 nuevos, quedan 4); espera 900 s
+SPLS: No earnings dates found, symbol may be delisted
+STI: No earnings dates found, symbol may be delisted
+TDSA.LS: No earnings dates found, symbol may be delisted
+UPR.IR: No earnings dates found, symbol may be delisted
+tickers con resultados: 2088 (+1344)
+pais
+AS     40
+AT     10
+AX     28
+BR     28
+CO     24
+DE     75
+HE     24
+HK     99
+IR     13
+KS    197
+L     148
+LS     18
+MC     46
+MI     50
+NS     73
+OL     38
+PA     74
+ST     60
+SW     60
+T     255
+TO     70
+TW      1
+US    631
+VI      8
+WA     18
