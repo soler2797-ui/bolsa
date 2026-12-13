@@ -192,7 +192,9 @@ def comprobar_yahoo(tickers, inicio="2013-06-01"):
     """{ticker: número de cierres} para los que Yahoo devuelve datos (con reintentos de bolsa.datos)."""
     sys.path.insert(0, RAIZ)
     from bolsa.datos import _descargar_yahoo
-    crudo = _descargar_yahoo(sorted(set(tickers)), inicio, rondas=4)
+    if not tickers:
+        return {}
+    crudo = _descargar_yahoo(sorted(set(tickers)), inicio, rondas=2)
     c = crudo.get("close", pd.DataFrame())
     return {t: int(c[t].notna().sum()) for t in c.columns if c[t].notna().sum() > 0}
 
@@ -204,7 +206,7 @@ def monedas_yahoo(tickers):
     import time
 
     def una(t):
-        for i in range(3):
+        for i in range(2):
             try:
                 tk = yf.Ticker(t)
                 tk.history(period="5d")
@@ -290,8 +292,24 @@ def main():
     grandes = pd.read_csv(os.path.join(RAIZ, "universos", "grandes.csv"))
     todos_cand.update(grandes.ticker)
 
-    print(f"Comprobando {len(todos_cand)} tickers en Yahoo...", flush=True)
-    con_datos = comprobar_yahoo(todos_cand)
+    # primero el candidato principal de cada fila; las alternativas, solo para las filas que fallan
+    principales = set(sp_cand.values()) | set(grandes.ticker)
+    for lst in filas_ind.values():
+        for _, filas in lst:
+            for f in filas:
+                if f["cand"]:
+                    principales.add(f["cand"][0])
+    print(f"Comprobando {len(principales)} tickers en Yahoo...", flush=True)
+    con_datos = comprobar_yahoo(principales)
+    resto = set()
+    for lst in filas_ind.values():
+        for _, filas in lst:
+            for f in filas:
+                if f["cand"] and not any(t in con_datos for t in f["cand"]):
+                    resto.update(f["cand"][1:])
+    resto -= principales
+    print(f"Comprobando {len(resto)} alternativas...", flush=True)
+    con_datos.update(comprobar_yahoo(resto))
 
     # nombres actuales -> ticker con datos (para tickers antiguos que cambiaron de código)
     por_nombre = {}
@@ -398,8 +416,10 @@ def main():
     pt.to_csv(os.path.join(RAIZ, "universos", "pertenencia.csv"), index=False)
 
     actuales = set(pt.loc[(pt.hasta == "") & pt.indice.isin(ACTUALES + ["grandes"]), "ticker"])
-    print(f"Consultando la moneda de {len(info)} tickers...", flush=True)
-    monedas = monedas_yahoo(info)
+    # la moneda solo es dudosa en Londres (peniques, libras, dólares o euros); el resto va por el sufijo
+    dudosos = [t for t in info if t.endswith(".L")]
+    print(f"Consultando la moneda de {len(dudosos)} tickers de Londres...", flush=True)
+    monedas = monedas_yahoo(dudosos)
     filas = []
     for t, d in sorted(info.items()):
         suf = t.rsplit(".", 1)[1] if "." in t else ""

@@ -32,21 +32,52 @@ def moneda(ticker):
     return "USD"
 
 
-def _descargar_lotes(tickers, inicio, tam=80, pausa=1.0):
+class _AvisosYahoo:
+    """Recoge los mensajes de error de yfinance para saber si Yahoo ha cortado por exceso de peticiones."""
+
+    def __enter__(self):
+        import logging
+        self.mensajes = []
+        captura = self
+
+        class H(logging.Handler):
+            def emit(self, rec):
+                captura.mensajes.append(rec.getMessage())
+        self.h = H(level=logging.ERROR)
+        self.log = logging.getLogger("yfinance")
+        self.log.addHandler(self.h)
+        return self
+
+    def __exit__(self, *a):
+        self.log.removeHandler(self.h)
+
+    @property
+    def limitado(self):
+        return any("Rate limited" in m or "Too Many Requests" in m for m in self.mensajes)
+
+
+def _descargar_lotes(tickers, inicio, tam=80, pausa=1.0, esperas=(60, 120, 300, 600)):
+    """Descarga por lotes. Si Yahoo corta por exceso de peticiones, espera y repite el lote."""
     import yfinance as yf
     trozos = []
     for i in range(0, len(tickers), tam):
         lote = tickers[i:i + tam]
-        df = None
-        for intento in range(3):
-            try:
-                df = yf.download(lote, start=inicio, auto_adjust=False, actions=True,
-                                 group_by="column", threads=True, progress=False,
-                                 multi_level_index=True)
+        for k in range(len(esperas) + 1):
+            df = None
+            with _AvisosYahoo() as av:
+                for intento in range(3):
+                    try:
+                        df = yf.download(lote, start=inicio, auto_adjust=False, actions=True,
+                                         group_by="column", threads=True, progress=False,
+                                         multi_level_index=True)
+                        break
+                    except Exception as e:  # red caída...
+                        print(f"  aviso: fallo descargando lote {i}: {e}; reintento")
+                        time.sleep(5 * (intento + 1))
+            if not av.limitado or k == len(esperas):
                 break
-            except Exception as e:  # red caída, límite de peticiones...
-                print(f"  aviso: fallo descargando lote {i}: {e}; reintento")
-                time.sleep(5 * (intento + 1))
+            print(f"  Yahoo limita las peticiones (lote {i}); espera de {esperas[k]} s", flush=True)
+            time.sleep(esperas[k])
         if df is not None and len(df):
             trozos.append(df)
         if pausa and i + tam < len(tickers):
@@ -64,6 +95,7 @@ def _descargar_yahoo(tickers, inicio, rondas=3):
             print(f"  {len(pendientes)} valores sin datos; se vuelven a pedir (ronda {ronda + 1})")
             time.sleep(30 * ronda)
         nuevos = _descargar_lotes(pendientes, inicio, tam=80 if ronda == 0 else 40, pausa=1.0 + 2 * ronda)
+        print(f"  ronda {ronda + 1}: {len(pendientes)} pedidos", flush=True)
         trozos += nuevos
         con = set()
         for df in nuevos:

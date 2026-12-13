@@ -1,0 +1,44 @@
+name: Backtest universo amplio
+
+# Compara las estrategias con la lista de grandes y con el universo amplio (pertenencia histórica a los índices).
+# Se lanza al cambiar herramientas/backtest_amplio.txt (primera línea: desde, segunda: hasta, tercera: estrategias).
+on:
+  workflow_dispatch:
+  push:
+    branches: [universo-ampliado]
+    paths: [herramientas/backtest_amplio.txt]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: backtest-amplio
+  cancel-in-progress: false
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Ejecutar backtest
+        run: |
+          DESDE=$(sed -n 1p herramientas/backtest_amplio.txt)
+          HASTA=$(sed -n 2p herramientas/backtest_amplio.txt)
+          SOLO=$(sed -n 3p herramientas/backtest_amplio.txt)
+          python ejecutar.py backtest --desde $DESDE --hasta $HASTA --solo $SOLO --carpeta docs/backtest_amplio 2>&1 | tee docs/backtest_amplio_log.txt
+          rm -f docs/backtest_amplio/estado.json
+      - name: Guardar resultados
+        if: always()
+        run: |
+          git config user.name "simulador-bot"
+          git config user.email "simulador-bot@users.noreply.github.com"
+          git add docs/backtest_amplio docs/backtest_amplio_log.txt || true
+          git diff --cached --quiet || git commit -m "Backtest universo amplio"
+          git pull --rebase --autostash
+          git push
