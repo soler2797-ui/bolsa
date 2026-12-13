@@ -6,8 +6,6 @@ Descargando 2368 valores desde 2014-01-01...
   ronda 3: 1 pedidos
   ronda 1: 14 pedidos
   Sin datos (1): ROG.SW
-momentum: 97,875 €
+momentum: 94,839 €
 momentum_amplio: 31,824 €
-momentum_amplio_hoy: 74,214 €
-azar_grandes: 25,142 €
-azar_amplio: 30,424 €
+momentum_amplio_hoy_hist: 243,911 €
