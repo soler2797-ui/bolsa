@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+
+				<link rel="stylesheet" href="/css/app.css?id=1c642f9c1543e5d05ed1151301e5d31e">
+		<script src="/js/app.js?id=37d56e541019f3ed9e605bfae25cd6f5" defer></script>
+
+				<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+
+																
+		<title>Trump’s Truth</title>
+
+					<meta name="description" content="Trump’s Truth is a searchable archive of Donald Trump’s posts on TRUTH Social.">
+		
+					<link rel="canonical" href="https://www.trumpstruth.org/">
+				<link rel="alternate" type="application/rss+xml" title="Trump’s Truth - Latest Posts" href="https://www.trumpstruth.org/feed">
+
+		
+			<link rel="apple-touch-icon" sizes="180x180" href="https://www.trumpstruth.org/img/site-icons/apple-touch-icon.png">
+			<link rel="icon" type="image/png" sizes="32x32" href="https://www.trumpstruth.org/img/site-icons/favicon-32x32.png">
+			<link rel="icon" type="image/png" sizes="16x16" href="https://www.trumpstruth.org/img/site-icons/favicon-16x16.png">
+			<link rel="manifest" href="https://www.trumpstruth.org/img/site-icons/site.webmanifest">
+			<meta name="msapplication-TileColor" content="#da532c">
+			<meta name="theme-color" content="#ffffff">
+
+		
+		
+			<meta property="og:site_name" content="Trump’s Truth">
+
+			<meta property="og:title" content="Trump’s Truth">
+
+							<meta property="og:description" content="Trump&#x2019;s&#x20;Truth&#x20;is&#x20;a&#x20;searchable&#x20;archive&#x20;of&#x20;Donald&#x20;Trump&#x2019;s&#x20;posts&#x20;on&#x20;TRUTH&#x20;Social.">
+			
+			<meta property="og:type" content="website">
+			<meta property="og:locale" content="en_US">
+			<meta property="og:url" content="https://www.trumpstruth.org/">
+			
+			<meta name="twitter:card" content="summary_large_image">
+			<meta name="twitter:title" content="Trump’s Truth">
+							<meta name="twitter:description" content="Trump&#x2019;s&#x20;Truth&#x20;is&#x20;a&#x20;searchable&#x20;archive&#x20;of&#x20;Donald&#x20;Trump&#x2019;s&#x20;posts&#x20;on&#x20;TRUTH&#x20;Social.">
+			
+			<meta property="og:image" content="https://www.trumpstruth.org/img/open-graph.jpg">
+							<meta property="og:image:secure_url" content="https://www.trumpstruth.org/img/open-graph.jpg">
+						<meta property="og:image:type" content="image/jpeg">
+							<meta property="og:image:width" content="2000">
+										<meta property="og:image:height" content="1000">
+						<meta property="og:image:alt" content="Trump’s Truth social preview">
+			<meta name="twitter:image" content="https://www.trumpstruth.org/img/open-graph.jpg">
+			<meta name="twitter:image:alt" content="Trump’s Truth social preview">
+
+		
+				
+					<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.trumpstruth.org/#website","url":"https://www.trumpstruth.org/","name":"Trump’s Truth","description":"Trump’s Truth is a searchable archive of Donald Trump’s posts on TRUTH Social.","publisher":{"@id":"https://www.trumpstruth.org/#publisher"}},{"@type":"Organization","@id":"https://www.trumpstruth.org/#publisher","name":"Defending Democracy Together","url":"https://www.defendingdemocracytogether.org/"}]}</script>
+		
+				
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-473B4XHD1X"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-473B4XHD1X');
+</script>
+
+
+	</head>
+	<body>
+
+		
+			<div class="side-menu" id="side-menu">
+
+				<nav class="side-nav side-nav--strong">
+
+	<ul class="side-nav__list">
+
+		<li class="side-nav__item">
+			<a href="/search" class="side-nav__link">
+				<i class="fas fa-search"></i>&nbsp;&nbsp; Search the Archive
+			</a>
+		</li>
+
+		<li class="side-nav__item">
+			<a href="/about" class="side-nav__link">
+				<i class="fas fa-info-circle"></i>&nbsp;&nbsp; About the Site
+			</a>
+		</li>
+
+		<li class="side-nav__item">
+			<a href="/faq" class="side-nav__link">
+				<i class="fas fa-list"></i>&nbsp;&nbsp; FAQ
+			</a>
+		</li>
+
+		<li class="side-nav__item">
+			<a href="https://www.trumpstruth.org/stats" class="side-nav__link">
+				<i class="fas fa-chart-line"></i>&nbsp;&nbsp; Stats
+			</a>
+		</li>
+
+	</ul>
+
+</nav>
+
+<div class="side-nav__text">
+	Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions.
+</div>
+
+			</div>
+
+			<div class="body-container" id="body-container">
+
+				<div class="main-header" id="main-header">
+
+					<div class="container">
+
+						<div class="main-header__inner">
+
+							<div class="main-header__left">
+
+								<div class="side-menu-toggle js-side-menu-toggle">
+									<i class="fa-solid fa-bars"></i>
+									<div class="sr-only">Menu</div>
+								</div>
+
+								<div class="site-logo">
+									<a href="https://www.trumpstruth.org">
+										<img src="https://www.trumpstruth.org/img/logo.svg" alt="Trump’s Truth" id="site-logo">
+									</a>
+								</div>
+							</div>
+
+														<div class="main-header__right">
+								<form method="GET" action="https://www.trumpstruth.org/search" class="header-search">
+									<input class="header-search__input" type="search" spellcheck="false" autocorrect="false" name="query" placeholder="Search Truths">
+									<button class="header-search__submit" type="submit"><i class="fa-solid fa-magnifying-glass"></i><span class="sr-only">Submit</span></button>
+								</form>
+							</div>
+							
+						</div>
+
+					</div>
+
+				</div>
+
+				<div class="main-body" id="main-body">
+
+					<div class="container">
+
+						<div class="main-body__inner">
+
+							<div class="main-body__sidebar">
+
+								<div class="side-navs-container">
+
+									<nav class="side-nav side-nav--strong">
+
+	<ul class="side-nav__list">
+
+		<li class="side-nav__item">
+			<a href="/search" class="side-nav__link">
+				<i class="fas fa-search"></i>&nbsp;&nbsp; Search the Archive
+			</a>
+		</li>
+
+		<li class="side-nav__item">
+			<a href="/about" class="side-nav__link">
+				<i class="fas fa-info-circle"></i>&nbsp;&nbsp; About the Site
+			</a>
+		</li>
+
+		<li class="side-nav__item">
+			<a href="/faq" class="side-nav__link">
+				<i class="fas fa-list"></i>&nbsp;&nbsp; FAQ
+			</a>
+		</li>
+
+		<li class="side-nav__item">
+			<a href="https://www.trumpstruth.org/stats" class="side-nav__link">
+				<i class="fas fa-chart-line"></i>&nbsp;&nbsp; Stats
+			</a>
+		</li>
+
+	</ul>
+
+</nav>
+
+<div class="side-nav__text">
+	Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions.
+</div>
+
+								</div>
+
+							</div>
+
+							<div class="main-body__content">
+
+								
+    <section class="archive-intro" aria-labelledby="latest-posts-heading">
+        <p class="archive-intro__description">An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions.</p>
+        <h1 id="latest-posts-heading">Latest posts</h1>
+    </section>
+
+			<div class="statuses">
+							
+	<div class="status" data-status-url="https://www.trumpstruth.org/statuses/43946">
+
+		<div class="status__header">
+
+			<div class="status-header__left">
+
+				<div class="status-info">
+
+					<div class="status-info__media">
+						<a href="#">
+							<img src="https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/accounts/avatars/107/780/257/626/128/497/original/454286ac07a6f6e6.jpeg" alt="Profile image for Donald J. Trump" class="status-info__avatar">
+						</a>
+					</div>
+
+					<div class="status-info__body">
+
+						<a href="#" class="status-info__account-name">
+							Donald J. Trump
+						</a>
+
+						<div class="status-info__meta">
+						<a href="#" class="status-info__meta-item">@realDonaldTrump</a> · <a href="https://www.trumpstruth.org/statuses/43946" class="status-info__meta-item"><time datetime="2026-12-13T03:31:04+00:00">December 12, 2026, 10:31 PM</time></a>
+						</div>
+
+						
+					</div>
+
+				</div>
+
+			</div>
+
+			<div class="status-header__right">
+
+				<a href="https://truthsocial.com/@realDonaldTrump/117776886329375484" target="_blank" class="status__external-link">
+					<i class="fa-solid fa-arrow-up-right-from-square"></i>&nbsp; Original Post
+				</a>
+
+			</div>
+
+		</div>
+
+		<div class="status__body">
+
+			
+			
+				<div class="status__attachments ">
+
+					
+						
+							<div class="status-attachment status-attachment--image">
+
+								<a href="https://truth-archive.us-iad-1.linodeobjects.com/attachments/19211/8aba34fa95936b11-b883cd7ef94f.jpg" class="status-attachment__link" data-fancybox="gallery_43946">
+									<img src="https://truth-archive.us-iad-1.linodeobjects.com/attachments/19211/8aba34fa95936b11-b883cd7ef94f.jpg" alt="A&#x20;large&#x20;stadium&#x20;is&#x20;filled&#x20;with&#x20;spectators&#x20;watching&#x20;a&#x20;football&#x20;game.&#x20;The&#x20;field&#x20;is&#x20;marked&#x20;with&#x20;numbers&#x20;and&#x20;logos,&#x20;and&#x20;players&#x20;are&#x20;visible&#x20;on&#x20;the&#x20;field.&#x20;Overhead,&#x20;an&#x20;airplane&#x20;is&#x20;flying&#x20;in&#x20;the&#x20;night&#x20;sky.&#x20;Stadium&#x20;advertisements&#x20;include&#x20;&quot;MetLife,&quot;&#x20;&quot;American&#x20;Express,&quot;&#x20;and&#x20;&quot;MOODY&#x27;S.&quot;" title="A&#x20;large&#x20;stadium&#x20;is&#x20;filled&#x20;with&#x20;spectators&#x20;watching&#x20;a&#x20;football&#x20;game.&#x20;The&#x20;field&#x20;is&#x20;marked&#x20;with&#x20;numbers&#x20;and&#x20;logos,&#x20;and&#x20;players&#x20;are&#x20;visible&#x20;on&#x20;the&#x20;field.&#x20;Overhead,&#x20;an&#x20;airplane&#x20;is&#x20;flying&#x20;in&#x20;the&#x20;night&#x20;sky.&#x20;Stadium&#x20;advertisements&#x20;include&#x20;&quot;MetLife,&quot;&#x20;&quot;American&#x20;Express,&quot;&#x20;and&#x20;&quot;MOODY&#x27;S.&quot;" class="status-attachment__image" loading="lazy">
+								</a>
+                                
+							</div>
+
+						
+					
+				</div>
+
+			
+			
+			
+			
+		</div>
+
+		<div class="status__footer"></div>
+
+	</div>
+
+							
+	<div class="status" data-status-url="https://www.trumpstruth.org/statuses/43945">
+
+		<div class="status__header">
+
+			<div class="status-header__left">
+
+				<div class="status-info">
+
+					<div class="status-info__media">
+						<a href="#">
+							<img src="https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/accounts/avatars/107/780/257/626/128/497/original/454286ac07a6f6e6.jpeg" alt="Profile image for Donald J. Trump" class="status-info__avatar">
+						</a>
+					</div>
+
+					<div class="status-info__body">
+
+						<a href="#" class="status-info__account-name">
+							Donald J. Trump
+						</a>
+
+						<div class="status-info__meta">
+						<a href="#" class="status-info__meta-item">@realDonaldTrump</a> · <a href="https://www.trumpstruth.org/statuses/43945" class="status-info__meta-item"><time datetime="2026-12-13T03:06:10+00:00">December 12, 2026, 10:06 PM</time></a>
+						</div>
+
+						
+					</div>
+
+				</div>
+
+			</div>
+
+			<div class="status-header__right">
+
+				<a href="https://truthsocial.com/@realDonaldTrump/117776788377315874" target="_blank" class="status__external-link">
+					<i class="fa-solid fa-arrow-up-right-from-square"></i>&nbsp; Original Post
+				</a>
+
+			</div>
+
+		</div>
+
+		<div class="status__body">
+
+							<div class="status__content" data-post-preview><p>Congratulations to Gabe Firment and Blake Miguez on their Big Wins in Louisiana tonight. So proud of them — They will be fantastic new Members of Congress! President DONALD J. TRUMP</p></div>
+                <button type="button" class="post-preview-toggle" aria-expanded="false" hidden>Read full post</button>			
+			
+			
+			
+			
+		</div>
+
+		<div class="status__footer"></div>
+
+	</div>
+
+							
+	<div class="status" data-status-url="https://www.trumpstruth.org/statuses/43944">
+
+		<div class="status__header">
+
+			<div class="status-header__left">
+
+				<div class="status-info">
+
+					<div class="status-info__media">
+						<a href="#">
+							<img src="https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/accounts/avatars/107/780/257/626/128/497/original/454286ac07a6f6e6.jpeg" alt="Profile image for Donald J. Trump" class="status-info__avatar">
+						</a>
+					</div>
+
+					<div class="status-info__body">
+
+						<a href="#" class="status-info__account-name">
+							Donald J. Trump
+						</a>
+
+						<div class="status-info__meta">
+						<a href="#" class="status-info__meta-item">@realDonaldTrump</a> · <a href="https://www.trumpstruth.org/statuses/43944" class="status-info__meta-item"><time datetime="2026-12-13T01:36:37+00:00">December 12, 2026, 8:36 PM</time></a>
+						</div>
+
+						
+					</div>
+
+				</div>
+
+			</div>
+
+			<div class="status-header__right">
+
+				<a href="https://truthsocial.com/@realDonaldTrump/117776436242262379" target="_blank" class="status__external-link">
+					<i class="fa-solid fa-arrow-up-right-from-square"></i>&nbsp; Original Post
+				</a>
+
+			</div>
+
+		</div>
+
+		<div class="status__body">
+
+							<div class="status__content" data-post-preview></div>
+                <button type="button" class="post-preview-toggle" aria-expanded="false" hidden>Read full post</button>			
+			
+				<div class="status__attachments  status__attachments--multi ">
+
+					
+						
+							<div class="status-attachment status-attachment--image">
+
+								<a href="https://truth-archive.us-iad-1.linodeobjects.com/attachments/19209/7d743f9dcd2325ac-c9089078e770.jpg" class="status-attachment__link" data-fancybox="gallery_43944">
+									<img src="https://truth-archive.us-iad-1.linodeobjects.com/attachments/19209/7d743f9dcd2325ac-c9089078e770.jpg" alt="A&#x20;large,&#x20;white,&#x20;fluted&#x20;column&#x20;base&#x20;is&#x20;secured&#x20;on&#x20;a&#x20;flatbed&#x20;truck&#x20;with&#x20;chains&#x20;and&#x20;wooden&#x20;supports.&#x20;The&#x20;truck&#x20;appears&#x20;to&#x20;be&#x20;in&#x20;an&#x20;urban&#x20;setting&#x20;with&#x20;a&#x20;building&#x20;and&#x20;crane&#x20;visible&#x20;in&#x20;the&#x20;background.&#x20;The&#x20;image&#x20;has&#x20;social&#x20;media&#x20;interface&#x20;elements,&#x20;including&#x20;a&#x20;profile&#x20;picture,&#x20;heart&#x20;icon&#x20;with&#x20;&quot;10&quot;&#x20;likes,&#x20;comment&#x20;icon&#x20;with&#x20;&quot;3&quot;&#x20;comments,&#x20;and&#x20;a&#x20;repost&#x20;button.&#x20;Text&#x20;on&#x20;the&#x20;image&#x20;reads&#x20;&quot;10g&#x20;The&#x20;Great&quot;&#x20;with&#x20;symbols&#x20;next&#x20;to&#x20;it." title="A&#x20;large,&#x20;white,&#x20;fluted&#x20;column&#x20;base&#x20;is&#x20;secured&#x20;on&#x20;a&#x20;flatbed&#x20;truck&#x20;with&#x20;chains&#x20;and&#x20;wooden&#x20;supports.&#x20;The&#x20;truck&#x20;appears&#x20;to&#x20;be&#x20;in&#x20;an&#x20;urban&#x20;setting&#x20;with&#x20;a&#x20;building&#x20;and&#x20;crane&#x20;visible&#x20;in&#x20;the&#x20;background.&#x20;The&#x20;image&#x20;has&#x20;social&#x20;media&#x20;interface&#x20;elements,&#x20;including&#x20;a&#x20;profile&#x20;picture,&#x20;heart&#x20;icon&#x20;with&#x20;&quot;10&quot;&#x20;likes,&#x20;comment&#x20;icon&#x20;with&#x20;&quot;3&quot;&#x20;comments,&#x20;and&#x20;a&#x20;repost&#x20;button.&#x20;Text&#x20;on&#x20;the&#x20;image&#x20;reads&#x20;&quot;10g&#x20;The&#x20;Great&quot;&#x20;with&#x20;symbols&#x20;next&#x20;to&#x20;it." class="status-attachment__image" loading="lazy">
+								</a>
+                                
+							</div>
+
+						
+					
+						
+							<div class="status-attachment status-attachment--image">
+
+								<a href="https://truth-archive.us-iad-1.linodeobjects.com/attachments/19210/15e33acfd5b834e9-e6c24ff48126.jpg" class="status-attachment__link" data-fancybox="gallery_43944">
+									<img src="https://truth-archive.us-iad-1.linodeobjects.com/attachments/19210/15e33acfd5b834e9-e6c24ff48126.jpg" alt="A&#x20;large&#x20;flatbed&#x20;truck&#x20;is&#x20;transporting&#x20;oversized,&#x20;fluted&#x20;white&#x20;columns&#x20;secured&#x20;with&#x20;straps.&#x20;The&#x20;scene&#x20;appears&#x20;to&#x20;be&#x20;on&#x20;a&#x20;city&#x20;street&#x20;with&#x20;a&#x20;building&#x20;and&#x20;construction&#x20;cranes&#x20;visible&#x20;in&#x20;the&#x20;background.&#x20;Overlay&#x20;elements&#x20;include&#x20;user&#x20;interface&#x20;icons&#x20;indicating&#x20;likes,&#x20;comments,&#x20;saves,&#x20;and&#x20;shares,&#x20;with&#x20;a&#x20;username&#x20;displayed&#x20;as&#x20;&quot;10g&#x20;The&#x20;Great&quot;&#x20;accompanied&#x20;by&#x20;cloud&#x20;and&#x20;megaphone&#x20;emojis." title="A&#x20;large&#x20;flatbed&#x20;truck&#x20;is&#x20;transporting&#x20;oversized,&#x20;fluted&#x20;white&#x20;columns&#x20;secured&#x20;with&#x20;straps.&#x20;The&#x20;scene&#x20;appears&#x20;to&#x20;be&#x20;on&#x20;a&#x20;city&#x20;street&#x20;with&#x20;a&#x20;building&#x20;and&#x20;construction&#x20;cranes&#x20;visible&#x20;in&#x20;the&#x20;background.&#x20;Overlay&#x20;elements&#x20;include&#x20;user&#x20;interface&#x20;icons&#x20;indicating&#x20;likes,&#x20;comments,&#x20;saves,&#x20;and&#x20;shares,&#x20;with&#x20;a&#x20;username&#x20;displayed&#x20;as&#x20;&quot;10g&#x20;The&#x20;Great&quot;&#x20;accompanied&#x20;by&#x20;cloud&#x20;and&#x20;megaphone&#x20;emojis." class="status-attachment__image" loading="lazy">
+								</a>
+                                
+							</div>
+
+						
+					
+				</div>
+
+			
+			
+			
+			
+				
+	<div class="status">
+
+		<div class="status__header">
+
+			<div class="status-header__left">
+
+				<div class="status-info">
+
+					<div class="status-info__media">
+						<a href="#">
+							<img src="https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/accounts/avatars/107/780/257/626/128/497/original/454286ac07a6f6e6.jpeg" alt="Profile image for Donald J. Trump" class="status-info__avatar">
+						</a>
+					</div>
+
+					<div class="status-info__body">
+
+						<a href="#" class="status-info__account-name">
+							Donald J. Trump
+						</a>
+
+						<div class="status-info__meta">
+						<a href="#" class="status-info__meta-item">@realDonaldTrump</a> · <a href="https://www.trumpstruth.org/statuses/43942" class="status-info__meta-item"><time datetime="2026-12-13T01:14:56+00:00">December 12, 2026, 8:14 PM</time></a>
+						</div>
+
+						
+					</div>
+
+				</div>
+
+			</div>
+
+			<div class="status-header__right">
+
+				<a href="https://truthsocial.com/@realDonaldTrump/117776350976512937" target="_blank" class="status__external-link">
+					<i class="fa-solid fa-arrow-up-right-from-square"></i>&nbsp; Original Post
+				</a>
+
+			</div>
+
+		</div>
+
+		<div class="status__body">
+
+							<div class="status__content"><p>Columns being delivered and assembled at what will be the Greatest, Safest, and Most Spectacular Ballroom anywhere in the World. The White House is beaming again! President DONALD J. TRUMP</p></div>
+                			
+			
+				<div class="status__attachments  status__attachments--multi ">
+
+					
+						
+							<div class="status-attachment status-attachment--image">
+
+								<a href="https://truth-archive.us-iad-1.linodeobjects.com/attachments/19205/8e2a7c7d03f0238c-386ce41bf974.jpg" class="status-attachment__link" data-fancybox="gallery_43942">
+									<img src="https://truth-archive.us-iad-1.linodeobjects.com/attachments/19205/8e2a7c7d03f0238c-386ce41bf974.jpg" alt="A&#x20;large&#x20;architectural&#x20;capital,&#x20;resembling&#x20;a&#x20;Corinthian&#x20;style&#x20;with&#x20;ornate&#x20;carvings&#x20;and&#x20;featuring&#x20;a&#x20;lion&#x27;s&#x20;head&#x20;in&#x20;the&#x20;center,&#x20;is&#x20;being&#x20;hoisted&#x20;by&#x20;chains.&#x20;It&#x20;is&#x20;set&#x20;against&#x20;the&#x20;backdrop&#x20;of&#x20;a&#x20;classical&#x20;building&#x20;with&#x20;columns&#x20;and&#x20;balustrades,&#x20;and&#x20;there&#x20;is&#x20;a&#x20;tree&#x20;with&#x20;sparse&#x20;branches&#x20;nearby.&#x20;The&#x20;scene&#x20;is&#
