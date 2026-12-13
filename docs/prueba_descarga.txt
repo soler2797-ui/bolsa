@@ -1,0 +1,10 @@
+Descargando 2375 valores desde 2014-12-13...
+  ronda 1: 2375 pedidos
+  1 valores sin datos; se vuelven a pedir (ronda 2)
+  ronda 2: 1 pedidos
+  1 valores sin datos; se vuelven a pedir (ronda 3)
+  ronda 3: 1 pedidos
+  ronda 1: 14 pedidos
+  Sin datos (1): ROG.SW
+Tiempo: 285 s; valores con datos: 2374; amplio: 1917
+Amplio sin datos (0): []
