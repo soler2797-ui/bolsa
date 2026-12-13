@@ -6,6 +6,9 @@ on:
     branches: [universo-ampliado]
     paths: [herramientas/prueba_descarga.txt]
 
+permissions:
+  contents: write
+
 concurrency:
   group: backtest-amplio
   cancel-in-progress: false
@@ -23,7 +26,7 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Descargar como la simulación diaria
         run: |
-          python - <<'PY'
+          python - <<'PY' 2>&1 | grep -v "possibly delisted\|YFPrice\|Failed download" | tee docs/prueba_descarga.txt
           import time, ejecutar
           t = time.time()
           univ, estrategias, m = ejecutar.preparar(True)
@@ -31,3 +34,11 @@ jobs:
           sin = [t for t in univ['amplio'] if t not in m.tickers]
           print(f"Amplio sin datos ({len(sin)}): {sin[:100]}")
           PY
+      - name: Guardar
+        run: |
+          git config user.name "simulador-bot"
+          git config user.email "simulador-bot@users.noreply.github.com"
+          git add docs/prueba_descarga.txt
+          git diff --cached --quiet || git commit -m "Prueba de descarga"
+          git pull --rebase --autostash
+          git push
