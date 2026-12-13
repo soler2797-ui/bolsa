@@ -67,7 +67,18 @@ RENOMBRADOS_SP500 = {
     "CDAY": "DAY", "PEAK": "DOC", "RE": "EG", "HCP": "DOC", "COG": "CTRA", "NLOK": "GEN", "SYMC": "GEN",
     "FBHS": "FBIN", "JEC": "J", "HRS": "LHX", "CBS": "PARA", "VIAC": "PARA", "UTX": "RTX", "PCLN": "BKNG",
     "DWDP": "DD", "BBT": "TFC", "ADS": "BFH", "LB": "BBWI", "HFC": "DINO", "PX": "LIN",
-    "DISCA": "WBD", "SQ": "XYZ", "CTL": "LUMN", "GPS": "GAP", "TMK": "GL",
+    "DISCA": "WBD", "SQ": "XYZ", "CTL": "LUMN", "GPS": "GAP", "TMK": "GL", "BK": "BNY", "FI": "FISV",
+}
+# Tickers antiguos de otros índices que hoy cotizan con otro código (misma empresa)
+ALIAS = {
+    "FP.PA": "TTE.PA", "EI.PA": "EL.PA", "GSZ.PA": "ENGI.PA", "EAD.PA": "AIR.PA", "PP.PA": "KER.PA",
+    "UL.PA": "URW.PA", "UL.AS": "URW.PA", "URW.AS": "URW.PA", "LHN.SW": "HOLN.SW", "LHN.PA": "HOLN.SW",
+    "ROG.SW": "RO.SW", "BLT.L": "BHP.L", "RDSA.AS": "SHELL.AS", "RDSA.L": "SHEL.L", "RDSB.L": "SHEL.L",
+    "AH.AS": "AD.AS", "DAI.DE": "MBG.DE", "CUK.L": "CCL.L", "GSZ.BR": "ENGI.PA", "DSM.AS": "DSFIR.AS",
+    "SHB-A.ST": "SHB-A.ST", "STL.OL": "EQNR.OL", "MHG.OL": "MOWI.OL", "TL5.MC": "MFEB.MI",
+    "GAS.MC": "NTGY.MC", "REE.MC": "RED.MC", "FCA.MI": "STLAM.MI", "F.MI": "STLAM.MI", "FNC.MI": "LDO.MI",
+    "SGRE.MC": "SGRE.MC", "BELG.BR": "PROX.BR", "DELB.BR": "AD.AS", "HDFC.NS": "HDFCBANK.NS",
+    "ZOMATO.NS": "ETERNAL.NS", "LTIM.NS": "LTIM.NS",
 }
 
 
@@ -105,6 +116,8 @@ def completar_codigos(inst, tam):
     dicc = {}
     for _, filas in inst:
         for f in filas:
+            if re.fullmatch(r"(SSE|CSE|HEX)\d+", f["codigo"]):  # identificador interno de Nasdaq Nordic
+                f["codigo"] = ""
             if f["codigo"] and f["nombre"]:
                 dicc.setdefault(normalizar(f["nombre"]), f["codigo"])
     validas = []
@@ -123,6 +136,11 @@ def completar_codigos(inst, tam):
 
 def candidatos_yahoo(ind, f):
     """Tickers de Yahoo que se prueban, en orden, para una fila de un índice."""
+    res = _candidatos(ind, f)
+    return [ALIAS[t] for t in res if t in ALIAS] + [t for t in res if t not in ALIAS]
+
+
+def _candidatos(ind, f):
     cod = re.sub(r"^[A-Za-z ]+:\s*", "", f["codigo"].strip())  # "FWB: ADS" -> "ADS"
     cod = cod.split(",")[0].split(" / ")[0].strip()
     if ind == "stoxx600":
