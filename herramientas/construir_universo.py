@@ -116,8 +116,6 @@ def completar_codigos(inst, tam):
     dicc = {}
     for _, filas in inst:
         for f in filas:
-            if re.fullmatch(r"(SSE|CSE|HEX)\d+", f["codigo"]):  # identificador interno de Nasdaq Nordic
-                f["codigo"] = ""
             if f["codigo"] and f["nombre"]:
                 dicc.setdefault(normalizar(f["nombre"]), f["codigo"])
     validas = []
@@ -141,6 +139,8 @@ def candidatos_yahoo(ind, f):
 
 
 def _candidatos(ind, f):
+    if re.fullmatch(r"(SSE|CSE|HEX)\d+", f["codigo"]):  # identificador interno de Nasdaq Nordic: se busca por nombre
+        return []
     cod = re.sub(r"^[A-Za-z ]+:\s*", "", f["codigo"].strip())  # "FWB: ADS" -> "ADS"
     cod = cod.split(",")[0].split(" / ")[0].strip()
     if ind == "stoxx600":
@@ -329,14 +329,26 @@ def main():
     print(f"Comprobando {len(resto)} alternativas...", flush=True)
     con_datos.update(comprobar_yahoo(resto))
 
-    # nombres actuales -> ticker con datos (para tickers antiguos que cambiaron de código)
+    # nombres -> ticker con datos (para tickers antiguos que cambiaron de código); primero las versiones recientes
     por_nombre = {}
     for ind, lst in filas_ind.items():
-        for fecha, filas in lst[-1:]:
+        for fecha, filas in reversed(lst):
             for f in filas:
                 ok = [t for t in f["cand"] if t in con_datos]
                 if ok and f["nombre"]:
                     por_nombre.setdefault(normalizar(f["nombre"]), ok[0])
+    palabras = [(set(k.split()), t) for k, t in por_nombre.items() if k]
+
+    def buscar_nombre(ind, nombre):
+        n = normalizar(nombre)
+        if n in por_nombre:
+            return por_nombre[n]
+        q = set(n.split())
+        if not q:
+            return None
+        sufs = {SUFIJO_INDICE.get(ind)} | set(ALTERNATIVOS.get(ind, []))
+        hits = {t for w, t in palabras if (q <= w or w <= q) and t.rsplit(".", 1)[-1] in sufs}
+        return hits.pop() if len(hits) == 1 else None
 
     info = {}           # ticker -> dict(nombre, sector, indices)
     tramos = []         # (ticker, indice, desde, hasta)
@@ -347,7 +359,7 @@ def main():
         ok = [t for t in f["cand"] if t in con_datos]
         if ok:
             return ok[0]
-        t = por_nombre.get(normalizar(f["nombre"]))
+        t = buscar_nombre(ind, f["nombre"])
         return t if t in con_datos else None
 
     for ind, lst in filas_ind.items():
