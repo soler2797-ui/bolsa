@@ -88,7 +88,7 @@ def backtest(desde, hasta=None, con_pequenas=False, mercado=None, carpeta=None, 
     """solo: lista de estrategias que se prueban (por defecto, todas las del backtest)."""
     carpeta = carpeta or os.path.join(RAIZ, "resultados_backtest")
     if solo:  # solo se descargan los precios de esas estrategias
-        config.ESTRATEGIAS_ACTIVAS = [n for n in config.ESTRATEGIAS_ACTIVAS if n in solo]
+        config.ESTRATEGIAS_ACTIVAS = list(solo)
     atras = config.REBOTE["anios_atras"] + 1 if "rebote" in config.ESTRATEGIAS_ACTIVAS else 2
     anios = (dt.date.today() - pd.Timestamp(desde).date()).days / 365.25 + atras
     univ, estrategias, m = preparar(con_pequenas, mercado, anios, desde=desde)

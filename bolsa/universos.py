@@ -90,6 +90,7 @@ def cargar(refrescar_pequenas=True, desde=None):
     if os.path.exists(F_AMPLIO):
         from .datos import MONEDAS_CONOCIDAS
         a = pd.read_csv(F_AMPLIO, dtype=str).fillna("")
+        universos["amplio_hoy"] = list(a.ticker[a.actual == "1"])  # lista de hoy, sin pertenencia (control)
         if desde is None:
             universos["amplio"] = list(a.ticker[a.actual == "1"])
         else:
@@ -101,7 +102,7 @@ def cargar(refrescar_pequenas=True, desde=None):
             if mo in MONEDAS_VALIDAS:
                 MONEDAS_CONOCIDAS[t] = mo
     else:
-        universos["amplio"] = []
+        universos["amplio"] = universos["amplio_hoy"] = []
     if refrescar_pequenas:
         viejo = (not os.path.exists(F_PEQUENAS) or
                  (dt.datetime.now().timestamp() - os.path.getmtime(F_PEQUENAS)) / 86400 > config.PEQUENAS["dias_refresco"])

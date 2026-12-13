@@ -31,8 +31,8 @@ jobs:
           DESDE=$(sed -n 1p herramientas/backtest_amplio.txt)
           HASTA=$(sed -n 2p herramientas/backtest_amplio.txt)
           SOLO=$(sed -n 3p herramientas/backtest_amplio.txt)
-          python ejecutar.py backtest --desde $DESDE --hasta $HASTA --solo $SOLO --carpeta docs/backtest_amplio 2>&1 | tee docs/backtest_amplio_log.txt
-          rm -f docs/backtest_amplio/estado.json
+          python ejecutar.py backtest --desde $DESDE --hasta $HASTA --solo $SOLO --carpeta docs/backtest_amplio/$(sed -n 4p herramientas/backtest_amplio.txt) 2>&1 | tee docs/backtest_amplio_log.txt
+          find docs/backtest_amplio -name estado.json -delete
       - name: Guardar resultados
         if: always()
         run: |
