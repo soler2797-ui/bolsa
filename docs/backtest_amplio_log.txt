@@ -1,11 +1,11 @@
-Descargando 2368 valores desde 2014-01-01...
-  ronda 1: 2368 pedidos
-  1 valores sin datos; se vuelven a pedir (ronda 2)
-  ronda 2: 1 pedidos
-  1 valores sin datos; se vuelven a pedir (ronda 3)
-  ronda 3: 1 pedidos
+Descargando 2370 valores desde 2014-01-01...
+  ronda 1: 2370 pedidos
   ronda 1: 14 pedidos
-  Sin datos (1): ROG.SW
-momentum: 94,839 €
-momentum_amplio: 31,824 €
-momentum_amplio_hoy_hist: 243,911 €
+momentum_amplio: 30,653 €
+momentum_semaforo_amplio: 21,526 €
+momentum_reserva_amplio: 35,572 €
+puntuacion_fija_amplio: 51,847 €
+azar_amplio: 35,792 €
+ref_mundo: 33,564 €
+ref_sp500: 37,910 €
+ref_europa: 21,314 €
