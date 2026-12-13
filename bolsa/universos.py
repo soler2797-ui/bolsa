@@ -9,6 +9,33 @@ import config
 RAIZ = os.path.dirname(os.path.dirname(__file__))
 F_GRANDES = os.path.join(RAIZ, "universos", "grandes.csv")
 F_PEQUENAS = os.path.join(RAIZ, "universos", "pequenas.csv")
+F_AMPLIO = os.path.join(RAIZ, "universos", "amplio.csv")
+MONEDAS_VALIDAS = {"EUR", "USD", "GBp", "GBP", "CAD", "CHF", "SEK", "DKK", "NOK", "JPY", "HKD", "AUD", "KRW", "INR",
+                   "PLN", "TWD"}
+F_PERTENENCIA = os.path.join(RAIZ, "universos", "pertenencia.csv")
+
+
+class Pertenencia:
+    """Fechas en las que cada acción estaba en alguno de los índices del universo amplio.
+
+    pertenencia.csv tiene una fila por tramo: ticker, indice, desde, hasta (vacío = sigue dentro).
+    Una acción sin ningún tramo que cubra la fecha no se puede comprar ese día.
+    """
+
+    def __init__(self, ruta):
+        self.tramos = {}
+        if not os.path.exists(ruta):
+            return
+        p = pd.read_csv(ruta, dtype=str).fillna("")
+        for t, de, ha in zip(p.ticker, p.desde, p.hasta):
+            self.tramos.setdefault(t, []).append((pd.Timestamp(de), pd.Timestamp(ha) if ha else pd.Timestamp.max))
+        self._dia = (None, None)
+
+    def miembros(self, d):
+        """Conjunto de tickers que estaban dentro el día d (se guarda el último día pedido)."""
+        if self._dia[0] != d:
+            self._dia = (d, {t for t, ts in self.tramos.items() if any(a <= d <= b for a, b in ts)})
+        return self._dia[1]
 
 
 def buscar_pequenas():
@@ -53,10 +80,28 @@ def buscar_pequenas():
         print("No se ha podido actualizar la lista de acciones pequeñas; se mantiene la anterior")
 
 
-def cargar(refrescar_pequenas=True):
+def cargar(refrescar_pequenas=True, desde=None):
+    """Listas de acciones. desde=None (simulación diaria): del universo amplio solo las que están hoy en su índice.
+    Con fecha (backtest): todas las que han estado en algún índice desde esa fecha."""
     g = pd.read_csv(F_GRANDES)
     universos = dict(grandes=list(g.ticker), sectores=dict(zip(g.ticker, g.sector)),
                      nombres=dict(zip(g.ticker, g.nombre)))
+    universos["pertenencia"] = per = Pertenencia(F_PERTENENCIA)
+    if os.path.exists(F_AMPLIO):
+        from .datos import MONEDAS_CONOCIDAS
+        a = pd.read_csv(F_AMPLIO, dtype=str).fillna("")
+        if desde is None:
+            universos["amplio"] = list(a.ticker[a.actual == "1"])
+        else:
+            d0 = pd.Timestamp(desde)
+            universos["amplio"] = [t for t in a.ticker if any(b >= d0 for _, b in per.tramos.get(t, []))]
+        for t, n, se, mo in zip(a.ticker, a.nombre, a.sector, a.moneda):
+            universos["nombres"].setdefault(t, n)
+            universos["sectores"].setdefault(t, se)
+            if mo in MONEDAS_VALIDAS:
+                MONEDAS_CONOCIDAS[t] = mo
+    else:
+        universos["amplio"] = []
     if refrescar_pequenas:
         viejo = (not os.path.exists(F_PEQUENAS) or
                  (dt.datetime.now().timestamp() - os.path.getmtime(F_PEQUENAS)) / 86400 > config.PEQUENAS["dias_refresco"])
@@ -70,8 +115,7 @@ def cargar(refrescar_pequenas=True):
         universos["pequenas"] = list(p.ticker)
         universos["pequenas_primera"] = dict(zip(p.ticker, p.primera_cotizacion))
         from .datos import MONEDAS_CONOCIDAS
-        validas = {"EUR", "USD", "GBp", "GBP", "CAD", "CHF", "SEK", "DKK", "NOK", "JPY", "HKD", "AUD"}
-        MONEDAS_CONOCIDAS.update({t: mo for t, mo in zip(p.ticker, p.moneda.fillna("")) if mo in validas})
+        MONEDAS_CONOCIDAS.update({t: mo for t, mo in zip(p.ticker, p.moneda.fillna("")) if mo in MONEDAS_VALIDAS})
         universos["nombres"].update(dict(zip(p.ticker, p.nombre.fillna(""))))
     else:
         universos["pequenas"] = []

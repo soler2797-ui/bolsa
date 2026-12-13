@@ -157,6 +157,9 @@ ESTRATEGIAS_ACTIVAS = [
     "rebote",
     "baja_volatilidad",
     "azar_grandes",
+    "momentum_amplio",
+    "puntuacion_fija_amplio",
+    "azar_amplio",
     *REFERENCIAS.keys(),
 ]
 # Estrategias que no se incluyen en el backtest (siguen en la simulación diaria)

@@ -10,6 +10,11 @@ from .datos import moneda
 from .motor import en_espera, tickers_ocupados, valor_cartera
 
 
+TXT_AMPLIO = (". Universo amplio: S&P 500, S&P/TSX 60, Stoxx Europe 600, Nikkei 225, Hang Seng, KOSPI 200, "
+              "Nifty 50, S&P/ASX 200 y la lista de grandes. Solo compra las que estaban en su índice ese día "
+              "(en el backtest, Europa por sus índices nacionales y Corea desde 2025; ver universos/informe_universo.md)")
+
+
 def primer_dia(m, d, periodo):
     """True si d es la primera sesión de la semana ('W') o del mes ('M') en el calendario."""
     i = m.fechas.get_loc(d)
@@ -67,12 +72,21 @@ class Seleccion(Base):
     def tickers_necesarios(self):
         return sorted(set().union(*[set(self.universos[u]) for u in self.universo]))
 
+    def validos(self, d):
+        """Tickers del universo que se pueden comprar el día d. En el universo amplio, solo los que
+        estaban en su índice ese día (así el backtest no compra lo que hoy es grande pero entonces no lo era)."""
+        ts = self.tickers_necesarios()
+        if "amplio" in self.universo:
+            dentro = self.universos["pertenencia"].miembros(d)
+            ts = [t for t in ts if t in dentro]
+        return ts
+
     def elegibles(self, est, d, m):
         ocupados = tickers_ocupados(est)
         c = m.close.loc[d]
         n = m.ind("n_sesiones").loc[d]
         res = []
-        for t in self.tickers_necesarios():
+        for t in self.validos(d):
             if t not in m.close.columns or t in ocupados:
                 continue
             if np.isnan(c.get(t, np.nan)) or n.get(t, 0) < self.sesiones_min:
@@ -119,6 +133,15 @@ class AzarGrandes(Seleccion):
     nombre = "azar_grandes"
     descripcion = "Grupo de control: acciones grandes al azar, cada semana se rellenan los huecos"
     frecuencia = "W"
+
+    def __init__(self, universos, nombre=None, universo=None, descripcion=None):
+        super().__init__(universos)
+        if nombre:
+            self.nombre = nombre
+        if universo:
+            self.universo = universo
+        if descripcion:
+            self.descripcion = descripcion
 
     def candidatos(self, est, d, m, tickers):
         rng = random.Random(f"{self.nombre}-{d.date()}")
@@ -172,19 +195,23 @@ class Puntuacion(Seleccion):
     """Puntuación = media de la posición en el ranking de cada señal (0 = la peor, 1 = la mejor)."""
     frecuencia = "W"
 
-    def __init__(self, universos, tamano_variable):
+    def __init__(self, universos, tamano_variable, amplio=False):
         super().__init__(universos)
         self.tamano_variable = tamano_variable
         self.nombre = "puntuacion_tamano" if tamano_variable else "puntuacion_fija"
+        if amplio:
+            self.nombre += "_amplio"
+            self.universo = ("amplio",)
         cfg = config.PUNTUACION
         self.descripcion = ("Puntuación con momentum 12 meses y volatilidad (media de rankings); compra las mejores "
                             f"con puntuación > {cfg['minimo']}" +
                             (f"; tamaño de x{cfg['tam_min']} a x{cfg['tam_max']} según la puntuación, máximo "
-                             f"{int(100 * cfg['max_posicion'])} % por posición" if tamano_variable else "; tamaño fijo"))
+                             f"{int(100 * cfg['max_posicion'])} % por posición" if tamano_variable else "; tamaño fijo")
+                            + (TXT_AMPLIO if amplio else ""))
 
     def candidatos(self, est, d, m, tickers):
         cfg = config.PUNTUACION
-        todos = [t for t in self.tickers_necesarios() if t in m.close.columns]
+        todos = [t for t in self.validos(d) if t in m.close.columns]
         rangos = []
         for senal in cfg["senales"]:
             v = m.ind(senal).loc[d, todos]
@@ -230,6 +257,15 @@ class Momentum(Seleccion):
     nombre = "momentum"
     descripcion = "Las que más han subido en 12 meses sin contar el último (cada semana se rellenan huecos)"
     frecuencia = "W"
+
+    def __init__(self, universos, nombre=None, universo=None, descripcion=None):
+        super().__init__(universos)
+        if nombre:
+            self.nombre = nombre
+        if universo:
+            self.universo = universo
+        if descripcion:
+            self.descripcion = descripcion
 
     def candidatos(self, est, d, m, tickers):
         mom = m.ind("mom12_1").loc[d]
@@ -634,6 +670,12 @@ def crear_estrategias(universos):
         "rebote": lambda: Rebote(universos),
         "baja_volatilidad": lambda: BajaVolatilidad(universos),
         "azar_grandes": lambda: AzarGrandes(universos),
+        "momentum_amplio": lambda: Momentum(universos, "momentum_amplio", ("amplio",),
+                                            Momentum.descripcion + TXT_AMPLIO),
+        "puntuacion_fija_amplio": lambda: Puntuacion(universos, tamano_variable=False, amplio=True),
+        "azar_amplio": lambda: AzarGrandes(universos, "azar_amplio", ("amplio",),
+                                           "Grupo de control del universo amplio: acciones al azar, cada semana se "
+                                           "rellenan los huecos" + TXT_AMPLIO),
     }
     for clave, (ticker, desc) in config.REFERENCIAS.items():
         disponibles[clave] = (lambda c=clave, t=ticker, de=desc: ComprarMantener(universos, c, t, de))

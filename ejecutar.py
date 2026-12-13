@@ -30,8 +30,8 @@ def _guardar(estados, ruta):
     os.replace(tmp, ruta)
 
 
-def preparar(con_pequenas=True, mercado=None, anios=None):
-    univ = universos.cargar(refrescar_pequenas=con_pequenas)
+def preparar(con_pequenas=True, mercado=None, anios=None, desde=None):
+    univ = universos.cargar(refrescar_pequenas=con_pequenas, desde=desde)
     if not con_pequenas:
         univ["pequenas"], univ["pequenas_primera"] = [], {}
     estrategias = crear_estrategias(univ)
@@ -87,7 +87,7 @@ def diario(mercado=None, carpeta_estado=None, ahora=None):
 def backtest(desde, hasta=None, con_pequenas=False, mercado=None, carpeta=None):
     carpeta = carpeta or os.path.join(RAIZ, "resultados_backtest")
     anios = (dt.date.today() - pd.Timestamp(desde).date()).days / 365.25 + config.REBOTE["anios_atras"] + 1
-    univ, estrategias, m = preparar(con_pequenas, mercado, anios)
+    univ, estrategias, m = preparar(con_pequenas, mercado, anios, desde=desde)
     estrategias = [e for e in estrategias if not getattr(e, "solo_diario", False)
                    and e.nombre not in config.EXCLUIR_BACKTEST]
     if con_pequenas:
@@ -114,7 +114,7 @@ def backtest(desde, hasta=None, con_pequenas=False, mercado=None, carpeta=None):
 def optimizar(desde, corte, hasta=None, carpeta=None, mercado=None):
     carpeta = carpeta or os.path.join(RAIZ, "resultados_optimizacion")
     anios = (dt.date.today() - pd.Timestamp(desde).date()).days / 365.25 + config.REBOTE["anios_atras"] + 1
-    univ, estrategias, m = preparar(False, mercado, anios)
+    univ, estrategias, m = preparar(False, mercado, anios, desde=desde)
     estrategias = [e for e in estrategias if not getattr(e, "solo_diario", False)]
     fechas = m.fechas[(m.fechas >= pd.Timestamp(desde)) & (m.fechas <= pd.Timestamp(hasta or "2100-01-01"))]
     return analisis.optimizar(estrategias, fechas, m, corte, carpeta)

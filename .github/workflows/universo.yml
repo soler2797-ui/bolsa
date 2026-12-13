@@ -1,0 +1,42 @@
+name: Construir universo amplio
+
+# Vuelve a leer la composición de los índices (Wikipedia y fja05680/sp500), comprueba los tickers en Yahoo
+# y guarda universos/amplio.csv, universos/pertenencia.csv y universos/informe_universo.md.
+on:
+  workflow_dispatch:
+  push:
+    branches: [universo-ampliado]
+    paths: [herramientas/construir_universo.py, herramientas/wiki_indices.py, herramientas/paginas.txt]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: universo
+  cancel-in-progress: false
+
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt wikitextparser
+      - name: Descargar versiones de Wikipedia
+        run: python herramientas/explorar_wiki.py _wiki
+      - name: Descargar el histórico del S&P 500
+        run: git clone --depth 1 https://github.com/fja05680/sp500 _sp500
+      - name: Construir
+        run: python herramientas/construir_universo.py --wiki _wiki --sp500 _sp500
+      - name: Guardar
+        run: |
+          git config user.name "simulador-bot"
+          git config user.email "simulador-bot@users.noreply.github.com"
+          git add universos
+          git diff --cached --quiet || git commit -m "Universo amplio $(date -u +%F)"
+          git pull --rebase --autostash
+          git push

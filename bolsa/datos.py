@@ -18,7 +18,7 @@ SUFIJOS = {
     "TO": "CAD", "V": "CAD", "NE": "CAD", "T": "JPY", "HK": "HKD", "AX": "AUD",
     "KS": "KRW", "TW": "TWD", "NS": "INR", "SS": "CNY", "SZ": "CNY",
     "SG": "EUR", "MU": "EUR", "DU": "EUR", "BE": "EUR", "HM": "EUR", "HA": "EUR",
-    "AQ": "GBp", "CN": "CAD",
+    "AQ": "GBp", "CN": "CAD", "AT": "EUR", "WA": "PLN", "KQ": "KRW", "BO": "INR",
 }
 # moneda que da el buscador de Yahoo para las acciones pequeñas (tiene prioridad sobre el sufijo)
 MONEDAS_CONOCIDAS = {}
