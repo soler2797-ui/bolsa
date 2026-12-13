@@ -1,0 +1,25 @@
+en|S&P/TSX 60
+en|STOXX Europe 600
+en|Nikkei 225
+en|Hang Seng Index
+en|KOSPI 200
+en|NIFTY 50
+en|S&P/ASX 200
+en|DAX
+en|CAC 40
+en|FTSE 100 Index
+en|IBEX 35
+en|FTSE MIB
+en|AEX index
+en|Swiss Market Index
+en|Euro Stoxx 50
+en|OMX Stockholm 30
+en|OBX Index
+en|OMX Copenhagen 25
+en|TOPIX 100
+ja|日経平均株価
+ko|코스피 200
+es|IBEX 35
+de|STOXX Europe 600
+de|DAX
+fr|CAC 40
