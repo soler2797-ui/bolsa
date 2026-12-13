@@ -1,4 +1,4 @@
 2016-01-01
-2025-12-31
-momentum,momentum_amplio,momentum_amplio_hoy_hist
-control_hoy_hist
+2026-12-12
+momentum_amplio,momentum_semaforo_amplio,momentum_reserva_amplio,puntuacion_fija_amplio,azar_amplio,ref_mundo,ref_sp500,ref_europa
+completo_2026
