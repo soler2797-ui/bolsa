@@ -47,6 +47,8 @@ def diario(mercado=None, carpeta_estado=None, ahora=None):
     ruta = os.path.join(carpeta_estado, "estado.json")
     estados = json.load(open(ruta, encoding="utf-8")) if os.path.exists(ruta) else {}
     univ, estrategias, m = preparar(True, mercado)
+    from bolsa import externos
+    externos.actualizar(carpeta_estado, estados, estrategias, m, univ)
     fechas = m.fechas
     ahora = ahora or dt.datetime.now(dt.timezone.utc)
     # si los mercados de EE. UU. aún no han cerrado, el último día está incompleto
@@ -67,6 +69,7 @@ def diario(mercado=None, carpeta_estado=None, ahora=None):
     _guardar(estados, ruta)
     desc = {e.nombre: e.descripcion for e in estrategias}
     extra = analisis.html_stops(analisis.analizar_stops(estados, m))
+    extra = externos.html_senales(carpeta_estado, estados, univ.get("sector_amplio", {}), univ["nombres"]) + extra
     if config.KRONOS["activo"]:
         from bolsa import kronos_ia
         kronos_ia.comprobar(m)

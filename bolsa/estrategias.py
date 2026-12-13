@@ -654,6 +654,39 @@ class MomentumSemaforo(Momentum):
 
 
 # ---------------------------------------------------------------------------
+# Variantes con información externa (solo simulación diaria): compran igual que la base pero no compran una
+# acción con noticias negativas, con posts de Trump en contra de su empresa, sector o país (aranceles),
+# o con resultados por debajo de lo esperado. Ver bolsa/externos.py y config.EXTERNOS.
+_SENALES = {}
+
+
+def con_externos(base, nombre):
+    import os
+    from . import externos
+    raiz = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    original = base.candidatos
+
+    def candidatos(est, d, m, tickers):
+        clave = str(d.date())
+        if clave not in _SENALES:
+            _SENALES.clear()
+            _SENALES[clave] = externos.Senales(os.path.join(raiz, "estado"), base.universos.get("sector_amplio", {}))
+        sen = _SENALES[clave]
+        res = []
+        for c in original(est, d, m, tickers):
+            motivo = sen.descarta(c[0], d)
+            if motivo is None:
+                res.append(c)
+        return res
+    base.candidatos = candidatos
+    base.nombre = nombre
+    base.solo_diario = True
+    base.descripcion += (". Información externa: no compra si las noticias de los últimos 5 días son negativas, "
+                         "si los posts de Trump van contra su empresa, sector o país, o si los últimos resultados "
+                         "quedaron por debajo de lo esperado")
+    return base
+
+
 def crear_estrategias(universos):
     disponibles = {
         "pares_largo_corto": lambda: Pares(universos, solo_largo=False),
@@ -689,6 +722,10 @@ def crear_estrategias(universos):
                                            "Grupo de control del universo amplio: acciones al azar, cada semana se "
                                            "rellenan los huecos" + TXT_AMPLIO),
     }
+    disponibles["momentum_externa_amplio"] = lambda: con_externos(disponibles["momentum_amplio"](),
+                                                                  "momentum_externa_amplio")
+    disponibles["puntuacion_externa_amplio"] = lambda: con_externos(disponibles["puntuacion_fija_amplio"](),
+                                                                    "puntuacion_externa_amplio")
     for clave, (ticker, desc) in config.REFERENCIAS.items():
         disponibles[clave] = (lambda c=clave, t=ticker, de=desc: ComprarMantener(universos, c, t, de))
     for n in list(disponibles):
