@@ -21,6 +21,7 @@ Cada día, después del cierre, el programa descarga los precios de Yahoo Financ
 | baja_volatilidad | Las que menos se han movido en el último año. |
 | azar_grandes | Acciones grandes al azar. Es el grupo de control. |
 | momentum_amplio | Momentum con el universo amplio (unas 1.900 acciones de ocho índices). Solo compra las que estaban en su índice ese día. |
+| momentum_semaforo_amplio, momentum_reserva_amplio | momentum_semaforo y momentum_reserva con el universo amplio y la misma regla de pertenencia. |
 | puntuacion_fija_amplio | puntuacion_fija con el universo amplio y la misma regla de pertenencia. |
 | azar_amplio | Acciones del universo amplio al azar. Grupo de control del universo amplio. |
 | ref_* | Comprar y mantener: MSCI World, S&P 500, MSCI ACWI sin EE. UU., STOXX Europe 600, bonos de EE. UU. 7-10 años y bonos de China. |

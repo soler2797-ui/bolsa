@@ -158,6 +158,8 @@ ESTRATEGIAS_ACTIVAS = [
     "baja_volatilidad",
     "azar_grandes",
     "momentum_amplio",
+    "momentum_semaforo_amplio",
+    "momentum_reserva_amplio",
     "puntuacion_fija_amplio",
     "azar_amplio",
     *REFERENCIAS.keys(),
