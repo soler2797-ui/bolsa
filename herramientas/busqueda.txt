@@ -1,1 +1,1 @@
-puntuacion_busqueda
+reglas_cartera
