@@ -1,0 +1,1085 @@
+ticker,nombre,pais,sector,moneda,actual,indices
+000080.KS,HiteJinro,KR,Consumo,,1,kospi200
+0001.HK,CK Hutchison Holdings Limited,HK,Distribución,,1,hsi
+000100.KS,Yuhan,KR,Farmacia,,1,kospi200
+000120.KS,CJ Logistics,KR,Transporte,,1,kospi200
+000150.KS,Doosan,KR,Industria,,1,kospi200
+0002.HK,CLP Holdings Limited,HK,Eléctricas,,1,hsi
+000210.KS,DL,KR,Petróleo,,1,kospi200
+000240.KS,Hankook & Company,KR,Consumo,,1,kospi200
+000270.KS,Kia,KR,Consumo,,1,kospi200
+0003.HK,Hong Kong and China Gas Company Limited,HK,Petróleo,,1,hsi
+0004.HK,Wharf (Holdings) Ltd,HK,Otros,,0,hsi
+0005.HK,HSBC Holdings (HK),HK,Banca,,1,ftse100 grandes hsi stoxx600
+000500.KS,Gaon Cable,KR,Industria,,1,kospi200
+0006.HK,Power Assets Holdings Limited,HK,Eléctricas,,1,hsi
+000660.KS,SK Hynix,KR,Otros,,1,kospi200
+000670.KS,Young Poong,KR,Minería,,0,kospi200
+000720.KS,Hyundai E&C,KR,Infraestructuras,,1,kospi200
+000810.KS,Samsung Fire & Marine,KR,Transporte,,1,kospi200
+000880.KS,Hanwha,KR,Petróleo,,1,kospi200
+000990.KS,DB HiTek,KR,Otros,,1,kospi200
+001040.KS,CJ,KR,Consumo,,1,kospi200
+001120.KS,LX International,KR,Industria,,0,kospi200
+0012.HK,Henderson Land Development Company Limited,HK,Inmobiliario,,1,hsi
+0013.HK,Hutchison Whampoa Ltd,HK,Otros,,0,hsi
+001430.KS,Seah Besteel,KR,Minería,,1,kospi200
+001440.KS,Taihan Cable & Solution,KR,Industria,,1,kospi200
+001450.KS,Hyundai Marine & Fire,KR,Transporte,,1,kospi200
+0016.HK,Sun Hung Kai Properties Limited,HK,Inmobiliario,,1,hsi
+001680.KS,Daesang,KR,Consumo,,0,kospi200
+0017.HK,New World Development Co. Ltd.,HK,Inmobiliario,,0,hsi
+001740.KS,SK Networks,KR,Industria,,1,kospi200
+001800.KS,Orion Holdings,KR,Consumo,,1,kospi200
+0019.HK,Swire Pacific Ltd 'A',HK,Otros,,0,hsi
+002030.KS,Asia Holdings,KR,Minería,,0,kospi200
+0023.HK,"Bank of East Asia, Ltd",HK,Banca,,0,hsi
+002380.KS,KCC,KR,Petróleo,,1,kospi200
+0027.HK,Galaxy Entertainment Group Ltd.,HK,Distribución,,1,hsi
+002710.KS,TCC Steel,KR,Minería,,0,kospi200
+002790.KS,Amorepacific Holdings,KR,Consumo,,1,kospi200
+002840.KS,Miwon Commercial,KR,Petróleo,,1,kospi200
+002960.KS,Hankook Shell Oil,KR,Petróleo,,1,kospi200
+003030.KS,Seah Steel Holdings,KR,Minería,,1,kospi200
+003090.KS,Daewoong,KR,Farmacia,,1,kospi200
+003230.KS,Samyang Foods,KR,Consumo,,1,kospi200
+003240.KS,Taekwang Industrial,KR,Petróleo,,1,kospi200
+003490.KS,Korean Air,KR,Industria,,1,kospi200
+003550.KS,LG,KR,Otros,,1,kospi200
+003620.KS,KG Mobility,KR,Consumo,,0,kospi200
+003670.KS,POSCO Future M,KR,Industria,,1,kospi200
+004000.KS,Lotte Fine Chemical,KR,Petróleo,,1,kospi200
+004020.KS,Hyundai Steel,KR,Minería,,1,kospi200
+004170.KS,Shinsegae,KR,Consumo,,1,kospi200
+004370.KS,Nongshim,KR,Consumo,,1,kospi200
+004490.KS,Sebang Global Battery,KR,Consumo,,0,kospi200
+004800.KS,Hyosung Corp,KR,Consumo,,1,kospi200
+004990.KS,Lotte,KR,Consumo,,1,kospi200
+005070.KS,Cosmo AM&T,KR,Otros,,0,kospi200
+005250.KS,Green Cross Holdings,KR,Farmacia,,0,kospi200
+005300.KS,Lotte Chilsung,KR,Consumo,,1,kospi200
+005380.KS,Hyundai Motor,KR,Consumo,,1,kospi200
+005420.KS,Cosmo Chemical,KR,Petróleo,,0,kospi200
+005440.KS,Hyundai GF Holdings,KR,Consumo,,1,kospi200
+005490.KS,POSCO,KR,Minería,,1,kospi200
+005830.KS,DB Insurance,KR,Seguros,,1,kospi200
+005850.KS,SL,KR,Consumo,,1,kospi200
+005930.KS,Samsung Electronics,KR,Semiconductores,,1,grandes kospi200
+005940.KS,NH Investment & Securities,KR,Servicios financieros,,1,kospi200
+006040.KS,Dongwon Industries,KR,Consumo,,1,kospi200
+006110.KS,Sama Aluminium,KR,Minería,,1,kospi200
+006260.KS,LS,KR,Industria,,1,kospi200
+006280.KS,Green Cross,KR,Farmacia,,1,kospi200
+006360.KS,GS E&C,KR,Infraestructuras,,0,kospi200
+006400.KS,Samsung SDI,KR,Otros,,1,kospi200
+0066.HK,MTR Corporation Ltd,HK,Distribución,,1,hsi
+006650.KS,Korea Petrochemical,KR,Petróleo,,0,kospi200
+006800.KS,Mirae Asset Securities,KR,Servicios financieros,,1,kospi200
+007070.KS,GS Retail,KR,Distribución,,1,kospi200
+007310.KS,Ottogi,KR,Consumo,,1,kospi200
+007340.KS,DN Automotive,KR,Automóvil,,1,kospi200
+007660.KS,Isu Petasys,KR,Otros,,1,kospi200
+0083.HK,Sino Land Co Ltd,HK,Otros,,0,hsi
+008730.KS,Youlchon Chemical,KR,Minería,,0,kospi200
+008770.KS,Hotel Shilla,KR,Consumo,,1,kospi200
+008930.KS,Hanmi Science,KR,Farmacia,,1,kospi200
+009150.KS,Samsung Electro-Mechanics,KR,Otros,,1,kospi200
+009240.KS,Hanssem,KR,Consumo,,0,kospi200
+009420.KS,Hanall Biopharma,KR,Farmacia,,1,kospi200
+009540.KS,HD KSOE,KR,Industria,,1,kospi200
+009830.KS,Hanwha Solutions,KR,Petróleo,,1,kospi200
+009970.KS,Youngone Holdings,KR,Consumo,,1,kospi200
+010060.KS,OCI Holdings,KR,Petróleo,,1,aex kospi200 stoxx600
+0101.HK,Hang Lung Properties Limited,HK,Inmobiliario,,1,hsi
+010120.KS,LS Electric,KR,Industria,,1,kospi200
+010130.KS,Korea Zinc,KR,Minería,,1,kospi200
+010140.KS,Samsung Heavy Industries,KR,Industria,,1,kospi200
+010950.KS,S-Oil,KR,Petróleo,,1,kospi200
+011070.KS,LG Innotek,KR,Otros,,1,kospi200
+011170.KS,Lotte Chemical,KR,Petróleo,,1,kospi200
+011200.KS,HMM,KR,Industria,,1,kospi200
+011210.KS,Hyundai WIA,KR,Consumo,,1,kospi200
+011780.KS,Kumho Petrochemical,KR,Petróleo,,1,kospi200
+011790.KS,SKC,KR,Petróleo,,1,kospi200
+012330.KS,Hyundai Mobis,KR,Consumo,,1,kospi200
+012450.KS,Hanwha Aerospace,KR,Defensa,,1,kospi200
+012630.KS,HDC,KR,Infraestructuras,,0,kospi200
+0126Z0.KS,Samsung Epis,KR,Farmacia,,1,kospi200
+012750.KS,S-1,KR,Industria,,1,kospi200
+0135.HK,Kunlun Energy,HK,Petróleo,,0,hsi
+0144.HK,China Merchants Holdings (International) Co Ltd,HK,Otros,,0,hsi
+014680.KS,Hansol Chemical,KR,Petróleo,,1,kospi200
+014820.KS,Dongwon Systems,KR,Minería,,1,kospi200
+0151.HK,Want Want China Holdings Ltd,HK,Otros,,0,hsi
+015760.KS,KEPCO,KR,Consumo,,1,kospi200
+016360.KS,Samsung Securities,KR,Servicios financieros,,1,kospi200
+0175.HK,Geely Auto,HK,Automóvil,,1,hsi
+017670.KS,SK Telecom,KR,Telecom,,1,kospi200
+017800.KS,Hyundai Elevator,KR,Industria,,1,kospi200
+017960.KS,Hankuk Carbon,KR,Petróleo,,1,kospi200
+018260.KS,Samsung SDS,KR,Otros,,1,kospi200
+018880.KS,Hanon Systems,KR,Consumo,,1,kospi200
+021240.KS,Coway,KR,Consumo,,1,kospi200
+022100.KS,POSCO DX,KR,Otros,,1,kospi200
+023530.KS,Lotte Shopping,KR,Consumo,,1,kospi200
+0241.HK,Alibaba Health,HK,Farmacia,,1,hsi
+024110.KS,Industrial Bank of Korea,KR,Banca,,1,kospi200
+0267.HK,CITIC Limited,HK,Distribución,,1,hsi
+026960.KS,Dongsuh,KR,Consumo,,1,kospi200
+028050.KS,Samsung E&A,KR,Infraestructuras,,1,kospi200
+028260.KS,Samsung C&T,KR,Infraestructuras,,1,kospi200
+0285.HK,BYD Electronics,HK,Distribución,,1,hsi
+028670.KS,Pan Ocean,KR,Industria,,1,kospi200
+0288.HK,WH Group,HK,Distribución,,1,hsi
+0291.HK,China Resources Beer,HK,Distribución,,1,hsi
+0293.HK,Cathay Pacific Airways Ltd,HK,Otros,,0,hsi
+029780.KS,Samsung Card,KR,Automóvil,,1,kospi200
+0300.HK,Midea Group,HK,Distribución,,1,hsi
+030000.KS,Cheil Worldwide,KR,Telecom,,1,kospi200
+030200.KS,KT,KR,Telecom,,1,kospi200
+031210.KS,Seoul Guarantee Insurance,KR,Seguros,,1,kospi200
+0316.HK,Orient Overseas (International) Limited,HK,Distribución,,1,hsi
+0322.HK,Tingyi,HK,Distribución,,1,hsi
+032640.KS,LG Uplus,KR,Telecom,,1,kospi200
+032830.KS,Samsung Life,KR,Servicios financieros,,1,kospi200
+033780.KS,KT&G,KR,Consumo,,1,kospi200
+034020.KS,Doosan Enerbility,KR,Industria,,1,kospi200
+034220.KS,LG Display,KR,Otros,,1,kospi200
+034230.KS,Paradise,KR,Consumo,,1,kospi200
+034730.KS,SK,KR,Petróleo,,1,kospi200
+035250.KS,Kangwon Land,KR,Consumo,,1,kospi200
+035420.KS,Naver,KR,Telecom,,1,kospi200
+035720.KS,Kakao,KR,Telecom,,1,kospi200
+036460.KS,Korea Gas,KR,Petróleo,,1,kospi200
+036570.KS,NC,KR,Telecom,,1,kospi200
+0386.HK,Sinopec Corp,HK,Distribución,,1,hsi
+0388.HK,HKEx Limited,HK,Servicios financieros,,1,hsi
+039130.KS,Hana Tour,KR,Consumo,,0,kospi200
+039490.KS,Kiwoom Securities,KR,Servicios financieros,,1,kospi200
+042660.KS,Hanwha Ocean,KR,Industria,,1,kospi200
+042700.KS,Hanmi Semiconductor,KR,Semiconductores,,1,kospi200
+047040.KS,Daewoo E&C,KR,Infraestructuras,,1,kospi200
+047050.KS,POSCO International,KR,Industria,,1,kospi200
+047810.KS,Korea Aerospace,KR,Defensa,,1,kospi200
+051600.KS,KEPCO KPS,KR,Industria,,1,kospi200
+051900.KS,LG H&H,KR,Consumo,,1,kospi200
+051910.KS,LG Chem,KR,Petróleo,,1,kospi200
+052690.KS,KEPCO E&C,KR,Infraestructuras,,1,kospi200
+055550.KS,Shinhan Financial,KR,Servicios financieros,,1,kospi200
+062040.KS,Sanil Electric,KR,Industria,,1,kospi200
+064350.KS,Hyundai Rotem,KR,Industria,,1,kospi200
+064400.KS,LG CNS,KR,Otros,,1,kospi200
+066570.KS,LG Electronics,KR,Tecnología,,1,kospi200
+0669.HK,Techtronic Industries,HK,Distribución,,1,hsi
+066970.KS,L&F,KR,Industria,,1,kospi200
+068270.KS,Celltrion,KR,Farmacia,,1,kospi200
+0688.HK,China Overseas Land & Investment Limited,HK,Inmobiliario,,1,hsi
+069260.KS,TKG Huchems,KR,Petróleo,,0,kospi200
+069620.KS,Daewoong Pharmaceutical,KR,Farmacia,,1,kospi200
+069960.KS,Hyundai Department Store,KR,Consumo,,1,kospi200
+0700.HK,Tencent,HK,Tecnología,,1,grandes hsi
+071050.KS,Korea Investment,KR,Servicios financieros,,1,kospi200
+071320.KS,Korea District Heating,KR,Consumo,,0,kospi200
+071970.KS,HD Hyundai Marine Engine,KR,Transporte,,1,kospi200
+073240.KS,Kumho Tire,KR,Automóvil,,1,kospi200
+0762.HK,China Unicom,HK,Distribución,,1,hsi
+078930.KS,GS,KR,Petróleo,,1,kospi200
+079550.KS,LIG Nex1,KR,Industria,,1,kospi200
+081660.KS,Misto,KR,Consumo,,1,kospi200
+0823.HK,Link REIT,HK,Inmobiliario,,1,hsi
+082740.KS,Hanwha Engine,KR,Industria,,1,kospi200
+0836.HK,China Resources Power,HK,Eléctricas,,1,hsi
+0857.HK,PetroChina Company Limited,HK,Distribución,,1,hsi
+086280.KS,Hyundai Glovis,KR,Industria,,1,kospi200
+086790.KS,Hana Financial,KR,Servicios financieros,,1,kospi200
+0868.HK,Xinyi Glass,HK,Minería,,1,hsi
+0881.HK,Zhongsheng Group,HK,Distribución,,1,hsi
+0883.HK,CNOOC Limited,HK,Distribución,,1,hsi
+088350.KS,Hanwha Life,KR,Servicios financieros,,1,kospi200
+090430.KS,Amorepacific,KR,Consumo,,1,kospi200
+093370.KS,Foosung,KR,Petróleo,,1,kospi200
+0939.HK,China Construction Bank,HK,Banca,,1,grandes hsi
+0941.HK,China Mobile,HK,Telecom,,1,grandes hsi
+0960.HK,Longfor Properties,HK,Inmobiliario,,1,hsi
+096770.KS,SK Innovation,KR,Petróleo,,1,kospi200
+0968.HK,Xinyi Solar,HK,Distribución,,1,hsi
+097950.KS,CJ CheilJedang,KR,Consumo,,1,kospi200
+0981.HK,Semiconductor Manufacturing International Corporation,HK,Semiconductores,,1,hsi
+0992.HK,Lenovo,HK,Distribución,,1,hsi
+1024.HK,Kuaishou,HK,Distribución,,1,hsi
+103140.KS,Poongsan,KR,Minería,,1,kospi200
+103590.KS,Iljin Electric,KR,Industria,,1,kospi200
+1038.HK,Cheung Kong Infrastructure Holdings Limited,HK,Eléctricas,,1,hsi
+1044.HK,Hengan International Group Co. Ltd,HK,Distribución,,1,hsi
+105560.KS,KB Financial,KR,Servicios financieros,,1,kospi200
+105630.KS,Hansae,KR,Consumo,,0,kospi200
+1088.HK,China Shenhua Energy,HK,Petróleo,,1,hsi
+1093.HK,CSPC Pharmaceutical Group,HK,Farmacia,,1,hsi
+1099.HK,Sinopharm Group,HK,Distribución,,1,hsi
+1109.HK,China Resources Land Limited,HK,Inmobiliario,,1,hsi
+1113.HK,CK Asset Holdings,HK,Inmobiliario,,1,hsi
+111770.KS,Youngone,KR,Consumo,,1,kospi200
+112610.KS,CS Wind,KR,Industria,,1,kospi200
+114090.KS,Grand Korea Leisure,KR,Consumo,,0,kospi200
+1177.HK,Sino Biopharm,HK,Distribución,,1,hsi
+1199.HK,COSCO Pacific Ltd,HK,Otros,,0,hsi
+120110.KS,Kolon Industries,KR,Petróleo,,1,kospi200
+1209.HK,China Resources Mixc Lifestyle,HK,Inmobiliario,,1,hsi
+1211.HK,BYD Company,HK,Distribución,,1,hsi
+128940.KS,Hanmi Pharm,KR,Farmacia,,1,kospi200
+1299.HK,AIA,HK,Seguros,,1,grandes hsi
+1332.T,Nissui Corporation,JP,Otros,,1,nikkei225
+1333.T,"Maruha Nichiro Holdings, Inc.",JP,Otros,,0,nikkei225
+137310.KS,SD Biosensor,KR,Farmacia,,1,kospi200
+1378.HK,China Hongqiao Group,HK,Distribución,,1,hsi
+138040.KS,Meritz Financial,KR,Servicios financieros,,1,kospi200
+138930.KS,BNK Financial,KR,Servicios financieros,,1,kospi200
+139130.KS,IM Financial,KR,Servicios financieros,,1,kospi200
+139480.KS,Emart,KR,Consumo,,1,kospi200
+1398.HK,ICBC,HK,Banca,,1,grandes hsi
+145720.KS,Dentium,KR,Farmacia,,0,kospi200
+1605.T,Inpex Corp.,JP,Minería,,1,nikkei225
+161390.KS,Hankook,KR,Consumo,,1,kospi200
+161890.KS,Kolmar Korea,KR,Consumo,,1,kospi200
+1721.T,Comsys Holdings Corp.,JP,Infraestructuras,,1,nikkei225
+175330.KS,JB Financial,KR,Servicios financieros,,1,kospi200
+178920.KS,PI Advanced Materials,KR,Petróleo,,1,kospi200
+1801.T,Taisei Corp.,JP,Infraestructuras,,1,nikkei225
+1802.T,Obayashi Corp.,JP,Infraestructuras,,1,nikkei225
+1803.T,Shimizu Corp.,JP,Infraestructuras,,1,nikkei225
+180640.KS,Hanjin KAL,KR,Consumo,,1,kospi200
+1808.T,Haseko Corp.,JP,Infraestructuras,,1,nikkei225
+1810.HK,Xiaomi,HK,Distribución,,1,hsi
+1812.T,Kajima Corp.,JP,Infraestructuras,,1,nikkei225
+185750.KS,Chong Kun Dang,KR,Farmacia,,1,kospi200
+1876.HK,Budweiser Brewing Company APAC,HK,Distribución,,1,hsi
+1880.HK,Belle International,HK,Otros,,0,hsi
+1898.HK,China Coal Energy,HK,Petróleo,,0,hsi
+192080.KS,DoubleU Games,KR,Consumo,,1,kospi200
+1925.T,"Daiwa House Industry Co., Ltd.",JP,Infraestructuras,,1,nikkei225
+1928.HK,Sands China,HK,Distribución,,1,hsi
+1928.T,"Sekisui House, Ltd.",JP,Infraestructuras,,1,nikkei225
+192820.KS,Cosmax,KR,Consumo,,1,kospi200
+1929.HK,Chow Tai Fook,HK,Distribución,,1,hsi
+1963.T,JGC Corporation,JP,Infraestructuras,,1,nikkei225
+1997.HK,Wharf Real Estate Investment Company Limited,HK,Inmobiliario,,1,hsi
+1COV.DE,Covestro,DE,Minería,,0,dax
+2002.T,Nisshin Seifun Group Inc.,JP,Consumo,,1,nikkei225
+2003.HK,Country Garden,HK,Otros,,0,hsi
+2007.HK,Country Garden,HK,Inmobiliario,,0,hsi
+2015.HK,Li Auto,HK,Automóvil,,1,hsi
+2018.HK,AAC Tech,HK,Tecnología,,0,hsi
+2020.HK,Anta Sports,HK,Distribución,,1,hsi
+204320.KS,HL Mando,KR,Consumo,,1,kospi200
+2057.HK,ZTO Express,HK,Distribución,,1,hsi
+207940.KS,Samsung Biologics,KR,Farmacia,,1,kospi200
+2269.HK,WuXi Biologics,HK,Distribución,,1,hsi
+2269.T,"Meiji Holdings Company, Limited",JP,Consumo,,1,nikkei225
+2282.T,NH Foods Ltd.,JP,Consumo,,1,nikkei225
+2313.HK,Shenzhou International,HK,Distribución,,1,hsi
+2318.HK,Ping An Insurance,HK,Seguros,,1,hsi
+2319.HK,Mengniu Dairy,HK,Distribución,,1,hsi
+2330.TW,TSMC,TW,Semiconductores,,1,grandes
+2331.HK,Li-Ning,HK,Distribución,,1,hsi
+2359.HK,WuXi AppTec,HK,Distribución,,1,hsi
+2382.HK,Sunny Optical,HK,Distribución,,1,hsi
+2388.HK,BOC Hong Kong (Holdings) Ltd,HK,Servicios financieros,,1,hsi
+2413.T,M3 Inc.,JP,Consumo,,1,nikkei225
+241560.KS,Doosan Bobcat,KR,Industria,,1,kospi200
+2432.T,"Dena Co., Ltd.",JP,Consumo,,1,nikkei225
+2501.T,Sapporo Holdings Ltd.,JP,Consumo,,1,nikkei225
+2502.T,"Asahi Group Holdings, Ltd.",JP,Consumo,,1,nikkei225
+2503.T,"Kirin Holdings Co, Ltd",JP,Consumo,,1,nikkei225
+251270.KS,Netmarble,KR,Telecom,,1,kospi200
+2531.T,Takara Holdings Inc.,JP,Consumo,,0,nikkei225
+259960.KS,Krafton,KR,Telecom,,1,kospi200
+2618.HK,JD Logistics,HK,Transporte,,1,hsi
+2628.HK,China Life,HK,Servicios financieros,,1,hsi
+267250.KS,HD Hyundai,KR,Petróleo,,1,kospi200
+267260.KS,HD Hyundai Electric,KR,Industria,,1,kospi200
+267270.KS,HD Construction Equipment,KR,Infraestructuras,,1,kospi200
+268280.KS,Miwon Specialty Chemical,KR,Petróleo,,1,kospi200
+2688.HK,ENN Energy,HK,Petróleo,,1,hsi
+271560.KS,Orion,KR,Consumo,,1,kospi200 omxh25 stoxx600
+271940.KS,Iljin Hysolus,KR,Consumo,,0,kospi200
+272210.KS,Hanwha Systems,KR,Industria,,1,kospi200
+2768.T,Sojitz Corp.,JP,Distribución,,1,nikkei225
+278470.KS,APR,KR,Consumo,,1,kospi200
+2801.T,Kikkoman Corp.,JP,Consumo,,1,nikkei225
+2802.T,"Ajinomoto Co., Inc.",JP,Consumo,,1,nikkei225
+280360.KS,Lotte Wellfood,KR,Consumo,,1,kospi200
+282330.KS,BGF Retail,KR,Distribución,,1,kospi200
+285130.KS,SK Chemicals,KR,Petróleo,,1,kospi200
+2871.T,Nichirei Corp.,JP,Consumo,,1,nikkei225
+2899.HK,Zijin Mining,HK,Minería,,1,hsi
+2914.T,Japan Tobacco Inc.,JP,Bebidas,,1,nikkei225
+298020.KS,Hyosung TNC,KR,Petróleo,,1,kospi200
+298040.KS,Hyosung Heavy Industries,KR,Industria,,1,kospi200
+298050.KS,HS Hyosung Advanced Materials,KR,Petróleo,,1,kospi200
+300720.KS,Hanil Cement,KR,Infraestructuras,,1,kospi200
+302440.KS,SK Bioscience,KR,Farmacia,,1,kospi200
+307950.KS,Hyundai AutoEver,KR,Automóvil,,1,kospi200
+3086.T,"J. Front Retailing Co., Ltd.",JP,Distribución,,1,nikkei225
+3092.T,"ZOZO Co., Ltd",JP,Distribución,,1,nikkei225
+3099.T,Isetan Mitsukoshi Holdings Ltd.,JP,Distribución,,1,nikkei225
+3101.T,"Toyobo Co., Ltd.",JP,Lujo,,0,nikkei225
+3103.T,"Unitika, Ltd.",JP,Lujo,,0,nikkei225
+3105.T,"Nisshinbo Industries, Inc.",JP,Lujo,,0,nikkei225
+3110.T,"Nitto Boseki Co., Ltd.",JP,Minería,,0,nikkei225
+316140.KS,Woori Financial,KR,Servicios financieros,,1,kospi200
+323410.KS,KakaoBank,KR,Banca,,1,kospi200
+326030.KS,SK Biopharm,KR,Farmacia,,1,kospi200
+3289.T,Tokyu Land Corp.,JP,Inmobiliario,,1,nikkei225
+329180.KS,HD Hyundai Heavy Industries,KR,Industria,,1,kospi200
+3328.HK,Bank of Communications Ltd,HK,Banca,,0,hsi
+336260.KS,Doosan Fuel Cell,KR,Industria,,1,kospi200
+3382.T,"Seven & I Holdings Co., Ltd.",JP,Distribución,,1,nikkei225
+3401.T,Teijin Ltd.,JP,Lujo,,1,nikkei225
+3402.T,"Toray Industries, Inc.",JP,Lujo,,1,nikkei225
+3405.T,"Kuraray Co., Ltd.",JP,Minería,,1,nikkei225
+3407.T,Asahi Kasei Corp.,JP,Minería,,1,nikkei225
+3436.T,SUMCO Corp.,JP,Minería,,1,nikkei225
+352820.KS,Hybe,KR,Telecom,,1,kospi200
+353200.KS,Daeduck Electronics,KR,Tecnología,,1,kospi200
+360.AX,Life360,AU,Tecnología,,1,asx200
+361610.KS,SK IE Technology,KR,Tecnología,,0,kospi200
+3659.T,"Nexon Co., Ltd.",JP,Consumo,,1,nikkei225
+3690.HK,Meituan,HK,Tecnología,,1,grandes hsi
+3692.HK,Hansoh Pharmaceutical Group,HK,Farmacia,,1,hsi
+3697.T,SHIFT Inc.,JP,Consumo,,1,nikkei225
+373220.KS,LG Energy Solution,KR,Petróleo,,1,kospi200
+375500.KS,DL E&C,KR,Infraestructuras,,1,kospi200
+377300.KS,KakaoPay,KR,Servicios financieros,,1,kospi200
+383220.KS,F&F,KR,Consumo,,1,kospi200
+3861.T,Oji Holdings Corporation,JP,Minería,,1,nikkei225
+3863.T,"Nippon Paper Group, Inc.",JP,Minería,,0,nikkei225
+3864.T,Mitsubishi Paper Mills Ltd.,JP,Minería,,0,nikkei225
+3865.T,"Hokuetsu Paper Mills, Ltd.",JP,Minería,,0,nikkei225
+3968.HK,China Merchants Bank,HK,Banca,,1,hsi
+3988.HK,Bank of China Ltd,HK,Banca,,1,hsi
+4004.T,Resonac Corp.,JP,Minería,,1,nikkei225
+4005.T,"Sumitomo Chemical Co., Ltd.",JP,Minería,,1,nikkei225
+4021.T,"Nissan Chemical Industries, Ltd.",JP,Minería,,1,nikkei225
+402340.KS,SK Square,KR,Otros,,1,kospi200
+4041.T,"Nippon Soda Co., Ltd.",JP,Minería,,0,nikkei225
+4042.T,Tosoh Corp.,JP,Minería,,1,nikkei225
+4043.T,Tokuyama Corporation,JP,Minería,,1,nikkei225
+4061.T,"Denka Co., Ltd.",JP,Minería,,1,nikkei225
+4063.T,Shin-Etsu Chemical,JP,Industria,,1,grandes nikkei225
+4151.T,"Kyowa Hakko Kirin Co., Ltd.",JP,Farmacia,,1,nikkei225
+4183.T,"Mitsui Chemicals, Inc.",JP,Minería,,1,nikkei225
+4188.T,Mitsubishi Chemical Holdings Corp.,JP,Minería,,1,nikkei225
+4208.T,"Ube Industries, Ltd.",JP,Minería,,1,nikkei225
+4272.T,"Nippon Kayaku Co., Ltd.",JP,Minería,,0,nikkei225
+4307.T,Nomura Research Institute Ltd.,JP,Consumo,,1,nikkei225
+4324.T,Dentsu Inc.,JP,Consumo,,1,nikkei225
+4385.T,Mercari Inc.,JP,Automóvil,,1,nikkei225
+443060.KS,HD Hyundai Marine Solution,KR,Transporte,,1,kospi200
+4452.T,Kao Corp.,JP,Minería,,1,nikkei225
+450080.KS,Ecopro Materials,KR,Minería,,1,kospi200
+4502.T,Takeda Pharmaceutical Company Limited,JP,Farmacia,,1,nikkei225
+4503.T,Astellas Pharma Inc.,JP,Farmacia,,1,nikkei225
+4506.T,"Sumitomo Dainippon Pharma Co., Ltd.",JP,Farmacia,,1,nikkei225
+4507.T,"Shionogi & Co., Ltd.",JP,Farmacia,,1,nikkei225
+4519.T,"Chugai Pharmaceutical Co., Ltd.",JP,Farmacia,,1,nikkei225
+4523.T,"Eisai Co., Ltd.",JP,Farmacia,,1,nikkei225
+4543.T,Terumo Corp.,JP,Tecnología,,1,nikkei225
+454910.KS,Doosan Robotics,KR,Industria,,1,kospi200
+456040.KS,OCI,KR,Petróleo,,0,kospi200
+4568.T,"Daiichi Sankyo Company, Limited",JP,Farmacia,,1,nikkei225
+457190.KS,Isu Specialty Chemical,KR,Petróleo,,1,kospi200
+4578.T,"Otsuka Holdings Co., Ltd.",JP,Farmacia,,1,nikkei225
+4631.T,DIC Corporation,JP,Minería,,0,nikkei225
+4661.T,"Oriental Land Co., Ltd.",JP,Consumo,,1,nikkei225
+4689.T,LY Corporation,JP,Consumo,,1,nikkei225
+4704.T,Trend Micro Inc.,JP,Consumo,,1,nikkei225
+4751.T,CyberAgent Inc.,JP,Consumo,,1,nikkei225
+4755.T,Rakuten Inc.,JP,Consumo,,1,nikkei225
+483650.KS,d'Alba Global,KR,Consumo,,1,kospi200
+489790.KS,Hanwha Vision,KR,Industria,,0,kospi200
+4901.T,Fujifilm Holdings Corp.,JP,Minería,,1,nikkei225
+4902.T,"Konica Minolta Holdings, Inc.",JP,Tecnología,,1,nikkei225
+4911.T,"Shiseido Co., Ltd.",JP,Minería,,1,nikkei225
+4DX.AX,4DMedical,AU,Farmacia,,1,asx200
+5019.T,"Idemitsu Kosan Co., Ltd",JP,Petróleo,JPY,1,nikkei225
+5020.T,Eneos Holdings,JP,Petróleo,,1,nikkei225
+5101.T,"The Yokohama Rubber Co., Ltd.",JP,Minería,,1,nikkei225
+5108.T,Bridgestone Corp.,JP,Minería,,1,nikkei225
+5201.T,AGC Inc.,JP,Minería,,1,nikkei225
+5202.T,"Nippon Sheet Glass Co., Ltd.",JP,Minería,,0,nikkei225
+5214.T,"Nippon Electric Glass Co., Ltd.",JP,Minería,,1,nikkei225
+5232.T,"Sumitomo Osaka Cement Co., Ltd.",JP,Minería,,0,nikkei225
+5233.T,Taiheiyo Cement Corp.,JP,Minería,,1,nikkei225
+5301.T,"Tokai Carbon Co., Ltd.",JP,Minería,,1,nikkei225
+5332.T,Toto Ltd.,JP,Minería,,1,nikkei225
+5333.T,"NGK Insulators, Ltd.",JP,Minería,,1,nikkei225
+5401.T,Nippon Steel Corp.,JP,Minería,,1,nikkei225
+5406.T,"Kobe Steel, Ltd.",JP,Minería,,1,nikkei225
+5411.T,"JFE Holdings, Inc.",JP,Minería,,1,nikkei225
+5541.T,"Pacific Metals Co., Ltd.",JP,Minería,,0,nikkei225
+5631.T,"The Japan Steel Works, Ltd.",JP,Minería,,1,nikkei225
+5703.T,"Nippon Light Metal Co., Ltd",JP,Minería,,0,nikkei225
+5706.T,"Mitsui Mining & Smelting Co., Ltd.",JP,Minería,,1,nikkei225
+5707.T,"Toho Zinc Co., Ltd.",JP,Minería,,0,nikkei225
+5711.T,Mitsubishi Materials Corp.,JP,Minería,,1,nikkei225
+5713.T,"Sumitomo Metal Mining Co., Ltd.",JP,Minería,,1,nikkei225
+5714.T,"Dowa Holdings Co., Ltd.",JP,Minería,,1,nikkei225
+5715.T,"Furukawa Co., Ltd.",JP,Minería,,0,nikkei225
+5801.T,"The Furukawa Electric Co., Ltd.",JP,Minería,,1,nikkei225
+5802.T,"Sumitomo Electric Industries, Ltd.",JP,Minería,,1,nikkei225
+5803.T,Fujikura Ltd.,JP,Minería,,1,nikkei225
+5831.T,Shizuoka Financial Group,JP,Banca,,1,nikkei225
+5901.T,"Toyo Seikan Kaisha, Ltd.",JP,Minería,,0,nikkei225
+6098.HK,CG SERVICES,HK,Consumo,,0,hsi
+6098.T,"Recruit Holdings Co., Ltd.",JP,Consumo,,1,nikkei225
+6103.T,"Okuma Holdings, Inc.",JP,Industria,,1,nikkei225
+6113.T,Amada Co. Ltd.,JP,Industria,,1,nikkei225
+6146.T,Disco Corporation Ltd.,JP,Tecnología,,1,nikkei225
+6178.T,"Japan Post Holdings Co., Ltd.",JP,Consumo,,1,nikkei225
+6273.T,SMC Corporation,JP,Industria,,1,nikkei225
+6301.T,Komatsu Ltd.,JP,Industria,,1,nikkei225
+6302.T,"Sumitomo Heavy Industries, Ltd.",JP,Industria,,1,nikkei225
+6305.T,"Hitachi Construction Machinery Co., Ltd.",JP,Infraestructuras,,1,nikkei225
+6326.T,Kubota Corp.,JP,Industria,,1,nikkei225
+6361.T,Ebara Corp.,JP,Industria,,1,nikkei225
+6366.T,Chiyoda Corp.,JP,Industria,,0,nikkei225
+6367.T,"Daikin Industries, Ltd.",JP,Industria,,1,nikkei225
+6471.T,NSK Ltd.,JP,Industria,,1,nikkei225
+6472.T,NTN Corp.,JP,Industria,,1,nikkei225
+6473.T,JTEKT Corp.,JP,Industria,,1,nikkei225
+6479.T,"MinebeaMitsumi, Inc.",JP,Industria,,1,nikkei225
+6501.T,Hitachi,JP,Industria,,1,grandes nikkei225
+6503.T,Mitsubishi Electric Corp.,JP,Industria,,1,nikkei225
+6504.T,"Fuji Electric Co., Ltd.",JP,Industria,,1,nikkei225
+6506.T,"Yaskawa Electric Corporation, Limited",JP,Industria,,1,nikkei225
+6508.T,Meidensha Corp.,JP,Industria,,0,nikkei225
+6526.T,Socionext Inc.,JP,Industria,,1,nikkei225
+6532.T,Baycurrent Inc.,JP,Consumo,,1,nikkei225
+6594.T,Nidec,JP,Industria,,1,nikkei225
+6618.HK,JD Health,HK,Farmacia,,1,hsi
+6645.T,Omron Corp.,JP,Industria,,1,nikkei225
+6674.T,GS Yuasa Corp.,JP,Industria,,0,nikkei225
+6690.HK,Haier,HK,Distribución,,1,hsi
+6701.T,NEC Corp.,JP,Industria,,1,nikkei225
+6702.T,Fujitsu Ltd.,JP,Industria,,1,nikkei225
+6703.T,"Oki Electric Industry Co., Ltd.",JP,Industria,,0,nikkei225
+6723.T,Renesas Electronics,JP,Tecnología,,1,nikkei225
+6724.T,Seiko Epson Corp.,JP,Industria,,1,nikkei225
+6752.T,Panasonic Corp.,JP,Industria,,1,nikkei225
+6753.T,Sharp Corporation,JP,Industria,,1,nikkei225
+6758.T,Sony,JP,Tecnología,,1,grandes nikkei225
+6762.T,TDK Corp.,JP,Industria,,1,nikkei225
+6770.T,"Alps Alpine Co., Ltd.",JP,Industria,,1,nikkei225
+6841.T,Yokogawa Electric Corp.,JP,Industria,,1,nikkei225
+6857.T,Advantest Corp.,JP,Industria,,1,nikkei225
+6861.T,Keyence,JP,Industria,,1,grandes nikkei225
+6862.HK,Haidilao,HK,Distribución,,1,hsi
+6902.T,Denso Corp.,JP,Industria,,1,nikkei225
+6920.T,Lasertec,JP,Industria,,1,nikkei225
+6952.T,"Casio Computer Co., Ltd.",JP,Tecnología,,0,nikkei225
+6954.T,FANUC Corp.,JP,Industria,,1,nikkei225
+6963.T,"Rohm Co., Ltd.",JP,Industria,,1,nikkei225
+6971.T,Kyocera Corp.,JP,Industria,,1,nikkei225
+6976.T,"Taiyo Yuden Co., Ltd.",JP,Industria,,1,nikkei225
+6981.T,"Murata Manufacturing Co., Ltd.",JP,Industria,,1,nikkei225
+6988.T,Nitto Denko,JP,Minería,,1,nikkei225
+7003.T,"Mitsui Engineering & Shipbuilding Co., Ltd.",JP,Industria,,0,nikkei225
+7004.T,Kanadevia Corp.,JP,Industria,,1,nikkei225
+7011.T,"Mitsubishi Heavy Industries, Ltd.",JP,Industria,,1,nikkei225
+7012.T,"Kawasaki Heavy Industries, Ltd.",JP,Industria,,1,nikkei225
+7013.T,IHI Corp.,JP,Industria,,1,nikkei225
+7186.T,Yokohama Financial Group,JP,Banca,,1,nikkei225
+7201.T,"Nissan Motor Co., Ltd.",JP,Automóvil,,1,nikkei225
+7202.T,Isuzu Motors Ltd.,JP,Automóvil,,1,nikkei225
+7203.T,Toyota,JP,Automóvil,,1,grandes nikkei225
+7211.T,Mitsubishi Motors Corp.,JP,Automóvil,,1,nikkei225
+7261.T,Mazda Motor Corp.,JP,Automóvil,,1,nikkei225
+7267.T,Honda,JP,Automóvil,,1,grandes nikkei225
+7269.T,Suzuki Motor Corp.,JP,Automóvil,,1,nikkei225
+7270.T,Subaru Corp.,JP,Automóvil,,1,nikkei225
+7272.T,"Yamaha Motor Company, Ltd.",JP,Automóvil,,1,nikkei225
+7453.T,"Muji Co., Ltd",JP,Distribución,,1,nikkei225
+7532.T,Pan Pacific International Holdings Corp.,JP,Distribución,,1,nikkei225
+7731.T,Nikon Corp.,JP,Tecnología,,1,nikkei225
+7733.T,Olympus Corp.,JP,Tecnología,,1,nikkei225
+7735.T,SCREEN Holdings,JP,Industria,,1,nikkei225
+7741.T,Hoya Corporation,JP,Tecnología,,1,nikkei225
+7751.T,Canon Inc.,JP,Industria,,1,nikkei225
+7752.T,"Ricoh Co., Ltd.",JP,Industria,,1,nikkei225
+7762.T,"Citizen Holdings Co., Ltd.",JP,Tecnología,,0,nikkei225
+7832.T,"Bandai Namco Holdings, Inc.",JP,Industria,,1,nikkei225
+7911.T,"Toppan Printing Co., Ltd.",JP,Industria,,1,nikkei225
+7912.T,"Dai Nippon Printing Co., Ltd.",JP,Industria,,1,nikkei225
+7951.T,Yamaha Corporation,JP,Industria,,1,nikkei225
+7974.T,Nintendo,JP,Tecnología,,1,grandes nikkei225
+8001.T,Itochu Corp.,JP,Distribución,,1,nikkei225
+8002.T,Marubeni Corp.,JP,Distribución,,1,nikkei225
+8015.T,Toyota Tsusho Corp.,JP,Distribución,,1,nikkei225
+8031.T,"Mitsui & Co., Ltd.",JP,Distribución,,1,nikkei225
+8035.T,Tokyo Electron,JP,Semiconductores,,1,grandes nikkei225
+8053.T,Sumitomo Corp.,JP,Distribución,,1,nikkei225
+8058.T,Mitsubishi Corp.,JP,Distribución,,1,nikkei225
+8233.T,"Takashimaya Co., Ltd.",JP,Distribución,,1,nikkei225
+8252.T,"Marui Group Co., Ltd.",JP,Distribución,,1,nikkei225
+8253.T,"Credit Saison Co., Ltd.",JP,Consumo,,1,nikkei225
+8267.T,"Aeon Co., Ltd.",JP,Distribución,,1,nikkei225
+8303.T,"Shinsei Bank, Ltd.",JP,Banca,,0,nikkei225
+8304.T,"Aozora Bank, Ltd.",JP,Banca,,1,nikkei225
+8306.T,Mitsubishi UFJ,JP,Banca,,1,grandes nikkei225
+8308.T,"Resona Holdings, Inc.",JP,Banca,,1,nikkei225
+8309.T,"Sumitomo Mitsui Trust Holdings, Inc.",JP,Banca,,1,nikkei225
+8316.T,Sumitomo Mitsui,JP,Banca,,1,grandes nikkei225
+8331.T,"The Chiba Bank, Ltd.",JP,Banca,,1,nikkei225
+8354.T,"Fukuoka Financial Group, Inc.",JP,Banca,,1,nikkei225
+8411.T,"Mizuho Financial Group, Inc.",JP,Banca,,1,nikkei225
+8591.T,Orix Co.,JP,Consumo,,1,nikkei225
+8601.T,Daiwa Securities Group Inc.,JP,Servicios financieros,,1,nikkei225
+8604.T,"Nomura Holdings, Inc.",JP,Servicios financieros,,1,nikkei225
+8628.T,"Matsui Securities Co., Ltd.",JP,Servicios financieros,,0,nikkei225
+8630.T,"Sompo Holdings, Inc.",JP,Seguros,,1,nikkei225
+8697.T,Japan Exchange Group Inc.,JP,Consumo,,1,nikkei225
+8725.T,"MS&AD Insurance Group, Inc.",JP,Seguros,,1,nikkei225
+8729.T,Sony Financial Holdings Inc.,JP,Seguros,,0,nikkei225
+8750.T,"Dai-ichi Life Insurance Company, Limited",JP,Seguros,,1,nikkei225
+8766.T,"Tokio Marine Holdings, Inc.",JP,Seguros,,1,nikkei225
+8795.T,"T&D Holdings, Inc.",JP,Seguros,,1,nikkei225
+8801.T,"Mitsui Fudosan Co., Ltd",JP,Inmobiliario,,1,nikkei225
+8802.T,"Mitsubishi Estate Co., Ltd.",JP,Inmobiliario,,1,nikkei225
+8803.T,"Heiwa Real Estate Co., Ltd.",JP,Inmobiliario,,0,nikkei225
+8804.T,"Tokyo Tatemono Co., Ltd.",JP,Inmobiliario,JPY,1,nikkei225
+8830.T,"Sumitomo Realty & Development Co., Ltd.",JP,Seguros,,1,nikkei225
+9001.T,"Tobu Railway Co., Ltd.",JP,Transporte,,1,nikkei225
+9005.T,Tokyu Corp.,JP,Transporte,,1,nikkei225
+9007.T,"Odakyu Electric Railway Co., Ltd.",JP,Transporte,,1,nikkei225
+9008.T,Keio Corp.,JP,Transporte,,1,nikkei225
+9009.T,"Keisei Electric Railway Co., Ltd.",JP,Transporte,,1,nikkei225
+9020.T,East Japan Railway Company,JP,Transporte,,1,nikkei225
+9021.T,West Japan Railway Company,JP,Transporte,,1,nikkei225
+9022.T,Central Japan Railway Company,JP,Transporte,,1,nikkei225
+9064.T,"Yamato Holdings Co., Ltd.",JP,Transporte,,1,nikkei225
+9101.T,Nippon Yusen K.K.,JP,Transporte,,1,nikkei225
+9104.T,"Mitsui O.S.K. Lines, Ltd.",JP,Transporte,,1,nikkei225
+9107.T,"Kawasaki Kisen Kaisha, Ltd.",JP,Transporte,,1,nikkei225
+9147.T,Nippon Express Holdings Inc.,JP,Transporte,,1,nikkei225
+9201.T,"Japan Airlines Co., Ltd.",JP,Transporte,,1,nikkei225
+9202.T,ANA Holdings Inc.,JP,Transporte,,1,nikkei225
+9301.T,Mitsubishi Logistics Corp.,JP,Transporte,,0,nikkei225
+9412.T,SKY Perfect JSAT Holdings Inc.,JP,Telecom,,0,nikkei225
+9432.T,Nippon Telegraph & Telephone Corp.,JP,Telecom,,1,nikkei225
+9433.T,KDDI Corp.,JP,Telecom,,1,nikkei225
+9434.T,SoftBank Corp.,JP,Banca,,1,nikkei225
+9501.T,"Tokyo Electric Power Company Holdings, Incorporated",JP,Eléctricas,,1,nikkei225
+9502.T,"Chubu Electric Power Co., Inc.",JP,Eléctricas,,1,nikkei225
+9503.T,"The Kansai Electric Power Co., Inc.",JP,Eléctricas,,1,nikkei225
+9531.T,"Tokyo Gas Co., Ltd.",JP,Petróleo,,1,nikkei225
+9532.T,"Osaka Gas Co., Ltd.",JP,Petróleo,,1,nikkei225
+9602.T,"Toho Co., Ltd.",JP,Consumo,,1,nikkei225
+9618.HK,JD.com,HK,Distribución,,1,hsi
+9633.HK,Nongfu Spring,HK,Distribución,,1,hsi
+9735.T,"Secom Co., Ltd.",JP,Consumo,,1,nikkei225
+9766.T,Konami Corp.,JP,Consumo,,1,nikkei225
+9843.T,"Nitori Holdings Co., Ltd.",JP,Distribución,,1,nikkei225
+9888.HK,Baidu,HK,Distribución,,1,hsi
+9961.HK,Trip.com Group,HK,Distribución,,1,hsi
+9983.T,Fast Retailing,JP,Distribución,,1,grandes nikkei225
+9984.T,SoftBank Group,JP,Telecom,,1,grandes nikkei225
+9988.HK,Alibaba,HK,Distribución,,1,grandes hsi
+9992.HK,Pop Mart,HK,Distribución,,1,hsi
+9999.HK,NetEase,HK,Distribución,,1,hsi
+A,,US,Farmacia,,1,sp500
+A2A.MI,A2A,IT,Eléctricas,,1,ftsemib stoxx600
+A2M.AX,a2 Milk Company,AU,Otros,,1,asx200
+A5G.IR,AIB Group,IE,Banca,,1,iseq20 stoxx600
+AAC.AX,Australian Agricultural Company Limited,AU,Otros,,0,asx200
+AAF.L,Airtel Africa,GB,Telecom,,1,ftse100 stoxx600
+AAI.AX,Alcoa,AU,Minería,,1,asx200
+AAK.ST,AAK,SE,Bebidas,,1,stoxx600
+AAL,AAL,US,Otros,,0,sp500
+AAL.L,Anglo American,GB,Minería,,1,ftse100 grandes stoxx600
+AALB.AS,Aalberts,NL,Consumo,,1,aex stoxx600
+AAP,AAP,US,Otros,,0,sp500
+AAPL,Apple,US,Tecnología,,1,grandes sp500
+ABB.ST,ABB Ltd,SE,Industria,,0,omxs30
+ABBN.SW,ABB,CH,Industria,,1,grandes omxs30 smi stoxx600
+ABBV,AbbVie,US,Farmacia,,1,grandes sp500
+ABDN.L,Aberdeen Group,GB,Consumo,,1,ftse100 stoxx600
+ABF.L,Associated British Foods,GB,Bebidas,,1,ftse100 stoxx600
+ABI.BR,AB InBev,BE,Bebidas,,1,bel20 grandes stoxx600
+ABN.AS,ABN AMRO,NL,Banca,,1,aex stoxx600
+ABNB,,US,Consumo,,1,sp500
+ABT,,US,Farmacia,,1,sp500
+ABVX.PA,Abivax,FR,Farmacia,,1,stoxx600
+ABX.TO,Barrick,CA,Oro,,1,grandes tsx60
+AC.PA,Accor,FR,Consumo,,1,cac40 stoxx600
+ACA.PA,Crédit Agricole,FR,Banca,,1,cac40 grandes stoxx600
+ACC.NS,Acc Ltd,IN,Otros,,0,nifty50
+ACGL,,US,Servicios financieros,,1,sp500
+ACKB.BR,Ackermans & van Haaren,BE,Minería,,1,bel20 stoxx600
+ACLN.SW,Accelleron Industries AG,CH,Consumo,,1,stoxx600
+ACN,,US,Tecnología,,1,sp500
+ACP.WA,Asseco,PL,Tecnología,,1,stoxx600
+ACS.MC,ACS,ES,Infraestructuras,,1,grandes ibex35 stoxx600
+ACX.MC,Acerinox,ES,Industria,,1,grandes ibex35 stoxx600
+AD.AS,Ahold Delhaize,NL,Distribución,,1,aex bel20 grandes stoxx600
+ADANIENT.NS,Adani Enterprises,IN,Minería,,1,nifty50
+ADANIPORTS.NS,Adani Ports & SEZ,IN,Infraestructuras,,1,nifty50
+ADBE,Adobe,US,Software,,1,grandes sp500
+ADDT-B.ST,Addtech B,SE,Consumo,,1,omxs30 stoxx600
+ADEN.SW,Adecco,CH,Consumo,,1,smi stoxx600
+ADI,,US,Tecnología,,1,sp500
+ADM,,US,Consumo,,1,sp500
+ADM.L,Admiral Group,GB,Seguros,,1,ftse100 stoxx600
+ADP,,US,Industria,,1,sp500
+ADP.PA,Groupe ADP,FR,Consumo,,1,stoxx600
+ADS.DE,Adidas,DE,Consumo,,1,dax grandes stoxx600
+ADSK,,US,Tecnología,,1,sp500
+ADT,ADT,US,Otros,,0,sp500
+ADYEN.AS,Adyen,NL,Consumo,,1,aex stoxx600
+AED.BR,Aedifica,BE,Inmobiliario,,1,bel20 stoxx600
+AEE,,US,Eléctricas,,1,sp500
+AEM.TO,Agnico Eagle,CA,Oro,,1,grandes tsx60
+AENA.MC,Aena,ES,Infraestructuras,,1,grandes ibex35 stoxx600
+AEP,,US,Eléctricas,,1,sp500
+AES,AES,US,Otros,,0,sp500
+AF.AS,Air France-KLM,NL,Transporte,,0,aex
+AFI.AX,Australian Foundation Investment Company,AU,Servicios financieros,,1,asx200
+AFL,,US,Servicios financieros,,1,sp500
+AG1.DE,AUTO1 Group,DE,Automóvil,,1,stoxx600
+AGL.AX,AGL Energy,AU,Petróleo,,1,asx200
+AGN.AS,Aegon,NL,Seguros,,1,aex stoxx600
+AGS.BR,Ageas,BE,Seguros,,1,bel20 stoxx600
+AI.PA,Air Liquide,FR,Industria,,1,cac40 grandes stoxx600
+AIA.AX,Auckland International Airport Limited,AU,Infraestructuras,,1,asx200
+AIG,,US,Servicios financieros,,1,sp500
+AIR.DE,Airbus,DE,Defensa,,0,dax
+AIR.PA,Airbus,FR,Defensa,,1,cac40 dax grandes stoxx600
+AIV,AIV,US,Otros,,0,sp500
+AIXA.DE,Aixtron,DE,Tecnología,,1,stoxx600
+AIZ,,US,Servicios financieros,,1,sp500
+AJG,,US,Servicios financieros,,1,sp500
+AKAM,,US,Tecnología,,1,sp500
+AKE.PA,Arkema,FR,Minería,,1,stoxx600
+AKER.OL,Aker ASA,NO,Consumo,,1,obx stoxx600
+AKRBP.OL,Aker BP,NO,Petróleo,,1,obx stoxx600
+AKSO.OL,Aker Solutions,NO,Petróleo,,0,obx
+AKZA.AS,AkzoNobel,NL,Minería,,1,aex stoxx600
+ALB,,US,Minería,,1,sp500
+ALC.SW,Alcon Inc,CH,Farmacia,,1,smi stoxx600
+ALD.AX,Ampol,AU,Petróleo,,1,asx200
+ALE.WA,Allegro SA,PL,Consumo,,1,stoxx600
+ALFA.ST,Alfa Laval,SE,Consumo,,1,omxs30 stoxx600
+ALGN,,US,Farmacia,,1,sp500
+ALIV-SDB.ST,Autoliv Inc. SDB,SE,Automóvil,,0,omxs30
+ALK,ALK,US,Otros,,0,sp500
+ALK-B.CO,ALK-Abelló,DK,Farmacia,,1,stoxx600
+ALK.AX,Alkane Resources,AU,Minería,,1,asx200
+ALL,,US,Servicios financieros,,1,sp500
+ALL.AX,Aristocrat Leisure,AU,Consumo,,1,asx200
+ALLE,,US,Industria,,1,sp500
+ALLFG.AS,Allfunds,NL,Consumo,,1,stoxx600
+ALLN.SW,Allreal Holding AG,CH,Inmobiliario,,1,stoxx600
+ALM.MC,Almirall,ES,Otros,,0,ibex35
+ALO.PA,Alstom,FR,Consumo,,1,cac40 stoxx600
+ALPHA.AT,Alpha Bank,GR,Banca,,1,stoxx600
+ALQ.AX,ALS,AU,Otros,,1,asx200
+ALSYDB.CO,Sydbank,DK,Banca,,1,omxc25 stoxx600
+ALTR.LS,Altri,PT,Industria,,0,psi20
+ALU.AX,Altium Limited,AU,Otros,,0,asx200
+ALV.DE,Allianz,DE,Seguros,,1,dax grandes stoxx600
+ALW.L,Alliance Witan,GB,Servicios financieros,,0,ftse100
+ALX.AX,Atlas Arteria,AU,Industria,,1,asx200
+AM.PA,Dassault Aviation,FR,Consumo,,1,stoxx600
+AMAT,,US,Tecnología,,1,sp500
+AMBUJACEM.NS,Ambuja Cements Ltd.,IN,Otros,,0,nifty50
+AMC.AX,Amcor,AU,Otros,,1,asx200
+AMCR,,US,Minería,,1,sp500
+AMD,AMD,US,Semiconductores,,1,grandes sp500
+AME,,US,Industria,,1,sp500
+AMG,AMG,US,Otros,,0,sp500
+AMGN,,US,Farmacia,,1,sp500
+AMP,,US,Servicios financieros,,1,sp500
+AMP.AX,AMP,AU,Otros,,1,asx200
+AMP.MI,Amplifon,IT,Otros,,0,ftsemib
+AMRZ.SW,Amrize AG,CH,Minería,,0,smi
+AMS.MC,Amadeus,ES,Tecnología,,1,grandes ibex35 stoxx600
+AMT,,US,Inmobiliario,,1,sp500
+AMTM,AMTM,US,Otros,,0,sp500
+AMUN.PA,Amundi,FR,Consumo,,1,stoxx600
+AMZN,Amazon,US,Distribución,,1,grandes sp500
+AN,AN,US,Otros,,0,sp500
+ANA.MC,Acciona,ES,Minería,,1,ibex35 stoxx600
+ANDR.VI,Andritz AG,AT,Consumo,,1,stoxx600
+ANE.MC,Acciona Energía,ES,Eléctricas,,0,ibex35 stoxx600
+ANET,,US,Tecnología,,1,sp500
+ANF,ANF,US,Otros,,0,sp500
+ANIM.MI,ANIMA Holding S.p.A.,IT,Otros,,0,ftsemib
+ANN.AX,Ansell,AU,Otros,,1,asx200
+ANSS,ANSS,US,Otros,,0,sp500
+ANTO.L,Antofagasta plc,GB,Petróleo,,1,ftse100 stoxx600
+ANZ.AX,ANZ,AU,Banca,,1,asx200 grandes
+AON,,US,Servicios financieros,,1,sp500
+AOS,,US,Industria,,1,sp500
+APA,,US,Petróleo,,1,sp500
+APA.AX,APA Group,AU,Otros,,1,asx200
+APAM.AS,Aperam,NL,Minería,,0,bel20
+APC,APC,US,Otros,,0,sp500
+APD,,US,Minería,,1,sp500
+APE.AX,Eagers Automotive,AU,Automóvil,,1,asx200
+APH,,US,Tecnología,,1,sp500
+APO,,US,Servicios financieros,,1,sp500
+APOLLOHOSP.NS,Apollo Hospitals,IN,Farmacia,,1,nifty50
+APP,,US,Telecom,,1,sp500
+APTV,,US,Consumo,,1,sp500
+APX.AX,Appen Limited,AU,Tecnología,,0,asx200
+AQN.TO,Algonquin Power & Utilities Corp.,CA,Eléctricas,,0,tsx60
+ARB.AX,ARB Corporation,AU,Otros,,1,asx200
+ARCAD.AS,Arcadis,NL,Minería,,1,stoxx600
+ARE,,US,Inmobiliario,,1,sp500
+ARES,,US,Servicios financieros,,1,sp500
+ARF.AX,Arena REIT,AU,Inmobiliario,,0,asx200
+ARG.AX,Argo Investments,AU,Servicios financieros,,1,asx200
+ARGX.BR,arGEN-X,BE,Farmacia,,1,bel20 stoxx600
+ARX.TO,ARC Resources Ltd.,CA,Petróleo,,0,tsx60
+ASB.AX,Austal,AU,Otros,,1,asx200
+ASIANPAINT.NS,Asian Paints,IN,Otros,,1,nifty50
+ASL.AX,Ausdrill Limited,AU,Minería,,0,asx200
+ASM.AS,ASM International,NL,Tecnología,,1,aex stoxx600
+ASML.AS,ASML,NL,Semiconductores,,1,aex grandes stoxx600
+ASRNL.AS,ASR Nederland,NL,Seguros,,1,aex stoxx600
+ASSA-B.ST,Assa Abloy B,SE,Minería,,1,omxs30 stoxx600
+ASX.AX,ASX,AU,Otros,,1,asx200
+ATCO-A.ST,Atlas Copco,SE,Industria,,1,grandes omxs30 stoxx600
+ATCO-B.ST,Atlas Copco B,SE,Industria,,0,omxs30
+ATD.TO,Alimentation Couche-Tard Inc.,CA,Consumo,,1,tsx60
+ATI,ATI,US,Otros,,0,sp500
+ATO,,US,Eléctricas,,1,sp500
+ATO.PA,Atos,FR,Software,,0,cac40
+ATS.VI,AT&S,AT,Tecnología,,1,stoxx600
+AUB.AX,AUB Group,AU,Servicios financieros,,1,asx200
+AUROPHARMA.NS,Aurobindo Pharma Ltd.,IN,Farmacia,,0,nifty50
+AUTO.L,Autotrader Group,GB,Automóvil,,1,ftse100 stoxx600
+AV.L,Aviva,GB,Seguros,,1,ftse100 stoxx600
+AVB,AVB,US,Otros,,0,sp500
+AVGO,Broadcom,US,Semiconductores,,1,grandes sp500
+AVH.AX,Avita Medical,AU,Farmacia,,0,asx200
+AVIO.MI,Avio,IT,Industria,,0,ftsemib
+AVOL.SW,Avolta,CH,Distribución,,1,stoxx600
+AVY,,US,Minería,,1,sp500
+AWK,,US,Eléctricas,,1,sp500
+AXFO.ST,Axfood,SE,Farmacia,,1,stoxx600
+AXISBANK.NS,Axis Bank,IN,Banca,,1,nifty50
+AXON,,US,Industria,,1,sp500
+AXP,American Express,US,Pagos,,1,grandes sp500
+AYI,AYI,US,Otros,,0,sp500
+AYV.PA,Ayvens,FR,Consumo,,1,stoxx600
+AZA.ST,Avanza,SE,Banca,,1,stoxx600
+AZE.BR,Azelis Group,BE,Consumo,,0,bel20 stoxx600
+AZJ.AX,Aurizon,AU,Otros,,1,asx200
+AZM.MI,Azimut,IT,Consumo,,1,ftsemib stoxx600
+AZN.L,AstraZeneca,GB,Farmacia,,1,ftse100 grandes omxs30 stoxx600
+AZN.ST,AstraZeneca,SE,Farmacia,,0,omxs30
+AZO,,US,Consumo,,1,sp500
+BA,Boeing,US,Defensa,,1,grandes sp500
+BA.L,BAE Systems,GB,Defensa,,1,ftse100 grandes stoxx600
+BAB.L,Babcock International,GB,Consumo,,1,ftse100 stoxx600
+BAC,Bank of America,US,Banca,,1,grandes sp500
+BAER.SW,Julius Baer Group,CH,Consumo,,1,smi stoxx600
+BAJAJ-AUTO.NS,Bajaj Auto,IN,Automóvil,,1,nifty50
+BAJAJFINSV.NS,Bajaj Finserv,IN,Consumo,,1,nifty50
+BAJFINANCE.NS,Bajaj Finance,IN,Consumo,,1,nifty50
+BAKKA.OL,Bakkafrost,NO,Consumo,,0,obx
+BALD-B.ST,Balder,SE,Inmobiliario,,1,stoxx600
+BALL,,US,Minería,,1,sp500
+BAM.TO,Brookfield Asset Management Ltd.,CA,Servicios financieros,,1,tsx60
+BAMI.MI,Banco BPM,IT,Banca,,1,ftsemib stoxx600
+BAMNB.AS,Royal BAM Group,NL,Minería,,1,stoxx600
+BANKBARODA.NS,Bank of Baroda,IN,Banca,,0,nifty50
+BAP.AX,Burson Group Limited,AU,Otros,,0,asx200
+BAR.BR,Barco,BE,Tecnología,,0,bel20
+BARC.L,Barclays,GB,Banca,,1,ftse100 grandes stoxx600
+BARN.SW,Barry Callebaut,CH,Bebidas,,1,stoxx600
+BAS.DE,BASF,DE,Industria,,1,dax grandes stoxx600
+BATS.L,British American Tobacco,GB,Consumo,,1,ftse100 grandes stoxx600
+BAX,,US,Farmacia,,1,sp500
+BAYN.DE,Bayer,DE,Farmacia,,1,dax grandes stoxx600
+BB.TO,BlackBerry Limited,CA,Tecnología,,0,tsx60
+BBBY,BBBY,US,Otros,,0,sp500
+BBD-B.TO,Bombardier Inc.,CA,Industria,,0,tsx60
+BBOX.L,Tritax Big Box REIT,GB,Inmobiliario,,1,ftse100 stoxx600
+BBVA.MC,BBVA,ES,Banca,,1,grandes ibex35 stoxx600
+BBWI,LB,US,Otros,,0,sp500
+BBY,,US,Consumo,,1,sp500
+BBY.L,Balfour Beatty,GB,Minería,,1,ftse100 stoxx600
+BC.MI,Brunello Cucinelli,IT,Consumo,,1,ftsemib stoxx600
+BC8.DE,Bechtle,DE,Tecnología,,1,stoxx600
+BCE.TO,BCE Inc.,CA,Telecom,,1,tsx60
+BCP.LS,Banco Comercial Português,PT,Banca,,1,psi20 stoxx600
+BCVN.SW,Banque Cantonale Vaudoise,CH,Banca,,1,stoxx600
+BDX,,US,Farmacia,,1,sp500
+BE,,US,Industria,,1,sp500
+BEAM,BEAM,US,Otros,,0,sp500
+BEAN.SW,BELIMO Holding,CH,Minería,,1,stoxx600
+BEI.DE,Beiersdorf,DE,Consumo,,1,dax stoxx600
+BEIJ-B.ST,Beijer Ref,SE,Minería,,1,stoxx600
+BEKB.BR,Bekaert,BE,Industria,,0,bel20
+BEL.NS,Bharat Electronics,IN,Tecnología,,1,nifty50
+BELA.AT,Jumbo S.A.,GR,Distribución,,1,stoxx600
+BEN,,US,Servicios financieros,,1,sp500
+BEN.AX,Bendigo & Adelaide Bank,AU,Banca,,1,asx200
+BESI.AS,BE Semiconductors,NL,Semiconductores,,1,aex stoxx600
+BEZ.L,Beazley Group,GB,Seguros,,0,ftse100
+BF-B,,US,Consumo,,1,sp500
+BFH,ADS,US,Otros,,0,sp500
+BFL.AX,BSP Financial Group,AU,Servicios financieros,,1,asx200
+BFT.WA,Benefit Systems,PL,Consumo,,1,stoxx600
+BG,,US,Consumo,,1,sp500
+BG.VI,BAWAG PSK,AT,Banca,,1,stoxx600
+BGA.AX,Bega Cheese,AU,Otros,,1,asx200
+BGEO.L,Lion Finance Group,GB,Banca,,1,ftse100 stoxx600
+BGL.AX,Bellevue Gold,AU,Oro,,1,asx200
+BGN.MI,Banca Generali,IT,Banca,,1,ftsemib stoxx600
+BHARTIARTL.NS,Bharti Airtel,IN,Telecom,,1,nifty50
+BHC.TO,Bausch Health Companies Inc.,CA,Farmacia,,0,tsx60
+BHEL.NS,Bharat Heavy Electricals Ltd.,IN,Industria,,0,nifty50
+BHF,BHF,US,Otros,,0,sp500
+BHP.AX,BHP,AU,Minería,,1,asx200 ftse100 grandes
+BHP.L,BHP,GB,Minería,,0,ftse100
+BIIB,,US,Farmacia,,1,sp500
+BIM.PA,BioMérieux,FR,Farmacia,,1,stoxx600
+BIO,BIO,US,Otros,,0,sp500
+BIP-UN.TO,Brookfield Infrastructure Partners L.P.,CA,Eléctricas,,1,tsx60
+BIRG.IR,Bank of Ireland,IE,Banca,,1,iseq20 stoxx600
+BKG.L,Berkeley Group Holdings,GB,Consumo,,1,ftse100 stoxx600
+BKNG,,US,Consumo,,1,sp500
+BKR,,US,Petróleo,,1,sp500
+BKT.MC,Bankinter,ES,Banca,,1,grandes ibex35 stoxx600
+BKW.SW,BKW Energie,CH,Eléctricas,,1,stoxx600
+BLDR,BLDR,US,Otros,,0,sp500
+BLK,,US,Servicios financieros,,1,sp500
+BLND.L,British Land,GB,Inmobiliario,,1,ftse100 stoxx600
+BME.L,B&M,GB,Distribución,,1,ftse100 stoxx600
+BMED.MI,Banca Mediolanum,IT,Consumo,,1,ftsemib stoxx600
+BMO.TO,Bank of Montreal,CA,Banca,,1,grandes tsx60
+BMPS.MI,Banca Monte dei Paschi di Siena,IT,Banca,,1,ftsemib stoxx600
+BMW.DE,BMW,DE,Automóvil,,1,dax grandes stoxx600
+BMY,Bristol-Myers Squibb,US,Farmacia,,1,grandes sp500
+BN.PA,Danone,FR,Consumo,,1,cac40 grandes stoxx600
+BN.TO,Brookfield Corporation,CA,Consumo,,1,tsx60
+BNP.PA,BNP Paribas,FR,Banca,,1,cac40 grandes stoxx600
+BNR.DE,Brenntag,DE,Consumo,,1,dax stoxx600
+BNS.TO,Scotiabank,CA,Banca,,1,grandes tsx60
+BNY,,US,Servicios financieros,,1,sp500
+BNZL.L,Bunzl,GB,Consumo,,1,ftse100 stoxx600
+BOL.PA,Bolloré,FR,Consumo,,1,stoxx600
+BOL.ST,Boliden,SE,Otros,,1,omxs30 stoxx600
+BOQ.AX,Bank of Queensland,AU,Banca,,1,asx200
+BORR.OL,Borr Drilling,NO,Petróleo,,0,obx
+BOSCHLTD.NS,Bosch Ltd.,IN,Industria,,0,nifty50
+BP.L,BP,GB,Petróleo,,1,ftse100 grandes stoxx600
+BPCL.NS,Bharat Petroleum Corporation Ltd.,IN,Petróleo,,0,nifty50
+BPE.MI,BPER Banca,IT,Banca,,1,ftsemib stoxx600
+BPOST.BR,Bpost,BE,Consumo,,0,bel20
+BPT.AX,Beach Energy,AU,Petróleo,,1,asx200
+BPT.L,Bridgepoint Group,GB,Consumo,,1,stoxx600
+BR,,US,Industria,,1,sp500
+BRBY.L,Burberry Group,GB,Consumo,,1,ftse100 stoxx600
+BRE.MI,Brembo S.p.A.,IT,Automóvil,,0,ftsemib
+BRG.AX,Breville Group,AU,Otros,,1,asx200
+BRITANNIA.NS,Britannia Industries,IN,Consumo,,0,nifty50
+BRK-B,Berkshire Hathaway,US,Seguros,,1,grandes sp500
+BRN.AX,Brainchip,AU,Tecnología,,0,asx200
+BRO,,US,Servicios financieros,,1,sp500
+BSE.NS,BSE,IN,Consumo,,1,nifty50
+BSL.AX,BlueScope,AU,Otros,,1,asx200
+BSX,,US,Farmacia,,1,sp500
+BT-A.L,BT Group,GB,Telecom,,1,ftse100 stoxx600
+BTRW.L,Barratt Redrow,GB,Consumo,,1,ftse100 stoxx600
+BVI.PA,Bureau Veritas,FR,Consumo,,1,cac40 stoxx600
+BVS.AX,Bravura Solution Ltd,AU,Tecnología,,0,asx200
+BWA,BWA,US,Otros,,0,sp500
+BWLPG.OL,BW LPG,NO,Petróleo,,0,obx
+BWO.OL,BW Offshore,NO,Petróleo,,0,obx
+BWP.AX,BWP Trust,AU,Otros,,1,asx200
+BWY.L,Bellway,GB,Consumo,,1,stoxx600
+BX,,US,Servicios financieros,,1,sp500
+BXB.AX,Brambles,AU,Otros,,1,asx200
+BXP,,US,Inmobiliario,,1,sp500
+BZU.MI,Buzzi,IT,Minería,,1,ftsemib stoxx600
+C,Citigroup,US,Banca,,1,grandes sp500
+C5H.IR,Cairn Homes,IE,Otros,,0,iseq20
+CA.PA,Carrefour,FR,Automóvil,,1,cac40 stoxx600
+CABK.MC,CaixaBank,ES,Banca,,1,grandes ibex35 stoxx600
+CAE.TO,CAE Inc.,CA,Industria,,1,tsx60
+CAG,CAG,US,Otros,,0,sp500
+CAH,,US,Farmacia,,1,sp500
+CAM,CAM,US,Otros,,0,sp500
+CAP.PA,Capgemini,FR,Tecnología,,1,cac40 grandes stoxx600
+CAR-UN.TO,Canadian Apartment Properties Real Estate Investment Trust,CA,Inmobiliario,,0,tsx60
+CAR.AX,CAR Group,AU,Automóvil,,1,asx200
+CARL-B.CO,Carlsberg Group,DK,Automóvil,,1,omxc25 stoxx600
+CARR,,US,Industria,,1,sp500
+CAST.ST,Castellum,SE,Inmobiliario,,1,stoxx600
+CASY,,US,Consumo,,1,sp500
+CAT,Caterpillar,US,Industria,,1,grandes sp500
+CB,,US,Servicios financieros,,1,sp500
+CBA.AX,Commonwealth Bank,AU,Banca,,1,asx200 grandes
+CBK.DE,Commerzbank,DE,Banca,,1,dax grandes stoxx600
+CBOE,,US,Servicios financieros,,1,sp500
+CBRE,,US,Inmobiliario,,1,sp500
+CCC.L,Computacenter,GB,Tecnología,,1,ftse100 stoxx600
+CCEP,CCEP,US,Otros,,0,sp500
+CCEP.L,Coca-Cola Europacific Partners,GB,Bebidas,,0,ftse100
+CCH.L,Coca-Cola HBC,GB,Bebidas,,1,ftse100 stoxx600
+CCI,,US,Inmobiliario,,1,sp500
+CCL,,US,Consumo,,1,sp500
+CCL-B.TO,CCL Industries Inc.,CA,Minería,,1,tsx60
+CCL.AX,Coca-Cola Amatil Limited,AU,Otros,,0,asx200
+CCO.TO,Cameco Corporation,CA,Petróleo,,1,tsx60
+CCP.AX,Credit Corp Group Limited,AU,Otros,,0,asx200
+CCX.AX,City Chic Collective,AU,Consumo,,0,asx200
+CDA.AX,Codan,AU,Tecnología,,1,asx200
+CDNS,,US,Tecnología,,1,sp500
+CDR.WA,CD Projekt Red,PL,Consumo,,1,stoxx600
+CDW,,US,Tecnología,,1,sp500
+CE,CE,US,Otros,,0,sp500
+CEG,,US,Eléctricas,,1,sp500
+CEN.AX,Contact Energy,AU,Petróleo,,1,asx200
+CF,,US,Minería,,1,sp500
+CFG,,US,Servicios financieros,,1,sp500
+CFR.SW,Richemont,CH,Lujo,,1,grandes smi stoxx600
+CGF.AX,Challenger,AU,Otros,,1,asx200
+CHC.AX,Charter Hall,AU,Otros,,1,asx200
+CHD,,US,Consumo,,1,sp500
+CHN.AX,Chalice Mining,AU,Minería,,0,asx200
+CHRW,,US,Industria,,1,sp500
+CHTR,,US,Telecom,,1,sp500
+CI,,US,Farmacia,,1,sp500
+CIA.AX,Champion Iron,AU,Minería,,1,asx200
+CIE.MC,CIE Automotive,ES,Automóvil,,0,ibex35
+CIEN,,US,Tecnología,,1,sp500
+CINF,,US,Servicios financieros,,1,sp500
+CIP.AX,Centuria Industrial REIT,AU,Inmobiliario,,1,asx200
+CIPLA.NS,Cipla,IN,Farmacia,,1,nifty50
+CKF.AX,Collins Food Ltd,AU,Consumo,,0,asx200
+CL,,US,Consumo,,1,sp500
+CLF,CLF,US,Otros,,0,sp500
+CLNX.MC,Cellnex,ES,Telecom,,1,grandes ibex35 stoxx600
+CLS.TO,Celestica Inc.,CA,Tecnología,,1,tsx60
+CLW.AX,Charter Hall Long WALE REIT,AU,Inmobiliario,,1,asx200
+CLX,,US,Consumo,,1,sp500
+CM.TO,CIBC,CA,Banca,,1,grandes tsx60
+CMBN.SW,Cembra Money Bank,CH,Banca,,1,stoxx600
+CMCSA,,US,Telecom,,1,sp500
+CME,,US,Servicios financieros,,1,sp500
+CMG,,US,Consumo,,1,sp500
+CMI,,US,Industria,,1,sp500
+CMM.AX,Capricorn Metals,AU,Minería,,1,asx200
+CMS,,US,Eléctricas,,1,sp500
+CMW.AX,Cromwell Property Group,AU,Inmobiliario,,0,asx200
+CNA.L,Centrica,GB,Eléctricas,,1,ftse100 stoxx600
+CNC,,US,Farmacia,,1,sp500
+CNI.AX,Centuria Capital,AU,Inmobiliario,,0,asx200
+CNP,,US,Eléctricas,,1,sp500
+CNQ.TO,Canadian Natural,CA,Petróleo,,1,grandes tsx60
+CNR.TO,Canadian National Railway,CA,Transporte,,1,grandes tsx60
+CNU.AX,Chorus,AU,Otros,,1,asx200
+CNX,CNX,US,Otros,,0,sp500
+COALINDIA.NS,Coal India,IN,Petróleo,,1,nifty50
+COF,,US,Servicios financieros,,1,sp500
+COH.AX,Cochlear,AU,Otros,,1,asx200
+COHR,,US,Tecnología,,1,sp500
+COIN,,US,Servicios financieros,,1,sp500
+COL.AX,Coles Group,AU,Consumo,,1,asx200
+COL.MC,Inmobiliaria Colonial,ES,Otros,,0,ibex35
+COLO-B.CO,Coloplast,DK,Farmacia,,1,omxc25 stoxx600
+COLR.BR,Colruyt,BE,Distribución,,0,bel20
+CON.DE,Continental,DE,Automóvil,,1,dax stoxx600
+COO,,US,Farmacia,,1,sp500
+COP,ConocoPhillips,US,Petróleo,,1,grandes sp500
+COR,,US,Farmacia,,1,sp500
+COR.LS,Corticeira Amorim,PT,Bebidas,,0,psi20
+COST,Costco,US,Distribución,,1,grandes sp500
+COTN.SW,Comet Holding AG,CH,Tecnología,,1,stoxx600
+COTY,COTY,US,Otros,,0,sp500
+COV.PA,Covivio,FR,Inmobiliario,,1,stoxx600
+CP.TO,Canadian Pacific Kansas City,CA,Transporte,,1,grandes tsx60
+CPAY,,US,Servicios financieros,,1,sp500
+CPB,CPB,US,Otros,,0,sp500
+CPG.L,Compass Group,GB,Consumo,,1,ftse100 grandes stoxx600
+CPI.L,Capita,GB,Consumo,,0,ftse100
+CPR.MI,Campari,IT,Bebidas,,1,ftsemib stoxx600
+CPRI,CPRI,US,Otros,,0,sp500
+CPRT,,US,Industria,,1,sp500
+CPT,,US,Inmobiliario,,1,sp500
+CQR.AX,Charter Hall Retail REIT,AU,Distribución,,1,asx200
+CRDA.L,Croda International,GB,Minería,,1,ftse100 stoxx600
+CRH,,US,Minería,,1,sp500
+CRL,,US,Farmacia,,1,sp500
+CRM,Salesforce,US,Software,,1,grandes sp500
+CRN.AX,Coronado Global Resources,AU,Minería,,0,asx200
+CRWD,,US,Tecnología,,1,sp500
+CS.PA,AXA,FR,Seguros,,1,cac40 grandes stoxx600
+CSC.AX,Capstone Copper,AU,Minería,,1,asx200
+CSGP,,US,Inmobiliario,,1,sp500
+CSL.AX,CSL,AU,Farmacia,,1,asx200 grandes
+CSRA,CSRA,US,Otros,,0,sp500
+CSX,,US,Industria,,1,sp500
+DIS,Disney,US,Consumo,,1,grandes sp500
+DKSH.SW,DKSH,CH,Consumo,,1,stoxx600
+EBP.WA,Erste Bank Polska,PL,Banca,,1,stoxx600
+HOLN.SW,Holcim Limited,CH,Minería,,1,smi stoxx600
+HP,HP,US,Otros,,0,sp500
+HUBN.SW,Huber + Suhner,CH,Telecom,,1,stoxx600
+HWDN.L,Howdens Joinery,GB,Distribución,,1,ftse100 stoxx600
+IBKR,,US,Servicios financieros,,1,sp500
+INCY,,US,Farmacia,,1,sp500
+INDU-C.ST,Industrivärden C,SE,Consumo,,1,omxs30 stoxx600
+INF.L,Informa,GB,Consumo,,1,ftse100 stoxx600
+INGA.AS,ING,NL,Banca,,1,aex bel20 grandes stoxx600
+IVZ,,US,Servicios financieros,,1,sp500
+JIN.AX,Jumbo Interactive,AU,Otros,,0,asx200
+KER.PA,Kering,FR,Lujo,,1,cac40 grandes stoxx600
+KGX.DE,KION Group,DE,Consumo,,1,stoxx600
+KR,,US,Consumo,,1,sp500
+LEG,LEG,US,Otros,,0,sp500
+LI.PA,Klépierre,FR,Inmobiliario,,1,cac40 stoxx600
+LKQ,LKQ,US,Otros,,0,sp500
+LOG.MC,Logista,ES,Transporte,,0,ibex35
+LR.PA,Legrand,FR,Consumo,,1,cac40 stoxx600
+MAC,MAC,US,Otros,,0,sp500
+MAXHEALTH.NS,Max Healthcare,IN,Farmacia,,1,nifty50
+MBK.WA,MBank,PL,Banca,,1,stoxx600
+MFF.AX,MFF Capital Investments,AU,Servicios financieros,,1,asx200
+MIL.WA,Bank Millennium,PL,Banca,,1,stoxx600
+NEM.DE,Nemetschek,DE,Tecnología,,1,stoxx600
+NESN.SW,Nestlé,CH,Consumo,,1,grandes smi stoxx600
+NFX,NFX,US,Otros,,0,sp500
+NN.AS,NN Group,NL,Seguros,,1,aex stoxx600
+NWSA,,US,Telecom,,1,sp500
+PUB.PA,Publicis,FR,Consumo,,1,cac40 stoxx600
+PUIG.MC,Puig,ES,Consumo,,1,stoxx600
+PUM.DE,Puma,DE,Consumo,,1,dax stoxx600
+QTCOM.ST,Qt Group,SE,Tecnología,,0,omxh25
+RI.PA,Pernod Ricard,FR,Bebidas,,1,cac40 grandes stoxx600
+RJF,,US,Servicios financieros,,1,sp500
+RR.L,Rolls-Royce,GB,Defensa,,1,ftse100 grandes stoxx600
+SAP.F,SAP,DE,Otros,,0,dax
+SCHP.SW,Schindler Group,CH,Consumo,,1,stoxx600
+SDLF.L,Standard Life,GB,Seguros,,1,ftse100 stoxx600
+SDZ.SW,Sandoz,CH,Farmacia,,1,smi stoxx600
+SGO.AS,Saint-Gobain,NL,Minería,,0,cac40
+SHELL.AS,Shell plc,NL,Petróleo,,1,aex ftse100 stoxx600
+SHL.AX,Sonic Healthcare,AU,Farmacia,,1,asx200
+SLB,,US,Petróleo,,1,sp500
+SNA,,US,Industria,,1,sp500
+SPG,,US,Inmobiliario,,1,sp500
+SSE.L,SSE,GB,Eléctricas,,1,ftse100 grandes stoxx600
+STLAM.MI,Stellantis,IT,Automóvil,,1,cac40 ftsemib grandes stoxx600
+SU.TO,Suncor,CA,Petróleo,,1,grandes tsx60
+TPG.AX,TPG Telecom,AU,Telecom,,1,asx200
+TRENT.NS,Trent,IN,Consumo,,1,nifty50
+TT,,US,Industria,,1,sp500
+UHR.SW,The Swatch Group,CH,Consumo,,1,smi stoxx600
+VMRK,,US,Inmobiliario,,1,sp500
+VTY.L,Vistry Group,GB,Infraestructuras,,0,ftse100
+WEIR.L,Weir,GB,Consumo,,1,ftse100 stoxx600
