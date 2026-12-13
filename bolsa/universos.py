@@ -101,6 +101,7 @@ def cargar(refrescar_pequenas=True, desde=None):
         else:
             d0 = pd.Timestamp(desde)
             universos["amplio"] = [t for t in a.ticker if any(b >= d0 for _, b in per.tramos.get(t, []))]
+        universos["sector_amplio"] = dict(zip(a.ticker, a.get("sector_amplio", a.sector)))
         for t, n, se, mo in zip(a.ticker, a.nombre, a.sector, a.moneda):
             universos["nombres"].setdefault(t, n)
             universos["sectores"].setdefault(t, se)
