@@ -1,0 +1,69 @@
+Descargando 2367 valores desde 2013-12-14...
+  ronda 1: 2367 pedidos
+  ronda 1: 14 pedidos
+sorpresas: 1777 tickers; cambios: 735 tickers
+inicio 0 hecho (7 min)
+inicio 1 hecho (10 min)
+inicio 2 hecho (14 min)
+inicio 3 hecho (18 min)
+inicio 4 hecho (21 min)
+inicio 5 hecho (24 min)
+inicio 6 hecho (28 min)
+inicio 7 hecho (31 min)
+inicio 8 hecho (35 min)
+inicio 9 hecho (38 min)
+inicio 10 hecho (42 min)
+inicio 11 hecho (45 min)
+inicio 12 hecho (48 min)
+inicio 13 hecho (52 min)
+inicio 14 hecho (55 min)
+inicio 15 hecho (58 min)
+inicio 16 hecho (62 min)
+inicio 17 hecho (65 min)
+inicio 18 hecho (69 min)
+inicio 19 hecho (72 min)
+config             base  control_sorpresa  sorpresa  sorpresa+bajadas  sorpresa+bajadas+freno  sorpresa+corr  sorpresa+freno  sorpresa+freno+corr
+r_total      mean  17.5              20.1      17.4              15.4                    16.0           16.4            18.4                 17.5
+             std    1.1               1.1       1.6               1.3                     1.1            1.1             1.6                  1.9
+dd_total     mean -65.4             -51.3     -65.1             -64.9                   -38.6          -59.2           -38.6                -38.5
+             std    0.1               0.4       1.0               0.4                     3.3            0.5             2.6                  5.4
+r_2016-21    mean  25.7              24.5      26.6              24.4                    17.2           25.2            23.3                 21.9
+             std    2.2               2.2       2.4               2.1                     2.3            2.0             2.6                  2.2
+dd_2016-21   mean -38.4             -36.9     -36.7             -35.3                   -38.4          -38.0           -32.6                -31.2
+             std    2.2               1.0       0.1               0.2                     3.2            0.6             2.2                  2.5
+r_2022-25    mean  21.8              21.0      18.5              16.4                     7.1           13.1             4.3                  6.2
+             std    1.4               0.3       3.0               1.5                     1.4            2.1             1.6                  3.8
+dd_2022-25   mean -34.2             -38.7     -40.0             -42.0                   -29.8          -42.3           -38.6                -37.7
+             std    0.5               0.1       2.1               0.5                     3.0            1.6             2.6                  6.1
+r_2026       mean -31.9              -6.3     -27.6             -28.7                    50.0          -15.9            54.3                 41.6
+             std    1.4               0.7       3.9               1.5                     0.4            0.5             7.6                  6.1
+dd_2026      mean -65.4             -51.3     -65.1             -64.9                   -20.6          -59.2           -21.1                -22.8
+             std    0.1               0.4       1.0               0.4                     0.2            0.5             3.8                  3.4
+nota_2016_21 mean  14.1              13.4      15.6              13.8                     5.7           13.8            13.5                 12.5
+             std    2.6               2.4       2.4               2.1                     3.1            2.0             2.8                  2.5
+2017         mean  23.1              15.5      35.2              26.0                    26.0           30.8            35.2                 30.8
+             std    3.5               3.4       4.8               5.9                     5.9            7.9             4.8                  7.9
+2018         mean -13.9             -13.3     -16.2             -13.5                   -13.5          -18.1            -8.5                -10.8
+             std    2.5               2.0       1.3               0.8                     2.5            1.1             4.8                  4.4
+2019         mean  27.0              35.9      41.9              41.8                    17.1           41.5            17.9                 19.0
+             std    4.2               8.1       4.5               1.9                     3.3            0.3             3.8                  2.3
+2020         mean  36.0              39.5      25.5              30.9                     7.6           33.7            17.6                 17.3
+             std    4.4               4.4       0.2               6.2                     1.3            1.9             2.0                  3.0
+2021         mean  47.6              50.1      42.6              32.1                    36.6           30.3            43.5                 38.6
+             std    3.0              12.3       2.8               3.4                     2.3            0.3             1.8                  0.3
+2022         mean  31.8              16.5      11.0               9.3                     2.3            6.9             5.9                  6.0
+             std    1.7               0.8      12.3               6.6                     0.7            1.4             2.0                 13.0
+2023         mean  -8.2             -14.6     -15.1             -15.1                    -6.3          -16.3           -12.8                 -8.0
+             std    1.0               0.2       0.9               0.1                     2.6            2.1             4.6                  0.8
+2024         mean  30.4              40.7      45.9              31.9                     2.0           27.1             2.4                  3.1
+             std    3.5               0.6       1.2               0.1                     3.4            6.1             8.1                  5.2
+2025         mean  39.4              52.8      44.0              50.3                    34.7           44.2            25.8                 27.3
+             std    1.5               0.8       0.9               0.8                     0.7            1.1             1.9                  1.0
+2026         mean -31.9              -6.3     -27.6             -28.7                    50.0          -15.9            54.3                 41.6
+             std    1.4               0.7       3.9               1.5                     0.4            0.5             7.6                  6.1
+
+Decisión (puntuacion): filtro solo 'sorpresa' nota 15.6, control 13.4, base 14.1
+  4. filtro mejor que su control en 1 punto o más: True
+  mejor combinación sorpresa+bajadas: nota 13.8; 1. False; 2. True; 3. True
+  resultado: no pasa
+Total 72 min
