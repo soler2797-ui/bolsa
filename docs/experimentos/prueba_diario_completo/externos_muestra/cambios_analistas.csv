@@ -1,0 +1,31 @@
+clave,ticker,fecha,firma,accion,de,a
+VLO|2026-09-01 14:06:22|Wells Fargo,VLO,2026-09-01 14:06:22,Wells Fargo,main,Overweight,Overweight
+WDC|2026-10-26 13:26:27|Argus Research,WDC,2026-10-26 13:26:27,Argus Research,main,Buy,Buy
+WDC|2026-10-23 19:38:12|UBS,WDC,2026-10-23 19:38:12,UBS,main,Neutral,Neutral
+WDC|2026-10-23 18:25:22|Citigroup,WDC,2026-10-23 18:25:22,Citigroup,main,Buy,Buy
+WDC|2026-10-23 16:38:55|JP Morgan,WDC,2026-10-23 16:38:55,JP Morgan,main,Overweight,Overweight
+WDC|2026-10-23 12:59:33|TD Cowen,WDC,2026-10-23 12:59:33,TD Cowen,main,Buy,Buy
+WDC|2026-10-23 12:01:01|Rosenblatt,WDC,2026-10-23 12:01:01,Rosenblatt,main,Buy,Buy
+WDC|2026-10-23 11:56:07|Morgan Stanley,WDC,2026-10-23 11:56:07,Morgan Stanley,main,Overweight,Overweight
+WDC|2026-10-23 11:06:09|Cantor Fitzgerald,WDC,2026-10-23 11:06:09,Cantor Fitzgerald,main,Overweight,Overweight
+WDC|2026-10-21 12:12:54|B of A Securities,WDC,2026-10-21 12:12:54,B of A Securities,main,Buy,Buy
+WDC|2026-10-20 18:02:52|Morgan Stanley,WDC,2026-10-20 18:02:52,Morgan Stanley,main,Overweight,Overweight
+WDC|2026-10-16 17:34:26|Wells Fargo,WDC,2026-10-16 17:34:26,Wells Fargo,main,Overweight,Overweight
+WDC|2026-10-12 21:14:25|UBS,WDC,2026-10-12 21:14:25,UBS,main,Neutral,Neutral
+WPM.TO|2026-10-08 17:56:46|UBS,WPM.TO,2026-10-08 17:56:46,UBS,main,Buy,Buy
+WPM.TO|2026-09-16 18:10:38|RBC Capital,WPM.TO,2026-09-16 18:10:38,RBC Capital,main,Outperform,Outperform
+XOM|2026-11-12 12:41:39|Bernstein,XOM,2026-11-12 12:41:39,Bernstein,main,Outperform,Outperform
+XOM|2026-11-07 00:13:09|Freedom Broker,XOM,2026-11-07 00:13:09,Freedom Broker,main,Hold,Hold
+XOM|2026-11-04 21:16:02|Citigroup,XOM,2026-11-04 21:16:02,Citigroup,main,Neutral,Neutral
+XOM|2026-11-04 19:16:46|TD Cowen,XOM,2026-11-04 19:16:46,TD Cowen,main,Buy,Buy
+XOM|2026-11-02 21:53:24|UBS,XOM,2026-11-02 21:53:24,UBS,main,Buy,Buy
+XOM|2026-11-02 17:34:32|Morgan Stanley,XOM,2026-11-02 17:34:32,Morgan Stanley,main,Overweight,Overweight
+XOM|2026-11-02 13:45:01|Evercore ISI Group,XOM,2026-11-02 13:45:01,Evercore ISI Group,main,Outperform,Outperform
+XOM|2026-11-02 13:29:58|Wells Fargo,XOM,2026-11-02 13:29:58,Wells Fargo,main,Equal-Weight,Equal-Weight
+XOM|2026-10-19 19:18:54|Barclays,XOM,2026-10-19 19:18:54,Barclays,main,Overweight,Overweight
+XOM|2026-10-15 16:35:36|Morgan Stanley,XOM,2026-10-15 16:35:36,Morgan Stanley,main,Overweight,Overweight
+XOM|2026-10-01 12:27:07|Wells Fargo,XOM,2026-10-01 12:27:07,Wells Fargo,down,Overweight,Equal-Weight
+XOM|2026-09-28 14:18:28|TD Cowen,XOM,2026-09-28 14:18:28,TD Cowen,main,Buy,Buy
+XOM|2026-09-03 17:17:57|Piper Sandler,XOM,2026-09-03 17:17:57,Piper Sandler,main,Neutral,Neutral
+XOM|2026-08-19 17:34:23|Morgan Stanley,XOM,2026-08-19 17:34:23,Morgan Stanley,main,Overweight,Overweight
+XOM|2026-08-17 13:41:07|Barclays,XOM,2026-08-17 13:41:07,Barclays,main,Overweight,Overweight
