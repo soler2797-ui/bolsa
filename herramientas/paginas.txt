@@ -1,0 +1,22 @@
+en|S&P/TSX 60
+en|Nikkei 225
+en|Hang Seng Index
+en|NIFTY 50
+en|S&P/ASX 200
+en|KOSPI 200
+en|DAX
+en|CAC 40
+en|FTSE 100 Index
+es|IBEX 35
+it|FTSE MIB
+en|AEX index
+en|Swiss Market Index
+en|OMX Stockholm 30
+en|OBX Index
+en|OMX Copenhagen 25
+en|BEL 20
+en|OMX Helsinki 25
+en|PSI-20
+en|ISEQ 20
+en|STOXX Europe 600
+en|List of S&P 500 companies

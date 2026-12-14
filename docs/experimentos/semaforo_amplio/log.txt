@@ -1,0 +1,99 @@
+Descargando 2367 valores desde 2013-12-13...
+  ronda 1: 2367 pedidos
+  1 valores sin datos; se vuelven a pedir (ronda 2)
+  ronda 2: 1 pedidos
+  ronda 1: 14 pedidos
+inicio 0 2016-01-01 momentum_amplio: 30,653 €
+inicio 0 2016-01-01 momentum_semaforo_amplio: 21,526 €
+inicio 0 2016-01-01 momentum_reserva_amplio: 35,572 €
+inicio 1 2016-01-06 momentum_amplio: 20,404 €
+inicio 1 2016-01-06 momentum_semaforo_amplio: 14,506 €
+inicio 1 2016-01-06 momentum_reserva_amplio: 29,945 €
+inicio 2 2016-01-11 momentum_amplio: 38,710 €
+inicio 2 2016-01-11 momentum_semaforo_amplio: 20,367 €
+inicio 2 2016-01-11 momentum_reserva_amplio: 37,410 €
+inicio 3 2016-01-14 momentum_amplio: 20,269 €
+inicio 3 2016-01-14 momentum_semaforo_amplio: 19,117 €
+inicio 3 2016-01-14 momentum_reserva_amplio: 27,498 €
+inicio 4 2016-01-19 momentum_amplio: 20,261 €
+inicio 4 2016-01-19 momentum_semaforo_amplio: 20,378 €
+inicio 4 2016-01-19 momentum_reserva_amplio: 29,056 €
+inicio 5 2016-01-22 momentum_amplio: 25,117 €
+inicio 5 2016-01-22 momentum_semaforo_amplio: 19,482 €
+inicio 5 2016-01-22 momentum_reserva_amplio: 27,498 €
+inicio 6 2016-01-27 momentum_amplio: 34,823 €
+inicio 6 2016-01-27 momentum_semaforo_amplio: 19,123 €
+inicio 6 2016-01-27 momentum_reserva_amplio: 36,565 €
+inicio 7 2016-02-01 momentum_amplio: 42,291 €
+inicio 7 2016-02-01 momentum_semaforo_amplio: 21,330 €
+inicio 7 2016-02-01 momentum_reserva_amplio: 36,608 €
+inicio 8 2016-02-04 momentum_amplio: 42,744 €
+inicio 8 2016-02-04 momentum_semaforo_amplio: 17,888 €
+inicio 8 2016-02-04 momentum_reserva_amplio: 37,412 €
+inicio 9 2016-02-09 momentum_amplio: 42,286 €
+inicio 9 2016-02-09 momentum_semaforo_amplio: 16,911 €
+inicio 9 2016-02-09 momentum_reserva_amplio: 40,622 €
+inicio 10 2016-02-12 momentum_amplio: 48,005 €
+inicio 10 2016-02-12 momentum_semaforo_amplio: 21,395 €
+inicio 10 2016-02-12 momentum_reserva_amplio: 46,059 €
+inicio 11 2016-02-17 momentum_amplio: 30,648 €
+inicio 11 2016-02-17 momentum_semaforo_amplio: 21,413 €
+inicio 11 2016-02-17 momentum_reserva_amplio: 38,773 €
+inicio 12 2016-02-22 momentum_amplio: 30,604 €
+inicio 12 2016-02-22 momentum_semaforo_amplio: 14,450 €
+inicio 12 2016-02-22 momentum_reserva_amplio: 37,261 €
+inicio 13 2016-02-25 momentum_amplio: 28,610 €
+inicio 13 2016-02-25 momentum_semaforo_amplio: 11,544 €
+inicio 13 2016-02-25 momentum_reserva_amplio: 32,324 €
+inicio 14 2016-03-01 momentum_amplio: 30,608 €
+inicio 14 2016-03-01 momentum_semaforo_amplio: 12,606 €
+inicio 14 2016-03-01 momentum_reserva_amplio: 35,223 €
+inicio 15 2016-03-04 momentum_amplio: 25,153 €
+inicio 15 2016-03-04 momentum_semaforo_amplio: 17,421 €
+inicio 15 2016-03-04 momentum_reserva_amplio: 33,122 €
+inicio 16 2016-03-09 momentum_amplio: 37,449 €
+inicio 16 2016-03-09 momentum_semaforo_amplio: 21,527 €
+inicio 16 2016-03-09 momentum_reserva_amplio: 34,306 €
+inicio 17 2016-03-14 momentum_amplio: 28,210 €
+inicio 17 2016-03-14 momentum_semaforo_amplio: 20,377 €
+inicio 17 2016-03-14 momentum_reserva_amplio: 29,441 €
+inicio 18 2016-03-17 momentum_amplio: 28,831 €
+inicio 18 2016-03-17 momentum_semaforo_amplio: 12,599 €
+inicio 18 2016-03-17 momentum_reserva_amplio: 27,821 €
+inicio 19 2016-03-22 momentum_amplio: 26,524 €
+inicio 19 2016-03-22 momentum_semaforo_amplio: 14,637 €
+inicio 19 2016-03-22 momentum_reserva_amplio: 29,054 €
+estrategia       momentum_amplio  momentum_reserva_amplio  momentum_semaforo_amplio
+r_2016-21  mean              6.9                      7.6                       2.1
+           std               3.1                      2.2                       3.0
+dd_2016-21 mean            -50.6                    -35.6                     -55.8
+           std               2.5                      2.7                       2.1
+r_2022-25  mean             19.9                     12.4                       7.3
+           std               3.7                      0.7                       1.4
+dd_2022-25 mean            -27.1                    -29.9                     -28.3
+           std               0.9                      1.2                       0.8
+r_2026     mean              0.5                     37.3                      17.7
+           std               3.0                      1.1                       4.5
+dd_2026    mean            -53.7                    -34.1                     -49.1
+           std               0.5                      0.5                       1.9
+2017       mean             38.2                     32.6                      32.0
+           std              10.0                      4.7                       7.8
+2018       mean            -31.0                    -24.7                     -34.6
+           std               2.9                      2.8                       3.1
+2019       mean             18.0                     16.3                       8.8
+           std               4.4                      2.4                       3.3
+2020       mean              3.2                      3.5                       0.2
+           std               4.1                      3.0                       5.8
+2021       mean             13.2                     14.2                       6.4
+           std               3.6                      3.4                       2.7
+2022       mean             22.7                     -5.1                      -9.4
+           std               8.4                      1.4                       1.2
+2023       mean              9.4                     14.2                      -0.4
+           std               2.3                      0.7                       3.5
+2024       mean             24.4                     24.0                       7.8
+           std               8.4                      2.5                       1.1
+2025       mean             24.1                     18.9                      36.4
+           std               4.0                      1.6                       2.8
+2026       mean              0.5                     37.3                      17.7
+           std               3.0                      1.1                       4.5
+ultima fecha 2026-12-11

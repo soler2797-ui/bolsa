@@ -140,6 +140,17 @@ KRONOS = dict(
     seguimiento_max=80, # acciones como máximo cuya previsión se guarda cada día para medir el acierto
 )
 
+# ---------------------------------------------------------------------------
+# Información externa (bolsa/externos.py). Se guarda cada día en estado/externos/ y la usan las estrategias
+# *_externa_amplio, que no compran una acción si:
+EXTERNOS = dict(
+    activo=True,
+    tono_min=-0.25,       # ...la media del tono de sus noticias de los últimos 5 días es menor que esto
+    min_noticias=2,       #    (con al menos 2 noticias)
+    trump_min=-0.5,       # ...la suma del tono de los posts de Trump que tocan su empresa, sector o país es menor
+    dias_resultados=60,   # ...sus últimos resultados (de hace menos de 60 días) quedaron por debajo de lo esperado
+)
+
 # Qué estrategias se ejecutan (se pueden comentar las que no interesen)
 ESTRATEGIAS_ACTIVAS = [
     "pares_largo_corto",
@@ -157,6 +168,15 @@ ESTRATEGIAS_ACTIVAS = [
     "rebote",
     "baja_volatilidad",
     "azar_grandes",
+    "momentum_amplio",
+    "momentum_semaforo_amplio",
+    "momentum_reserva_amplio",
+    "puntuacion_fija_amplio",
+    "momentum_externa_amplio",
+    "puntuacion_externa_amplio",
+    "puntuacion_sorpresa_amplio",
+    "momentum_analistas_amplio",
+    "azar_amplio",
     *REFERENCIAS.keys(),
 ]
 # Estrategias que no se incluyen en el backtest (siguen en la simulación diaria)

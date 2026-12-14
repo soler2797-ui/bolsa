@@ -1,0 +1,105 @@
+Descargando 2375 valores desde 2014-12-14...
+  ronda 1: 2375 pedidos
+  1 valores sin datos; se vuelven a pedir (ronda 2)
+  ronda 2: 1 pedidos
+  1 valores sin datos; se vuelven a pedir (ronda 3)
+  ronda 3: 1 pedidos
+  ronda 1: 14 pedidos
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  Sin datos (1): ROG.SW
+Descarga: 275 s; 2375 valores pedidos, 2374 con datos, 2367 con precio en las 5 últimas sesiones; última fecha 2026-12-14
+Universo amplio: 1917 valores, 1917 descargados
+Información externa de 137 acciones...
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 8335.61it/s]
+007340.KS: No earnings dates found, symbol may be delisted
+298020.KS: No earnings dates found, symbol may be delisted
+457190.KS: No earnings dates found, symbol may be delisted
+BLU.V: No earnings dates found, symbol may be delisted
+SCRI.NE: No earnings dates found, symbol may be delisted
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: DHT-UN.TO"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: RBY.TO"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: SGR-U.TO"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: TALA.TO"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: VHI.TO"}}}
+006110.KS: No earnings dates found, symbol may be delisted
+007340.KS: No earnings dates found, symbol may be delisted
+457190.KS: No earnings dates found, symbol may be delisted
+BLU.V: No earnings dates found, symbol may be delisted
+SCRI.NE: No earnings dates found, symbol may be delisted
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: DHT-UN.TO"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: RBY.TO"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: SGR-U.TO"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: TALA.TO"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: VHI.TO"}}}
+  noticias nuevas: 952
+  posts de Trump nuevos: 100
+  información externa en 351 s
+momentum_amplio: 1 día(s) procesados hasta 2026-12-10
+momentum_semaforo_amplio: 1 día(s) procesados hasta 2026-12-10
+momentum_reserva_amplio: 1 día(s) procesados hasta 2026-12-10
+puntuacion_fija_amplio: 1 día(s) procesados hasta 2026-12-10
+momentum_externa_amplio: 1 día(s) procesados hasta 2026-12-10
+puntuacion_externa_amplio: 1 día(s) procesados hasta 2026-12-10
+puntuacion_sorpresa_amplio: 1 día(s) procesados hasta 2026-12-10
+momentum_analistas_amplio: 1 día(s) procesados hasta 2026-12-10
+azar_amplio: 1 día(s) procesados hasta 2026-12-10
+Kronos cargado: NeoQuasar/Kronos-small
+Información externa de 135 acciones...
+  noticias nuevas: 26
+  información externa en 268 s
+momentum_amplio: 1 día(s) procesados hasta 2026-12-11
+momentum_semaforo_amplio: 1 día(s) procesados hasta 2026-12-11
+momentum_reserva_amplio: 1 día(s) procesados hasta 2026-12-11
+puntuacion_fija_amplio: 1 día(s) procesados hasta 2026-12-11
+momentum_externa_amplio: 1 día(s) procesados hasta 2026-12-11
+puntuacion_externa_amplio: 1 día(s) procesados hasta 2026-12-11
+puntuacion_sorpresa_amplio: 1 día(s) procesados hasta 2026-12-11
+momentum_analistas_amplio: 1 día(s) procesados hasta 2026-12-11
+azar_amplio: 1 día(s) procesados hasta 2026-12-11
+Kronos: 78 previsiones guardadas
+Diaria con precios hasta 2026-12-10: 373 s; con todos: 580 s; total 1228 s
+Estrategias nuevas: ['momentum_amplio', 'momentum_semaforo_amplio', 'momentum_reserva_amplio', 'puntuacion_fija_amplio', 'momentum_externa_amplio', 'puntuacion_externa_amplio', 'puntuacion_sorpresa_amplio', 'momentum_analistas_amplio', 'azar_amplio']
+pares_largo_corto: última fecha 2026-12-11, 2 posiciones, valor 49276.78, 2 operaciones
+pares_solo_largo: última fecha 2026-12-11, 1 posiciones, valor 49322.45, 1 operaciones
+pequenas_azar: última fecha 2026-12-11, 10 posiciones, valor 8948.36, 20 operaciones
+momentum_pequenas: última fecha 2026-12-11, 10 posiciones, valor 9103.87, 24 operaciones
+maximo_52s: última fecha 2026-12-11, 7 posiciones, valor 9942.66, 7 operaciones
+puntuacion_fija: última fecha 2026-12-11, 10 posiciones, valor 9436.55, 12 operaciones
+puntuacion_tamano: última fecha 2026-12-11, 6 posiciones, valor 8823.37, 8 operaciones
+kronos_prevision: última fecha 2026-12-11, 10 posiciones, valor 9293.04, 14 operaciones
+momentum: última fecha 2026-12-11, 10 posiciones, valor 9306.08, 12 operaciones
+momentum_semaforo: última fecha 2026-12-11, 10 posiciones, valor 9306.08, 12 operaciones
+momentum_reserva: última fecha 2026-12-11, 9 posiciones, valor 9317.65, 11 operaciones
+tendencia_200: última fecha 2026-12-11, 10 posiciones, valor 10128.4, 10 operaciones
+rebote: última fecha 2026-12-11, 1 posiciones, valor 9953.83, 1 operaciones
+baja_volatilidad: última fecha 2026-12-11, 10 posiciones, valor 9649.15, 10 operaciones
+azar_grandes: última fecha 2026-12-11, 9 posiciones, valor 9578.35, 13 operaciones
+momentum_amplio: última fecha 2026-12-11, 10 posiciones, valor 9841.46, 10 operaciones (nueva)
+momentum_semaforo_amplio: última fecha 2026-12-11, 10 posiciones, valor 9841.46, 10 operaciones (nueva)
+momentum_reserva_amplio: última fecha 2026-12-11, 10 posiciones, valor 9841.46, 10 operaciones (nueva)
+puntuacion_fija_amplio: última fecha 2026-12-11, 10 posiciones, valor 9869.25, 10 operaciones (nueva)
+momentum_externa_amplio: última fecha 2026-12-11, 10 posiciones, valor 9844.66, 10 operaciones (nueva)
+puntuacion_externa_amplio: última fecha 2026-12-11, 10 posiciones, valor 9789.88, 10 operaciones (nueva)
+puntuacion_sorpresa_amplio: última fecha 2026-12-11, 10 posiciones, valor 9841.78, 10 operaciones (nueva)
+momentum_analistas_amplio: última fecha 2026-12-11, 10 posiciones, valor 9841.46, 10 operaciones (nueva)
+azar_amplio: última fecha 2026-12-11, 10 posiciones, valor 9904.74, 10 operaciones (nueva)
+ref_mundo: última fecha 2026-12-11, 1 posiciones, valor 9798.18, 1 operaciones
+ref_sp500: última fecha 2026-12-11, 1 posiciones, valor 9487.88, 1 operaciones
+ref_mundo_sin_eeuu: última fecha 2026-12-11, 1 posiciones, valor 9654.3, 1 operaciones
+ref_europa: última fecha 2026-12-11, 1 posiciones, valor 9918.16, 1 operaciones
+ref_bono_eeuu: última fecha 2026-12-11, 1 posiciones, valor 10397.88, 1 operaciones
+ref_bono_china: última fecha 2026-12-11, 1 posiciones, valor 10211.6, 1 operaciones
+pequenas_azar_kronos: última fecha 2026-12-11, 10 posiciones, valor 8948.36, 20 operaciones
+momentum_pequenas_kronos: última fecha 2026-12-11, 10 posiciones, valor 9103.87, 24 operaciones
+maximo_52s_kronos: última fecha 2026-12-11, 7 posiciones, valor 9942.66, 7 operaciones
+momentum_kronos: última fecha 2026-12-11, 10 posiciones, valor 9306.08, 12 operaciones
+tendencia_200_kronos: última fecha 2026-12-11, 10 posiciones, valor 10147.14, 10 operaciones
+rebote_kronos: última fecha 2026-12-11, 1 posiciones, valor 9953.83, 1 operaciones
+baja_volatilidad_kronos: última fecha 2026-12-11, 10 posiciones, valor 9649.15, 10 operaciones
+azar_grandes_kronos: última fecha 2026-12-11, 9 posiciones, valor 9578.35, 13 operaciones
+externos/analistas.csv: 147 filas, columnas ['clave', 'fecha', 'ticker', 'precio', 'objetivo_medio', 'objetivo_alto', 'objetivo_bajo', 'compra_fuerte', 'compra', 'mantener', 'venta', 'venta_fuerte']
+externos/cambios_analistas.csv: 944 filas, columnas ['clave', 'ticker', 'fecha', 'firma', 'accion', 'de', 'a']
+externos/noticias.csv: 945 filas, columnas ['id', 'ticker', 'fecha', 'titulo', 'fuente', 'tono']
+externos/resultados.csv: 2758 filas, columnas ['clave', 'ticker', 'fecha', 'eps_estimado', 'eps_real', 'sorpresa_pct']
+externos/trump.csv: 100 filas, columnas ['id', 'fecha', 'texto', 'aranceles', 'paises', 'sectores', 'empresas', 'tono']
+Informe: 543558 caracteres; sección externa: True

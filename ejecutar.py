@@ -30,8 +30,8 @@ def _guardar(estados, ruta):
     os.replace(tmp, ruta)
 
 
-def preparar(con_pequenas=True, mercado=None, anios=None):
-    univ = universos.cargar(refrescar_pequenas=con_pequenas)
+def preparar(con_pequenas=True, mercado=None, anios=None, desde=None):
+    univ = universos.cargar(refrescar_pequenas=con_pequenas, desde=desde)
     if not con_pequenas:
         univ["pequenas"], univ["pequenas_primera"] = [], {}
     estrategias = crear_estrategias(univ)
@@ -47,6 +47,8 @@ def diario(mercado=None, carpeta_estado=None, ahora=None):
     ruta = os.path.join(carpeta_estado, "estado.json")
     estados = json.load(open(ruta, encoding="utf-8")) if os.path.exists(ruta) else {}
     univ, estrategias, m = preparar(True, mercado)
+    from bolsa import externos
+    externos.actualizar(carpeta_estado, estados, estrategias, m, univ)
     fechas = m.fechas
     ahora = ahora or dt.datetime.now(dt.timezone.utc)
     # si los mercados de EE. UU. aún no han cerrado, el último día está incompleto
@@ -67,6 +69,7 @@ def diario(mercado=None, carpeta_estado=None, ahora=None):
     _guardar(estados, ruta)
     desc = {e.nombre: e.descripcion for e in estrategias}
     extra = analisis.html_stops(analisis.analizar_stops(estados, m))
+    extra = externos.html_senales(carpeta_estado, estados, univ.get("sector_amplio", {}), univ["nombres"]) + extra
     if config.KRONOS["activo"]:
         from bolsa import kronos_ia
         kronos_ia.comprobar(m)
@@ -84,10 +87,14 @@ def diario(mercado=None, carpeta_estado=None, ahora=None):
     return estados
 
 
-def backtest(desde, hasta=None, con_pequenas=False, mercado=None, carpeta=None):
+def backtest(desde, hasta=None, con_pequenas=False, mercado=None, carpeta=None, solo=None):
+    """solo: lista de estrategias que se prueban (por defecto, todas las del backtest)."""
     carpeta = carpeta or os.path.join(RAIZ, "resultados_backtest")
-    anios = (dt.date.today() - pd.Timestamp(desde).date()).days / 365.25 + config.REBOTE["anios_atras"] + 1
-    univ, estrategias, m = preparar(con_pequenas, mercado, anios)
+    if solo:  # solo se descargan los precios de esas estrategias
+        config.ESTRATEGIAS_ACTIVAS = list(solo)
+    atras = config.REBOTE["anios_atras"] + 1 if "rebote" in config.ESTRATEGIAS_ACTIVAS else 2
+    anios = (dt.date.today() - pd.Timestamp(desde).date()).days / 365.25 + atras
+    univ, estrategias, m = preparar(con_pequenas, mercado, anios, desde=desde)
     estrategias = [e for e in estrategias if not getattr(e, "solo_diario", False)
                    and e.nombre not in config.EXCLUIR_BACKTEST]
     if con_pequenas:
@@ -114,7 +121,7 @@ def backtest(desde, hasta=None, con_pequenas=False, mercado=None, carpeta=None):
 def optimizar(desde, corte, hasta=None, carpeta=None, mercado=None):
     carpeta = carpeta or os.path.join(RAIZ, "resultados_optimizacion")
     anios = (dt.date.today() - pd.Timestamp(desde).date()).days / 365.25 + config.REBOTE["anios_atras"] + 1
-    univ, estrategias, m = preparar(False, mercado, anios)
+    univ, estrategias, m = preparar(False, mercado, anios, desde=desde)
     estrategias = [e for e in estrategias if not getattr(e, "solo_diario", False)]
     fechas = m.fechas[(m.fechas >= pd.Timestamp(desde)) & (m.fechas <= pd.Timestamp(hasta or "2100-01-01"))]
     return analisis.optimizar(estrategias, fechas, m, corte, carpeta)
@@ -138,13 +145,14 @@ if __name__ == "__main__":
     ap.add_argument("--hasta", default=None)
     ap.add_argument("--con-pequenas", action="store_true")
     ap.add_argument("--carpeta", default=None, help="carpeta de resultados del backtest")
+    ap.add_argument("--solo", default=None, help="estrategias del backtest separadas por comas (por defecto, todas)")
     a = ap.parse_args()
     os.chdir(RAIZ)
     sys.path.insert(0, RAIZ)
     if a.modo == "diario":
         diario()
     elif a.modo == "backtest":
-        backtest(a.desde, a.hasta, a.con_pequenas, carpeta=a.carpeta)
+        backtest(a.desde, a.hasta, a.con_pequenas, carpeta=a.carpeta, solo=a.solo.split(",") if a.solo else None)
     elif a.modo == "senales":
         senales(a.desde, a.hasta or "2021-12-31", a.carpeta)
     elif a.modo == "optimizar":

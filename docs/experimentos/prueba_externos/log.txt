@@ -1,0 +1,58 @@
+OK https://trumpstruth.org/feed 200 231275
+OK https://trumpstruth.org/ 200 53487
+FALLA https://truthsocial.com/api/v1/accounts/107780257626128497/statuses?limit=5 <HTTPError 403: 'Forbidden'>
+OK https://www.presidency.ucsb.edu/documents/app-attributes/truth-social 200 65883
+AAPL resultados 100 desde 2002-07-16 con estimación 89
+AAPL cambios analistas 971 desde 2012-09-12 11:51:00
+AAPL noticias 10 {"id": "900af0df-1853-37d3-9b89-6576ebf286d4", "content": {"id": "900af0df-1853-37d3-9b89-6576ebf286d4", "contentType": "STORY", "title": "3 Tech Giants to Buy in December and Hold for 20 Years", "description": null, "summary": "These dominant tech companies have the scale to keep growing for decade
+AAPL precio objetivo {'current': 338.65, 'high': 425.0, 'low': 250.0, 'mean': 349.41104, 'median': 360.0}
+JPM resultados 100 desde 2002-04-17 con estimación 100
+JPM cambios analistas 452 desde 2012-02-29 12:34:00
+JPM noticias 10 {"id": "9f0adbaf-cacd-36eb-b2c2-5b9801c45f91", "content": {"id": "9f0adbaf-cacd-36eb-b2c2-5b9801c45f91", "contentType": "STORY", "title": "Ex-Citadel trader put up to $140K of her savings into a $29 \u2018dry shampoo for clothes.\u2019 Four months in, she has $500K in sales", "description": null, "s
+JPM precio objetivo {'current': 302.9, 'high': 425.0, 'low': 312.0, 'mean': 372.91666, 'median': 371.0}
+SAN.MC resultados 89 desde 2005-02-25 con estimación 88
+SAN.MC cambios analistas 1 desde 2023-11-08 20:03:03
+SAN.MC noticias 10 {"id": "72574411-450a-3b4c-a9ba-ecafcd8b70ef", "content": {"id": "72574411-450a-3b4c-a9ba-ecafcd8b70ef", "contentType": "STORY", "title": "Banco Santander (SAN): Acquisitions of TSB and Webster Financial Strengthen U.S. and UK Scale", "description": null, "summary": "Gamco Investors, a leading Ameri
+SAN.MC precio objetivo {'current': 10.342, 'high': 15.0, 'low': 11.3, 'mean': 13.67952, 'median': 13.8}
+SAP.DE resultados 68 desde 2010-04-28 con estimación 68
+SAP.DE cambios analistas 0 desde None
+SAP.DE noticias 10 {"id": "67acef7e-b02f-3073-a556-eee5a66d1546", "content": {"id": "67acef7e-b02f-3073-a556-eee5a66d1546", "contentType": "STORY", "title": "Docusign vs. SentinelOne: Which Stock Is a Better Buy for 2027?", "description": null, "summary": "Docusign's eSignature core is branching into agreement managem
+SAP.DE precio objetivo {'current': 183.12, 'high': 290.0, 'low': 198.84, 'mean': 243.65334, 'median': 240.0}
+7203.T resultados 91 desde 2004-08-03 con estimación 91
+7203.T cambios analistas 0 desde None
+7203.T noticias 10 {"id": "a933c3e9-f70d-3115-a837-770a62010eed", "content": {"id": "a933c3e9-f70d-3115-a837-770a62010eed", "contentType": "STORY", "title": "Paying 28 Times for a Bank Is \u201cPaying Tesla Prices for a Toyota.\u201d Nubank Bulls Have an Answer", "description": null, "summary": "Key TakeawaysKyle Grie
+7203.T precio objetivo {'current': 3365.0, 'high': 4800.0, 'low': 3135.0, 'mean': 3886.0527, 'median': 3900.0}
+0700.HK resultados 89 desde 2004-11-18 con estimación 89
+0700.HK cambios analistas 0 desde None
+0700.HK noticias 10 {"id": "59791543-cad6-3cf6-8f5b-41cf29586c6a", "content": {"id": "59791543-cad6-3cf6-8f5b-41cf29586c6a", "contentType": "STORY", "title": "China\u2019s Alibaba, Tencent and ByteDance Want Korean Memory Deals \u201cInto 2035\u201d. Bernstein Heard Order Cuts. Who\u2019s Right?", "description": null, 
+0700.HK precio objetivo {'current': 347.2, 'high': 776.8281, 'low': 358.2128, 'mean': 565.0568, 'median': 577.1197}
+005930.KS resultados 90 desde 2004-10-14 con estimación 90
+005930.KS cambios analistas 0 desde None
+005930.KS noticias 10 {"id": "4cfa7a20-479a-30d8-a5de-06b6220584a3", "content": {"id": "4cfa7a20-479a-30d8-a5de-06b6220584a3", "contentType": "STORY", "title": "5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled", "description": null, "summary": "Investing.com -- Here are the biggest analyst mov
+005930.KS precio objetivo {'current': 175900.0, 'high': 690000.0, 'low': 213000.0, 'mean': 426277.78, 'median': 415000.0}
+BHP.AX resultados 2 desde 2023-02-19 con estimación 1
+BHP.AX cambios analistas 0 desde None
+BH analistas 0 desde None
+005930.KS noticias 10 {"id": "4cfa7a20-479a-30d8-a5de-06b6220584a3", "content": {"id": "4cfa7a20-479a-30d8-a5de-06b6220584a3", "contentType": "STORY", "title": "5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled", "description": null, "summary": "Investing.com -- Here are the biggest analyst mov
+005930.KS precio objetivo {'current': 175900.0, 'high': 690000.0, 'low': 213000.0, 'mean': 426277.78, 'median': 415000.0}
+BHP.AX resultados 2 desde 2023-02-19 con estimación 1
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: BHP.AX"}}}
+BHP.AX cambios analistas 0 desde None
+BHP.AX noticias 10 {"id": "b517c6eb-afd3-34a8-a2a3-24c3668135d2", "content": {"id": "b517c6eb-afd3-34a8-a2a3-24c3668135d2", "contentType": "STORY", "title": "BHP Group (ASX:BHP) Updates Pilbara Heritage Protections In Native Title Deal", "description": null, "summary": "BHP Group (ASX:BHP) and Karlka Nyiyaparli Aborig
+BHP.AX precio objetivo {'current': 56.1, 'high': 72.67852, 'low': 50.141453, 'mean': 60.717003, 'median': 60.136642}
+RY.TO resultados 100 desde 2002-05-22 con estimación 100
+RY.TO cambios analistas 52 desde 2012-04-23 10:51:00
+RY.TO noticias 10 {"id": "b768cdc4-9594-3584-99ab-5dbdf058514f", "content": {"id": "b768cdc4-9594-3584-99ab-5dbdf058514f", "contentType": "STORY", "title": "3 Canadian Dividend Stocks With Yields Over 2% To Watch", "description": null, "summary": "Canada\u2019s fresh trade deal with India, which cuts or removes tarif
+RY.TO precio objetivo {'current': 262.36, 'high': 335.0, 'low': 257.0, 'mean': 301.67856, 'median': 308.5}
+INFY.NS resultados 90 desde 2004-10-12 con estimación 90
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: INFY.NS"}}}
+INFY.NS cambios analistas 0 desde None
+INFY.NS noticias 10 {"id": "06e9b921-e593-31aa-8da8-539c05b23625", "content": {"id": "06e9b921-e593-31aa-8da8-539c05b23625", "contentType": "STORY", "title": "Asian Equities Traded in the US as American Depositary Receipts Edge Higher in Wednesday Trading", "description": null, "summary": "Asian equities traded in the 
+INFY.NS precio objetivo {'current': 1204.0, 'high': 1627.0, 'low': 950.0, 'mean': 1193.8536, 'median': 1200.0}
+AZN.L resultados 91 desde 2004-07-22 con estimación 91
+AZN.L cambios analistas 1 desde 2026-08-24 17:32:38
+AZN.L noticias 10 {"id": "ece0ac1e-b6c2-31c6-9a9e-c417667eff85", "content": {"id": "ece0ac1e-b6c2-31c6-9a9e-c417667eff85", "contentType": "STORY", "title": "Top 3 British Biotech Stocks To Watch In December 2026", "description": null, "summary": "Higher interest rates and rising borrowing costs are putting pressure o
+AZN.L precio objetivo {'current': 14388.0, 'high': 21292.43, 'low': 12414.888, 'mean': 16686.383, 'median': 16897.066}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 6515.91it/s]
+FinBERT [[{'label': 'positive', 'score': 0.9413658380508423}, {'label': 'neutral', 'score': 0.0372256264090538}, {'label': 'negative', 'score': 0.02140854299068451}], [{'label': 'negative', 'score': 0.9387544989585876}, {'label': 'neutral', 'score': 0.03906703740358353}, {'label': 'positive', 'score': 0.022178377956151962}]]

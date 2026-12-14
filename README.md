@@ -20,6 +20,10 @@ Cada día, después del cierre, el programa descarga los precios de Yahoo Financ
 | rebote | Caída de más del 40 % desde el máximo de 5 años, precio igual o inferior al de hace 10 años y cruce al alza de la media de 50 sesiones. |
 | baja_volatilidad | Las que menos se han movido en el último año. |
 | azar_grandes | Acciones grandes al azar. Es el grupo de control. |
+| momentum_amplio | Momentum con el universo amplio (unas 1.900 acciones de ocho índices). Solo compra las que estaban en su índice ese día. |
+| momentum_semaforo_amplio, momentum_reserva_amplio | momentum_semaforo y momentum_reserva con el universo amplio y la misma regla de pertenencia. |
+| puntuacion_fija_amplio | puntuacion_fija con el universo amplio y la misma regla de pertenencia. |
+| azar_amplio | Acciones del universo amplio al azar. Grupo de control del universo amplio. |
 | ref_* | Comprar y mantener: MSCI World, S&P 500, MSCI ACWI sin EE. UU., STOXX Europe 600, bonos de EE. UU. 7-10 años y bonos de China. |
 
 Todas las estrategias de selección (de pequenas_azar a azar_grandes) usan el mismo stop dinámico y tienen como máximo 10 posiciones de igual tamaño. Las que se basan en una clasificación (momentum, baja volatilidad y las dos de azar) rellenan los huecos el primer día de cada semana; las que se basan en una señal lo miran cada día. Después de vender una acción no se vuelve a comprar en 10 sesiones.
@@ -39,6 +43,10 @@ Los porcentajes, el capital, las comisiones y el resto de parámetros están en 
 ## Las listas de acciones
 
 - `universos/grandes.csv`: 239 empresas grandes de Europa, EE. UU., Canadá, Japón, Hong Kong, Australia, Taiwán, Corea e India, con su sector (el sector se usa para buscar pares). Se puede editar: añadir o quitar filas.
+- `universos/amplio.csv`: universo amplio. Lista actual (columna `actual` = 1) del S&P 500, S&P/TSX 60, Stoxx Europe 600, Nikkei 225, Hang Seng, KOSPI 200, Nifty 50, S&P/ASX 200 y la lista de grandes, más las acciones que estuvieron en esos índices (o en los índices nacionales europeos) desde 2014 y tienen precios en Yahoo.
+- `universos/pertenencia.csv`: fechas en las que cada acción estuvo en cada índice (`desde`, `hasta`; vacío = sigue dentro). Las estrategias `_amplio` solo compran una acción si ese día estaba dentro, así el backtest no compra lo que hoy es grande pero entonces no lo era. El S&P 500 sale del repositorio fja05680/sp500 (composición diaria); el resto, de la página de Wikipedia de cada índice tal como estaba al principio de cada trimestre. Wikipedia solo tiene la lista del Stoxx 600 desde 2026 y la del KOSPI 200 desde 2025: antes, Europa entra por sus índices nacionales (DAX, CAC 40, FTSE 100, IBEX 35, FTSE MIB, AEX, SMI, OMX Stockholm 30, OBX, OMX Copenhagen 25, BEL 20, OMX Helsinki 25, PSI y ISEQ 20) y Corea no entra.
+- `universos/informe_universo.md`: cobertura por índice y año (qué parte de los miembros tiene precios en Yahoo) y lista de los que no los tienen. Las empresas compradas o quebradas suelen no estar en Yahoo, así que queda algo de sesgo de supervivencia.
+- Para rehacer las tres: Actions > "Construir universo amplio" > Run workflow (tarda unos 15 minutos).
 - `universos/pequenas.csv`: se genera solo con el buscador de acciones de Yahoo Finance (regiones en `config.py`) y se renueva cada 30 días. Para generarla a mano: `python ejecutar.py universo`.
 
 ## Puesta en marcha en GitHub

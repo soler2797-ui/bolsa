@@ -10,6 +10,11 @@ from .datos import moneda
 from .motor import en_espera, tickers_ocupados, valor_cartera
 
 
+TXT_AMPLIO = (". Universo amplio: S&P 500, S&P/TSX 60, Stoxx Europe 600, Nikkei 225, Hang Seng, KOSPI 200, "
+              "Nifty 50, S&P/ASX 200 y la lista de grandes. Solo compra las que estaban en su índice ese día "
+              "(en el backtest, Europa por sus índices nacionales y Corea desde 2025; ver universos/informe_universo.md)")
+
+
 def primer_dia(m, d, periodo):
     """True si d es la primera sesión de la semana ('W') o del mes ('M') en el calendario."""
     i = m.fechas.get_loc(d)
@@ -67,12 +72,21 @@ class Seleccion(Base):
     def tickers_necesarios(self):
         return sorted(set().union(*[set(self.universos[u]) for u in self.universo]))
 
+    def validos(self, d):
+        """Tickers del universo que se pueden comprar el día d. En el universo amplio, solo los que
+        estaban en su índice ese día (así el backtest no compra lo que hoy es grande pero entonces no lo era)."""
+        ts = self.tickers_necesarios()
+        if "amplio" in self.universo:
+            dentro = self.universos["pertenencia"].miembros(d)
+            ts = [t for t in ts if t in dentro]
+        return ts
+
     def elegibles(self, est, d, m):
         ocupados = tickers_ocupados(est)
         c = m.close.loc[d]
         n = m.ind("n_sesiones").loc[d]
         res = []
-        for t in self.tickers_necesarios():
+        for t in self.validos(d):
             if t not in m.close.columns or t in ocupados:
                 continue
             if np.isnan(c.get(t, np.nan)) or n.get(t, 0) < self.sesiones_min:
@@ -119,6 +133,15 @@ class AzarGrandes(Seleccion):
     nombre = "azar_grandes"
     descripcion = "Grupo de control: acciones grandes al azar, cada semana se rellenan los huecos"
     frecuencia = "W"
+
+    def __init__(self, universos, nombre=None, universo=None, descripcion=None):
+        super().__init__(universos)
+        if nombre:
+            self.nombre = nombre
+        if universo:
+            self.universo = universo
+        if descripcion:
+            self.descripcion = descripcion
 
     def candidatos(self, est, d, m, tickers):
         rng = random.Random(f"{self.nombre}-{d.date()}")
@@ -172,19 +195,23 @@ class Puntuacion(Seleccion):
     """Puntuación = media de la posición en el ranking de cada señal (0 = la peor, 1 = la mejor)."""
     frecuencia = "W"
 
-    def __init__(self, universos, tamano_variable):
+    def __init__(self, universos, tamano_variable, amplio=False):
         super().__init__(universos)
         self.tamano_variable = tamano_variable
         self.nombre = "puntuacion_tamano" if tamano_variable else "puntuacion_fija"
+        if amplio:
+            self.nombre += "_amplio"
+            self.universo = ("amplio",)
         cfg = config.PUNTUACION
         self.descripcion = ("Puntuación con momentum 12 meses y volatilidad (media de rankings); compra las mejores "
                             f"con puntuación > {cfg['minimo']}" +
                             (f"; tamaño de x{cfg['tam_min']} a x{cfg['tam_max']} según la puntuación, máximo "
-                             f"{int(100 * cfg['max_posicion'])} % por posición" if tamano_variable else "; tamaño fijo"))
+                             f"{int(100 * cfg['max_posicion'])} % por posición" if tamano_variable else "; tamaño fijo")
+                            + (TXT_AMPLIO if amplio else ""))
 
     def candidatos(self, est, d, m, tickers):
         cfg = config.PUNTUACION
-        todos = [t for t in self.tickers_necesarios() if t in m.close.columns]
+        todos = [t for t in self.validos(d) if t in m.close.columns]
         rangos = []
         for senal in cfg["senales"]:
             v = m.ind(senal).loc[d, todos]
@@ -230,6 +257,15 @@ class Momentum(Seleccion):
     nombre = "momentum"
     descripcion = "Las que más han subido en 12 meses sin contar el último (cada semana se rellenan huecos)"
     frecuencia = "W"
+
+    def __init__(self, universos, nombre=None, universo=None, descripcion=None):
+        super().__init__(universos)
+        if nombre:
+            self.nombre = nombre
+        if universo:
+            self.universo = universo
+        if descripcion:
+            self.descripcion = descripcion
 
     def candidatos(self, est, d, m, tickers):
         mom = m.ind("mom12_1").loc[d]
@@ -498,8 +534,8 @@ class ConKronos(Base):
 class MomentumSemaforo(Momentum):
     nombre = "momentum_semaforo"
 
-    def __init__(self, universos, nombre=None, **ajustes):
-        super().__init__(universos)
+    def __init__(self, universos, nombre=None, universo=None, **ajustes):
+        super().__init__(universos, universo=universo)
         self.cfg = dict(config.SEMAFORO, **ajustes)
         if nombre:
             self.nombre = nombre
@@ -511,13 +547,14 @@ class MomentumSemaforo(Momentum):
             f"inicial del {round(100 * c['stop_amarillo_rapida'])} % (rápidas) o {round(100 * c['stop_amarillo_lenta'])} % "
             f"(lentas). Si una amarilla vuelve a perder: rojo al menos {c['rojo_recaida_rapida']} sesiones (rápida) o "
             f"{c['rojo_recaida_lenta']} (lenta), y después como lenta. Tras {c['sesiones_fuera']} sesiones seguidas fuera del top {c['top']} del ranking se borra el punto"
-            + ("; una roja que entraría por ranking no se compra pero reserva su hueco en efectivo" if c.get("reservar") else ""))
+            + ("; una roja que entraría por ranking no se compra pero reserva su hueco en efectivo" if c.get("reservar") else "")
+            + (TXT_AMPLIO if universo and "amplio" in universo else ""))
         self._rank_dia = (None, {})
 
     # --- utilidades ---
     def _ranking(self, d, m):
         if self._rank_dia[0] != d:
-            mom = m.ind("mom12_1").loc[d].reindex(self.tickers_necesarios())
+            mom = m.ind("mom12_1").loc[d].reindex(self.validos(d))
             mom = mom[mom > 0].sort_values(ascending=False)
             self._rank_dia = (d, {t: i + 1 for i, t in enumerate(mom.index)})
         return self._rank_dia[1]
@@ -617,6 +654,74 @@ class MomentumSemaforo(Momentum):
 
 
 # ---------------------------------------------------------------------------
+# Variantes con información externa (solo simulación diaria): compran igual que la base pero no compran una
+# acción con noticias negativas, con posts de Trump en contra de su empresa, sector o país (aranceles),
+# o con resultados por debajo de lo esperado. Ver bolsa/externos.py y config.EXTERNOS.
+_SENALES = {}
+
+
+def con_externos(base, nombre):
+    import os
+    from . import externos
+    raiz = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    original = base.candidatos
+
+    def candidatos(est, d, m, tickers):
+        clave = str(d.date())
+        if clave not in _SENALES:
+            _SENALES.clear()
+            _SENALES[clave] = externos.Senales(os.path.join(raiz, "estado"), base.universos.get("sector_amplio", {}))
+        sen = _SENALES[clave]
+        res = []
+        for c in original(est, d, m, tickers):
+            motivo = sen.descarta(c[0], d)
+            if motivo is None:
+                res.append(c)
+        return res
+    base.candidatos = candidatos
+    base.nombre = nombre
+    base.solo_diario = True
+    base.descripcion += (". Información externa: no compra si las noticias de los últimos 5 días son negativas, "
+                         "si los posts de Trump van contra su empresa, sector o país, o si los últimos resultados "
+                         "quedaron por debajo de lo esperado")
+    return base
+
+
+def con_yahoo(base, nombre, regla):
+    """Filtros probados en el backtest con datos históricos de Yahoo (experimentos/puntuacion_yahoo.py):
+    'sorpresa': no compra si los últimos resultados (de los 3 meses anteriores) quedaron más de un 5 % por debajo
+                de lo esperado; 'bajadas': no compra si en 30 días ha tenido más bajadas que subidas de
+                recomendación (solo EE. UU. y Canadá)."""
+    import os
+    from . import externos
+    raiz = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    original = base.candidatos
+
+    def candidatos(est, d, m, tickers):
+        clave = str(d.date())
+        if clave not in _SENALES:
+            _SENALES.clear()
+            _SENALES[clave] = externos.Senales(os.path.join(raiz, "estado"), base.universos.get("sector_amplio", {}))
+        sen = _SENALES[clave]
+        res = []
+        for c in original(est, d, m, tickers):
+            if regla == "sorpresa":
+                sv = sen.sorpresa(c[0], d)
+                if sv is not None and sv < -0.05:
+                    continue
+            if regla == "bajadas" and sen.cambios_netos(c[0], d) < 0:
+                continue
+            res.append(c)
+        return res
+    base.candidatos = candidatos
+    base.nombre = nombre
+    base.solo_diario = True
+    base.descripcion += (". No compra si los últimos resultados quedaron más de un 5 % por debajo de lo esperado"
+                         if regla == "sorpresa" else
+                         ". No compra si en 30 días ha tenido más bajadas que subidas de recomendación (EE. UU. y Canadá)")
+    return base
+
+
 def crear_estrategias(universos):
     disponibles = {
         "pares_largo_corto": lambda: Pares(universos, solo_largo=False),
@@ -630,11 +735,36 @@ def crear_estrategias(universos):
         "momentum": lambda: Momentum(universos),
         "momentum_semaforo": lambda: MomentumSemaforo(universos),
         "momentum_reserva": lambda: MomentumSemaforo(universos, nombre="momentum_reserva", reservar=True),
+        "momentum_semaforo_amplio": lambda: MomentumSemaforo(universos, nombre="momentum_semaforo_amplio",
+                                                             universo=("amplio",)),
+        "momentum_reserva_amplio": lambda: MomentumSemaforo(universos, nombre="momentum_reserva_amplio",
+                                                            universo=("amplio",), reservar=True),
         "tendencia_200": lambda: Tendencia200(universos),
         "rebote": lambda: Rebote(universos),
         "baja_volatilidad": lambda: BajaVolatilidad(universos),
         "azar_grandes": lambda: AzarGrandes(universos),
+        "momentum_amplio": lambda: Momentum(universos, "momentum_amplio", ("amplio",),
+                                            Momentum.descripcion + TXT_AMPLIO),
+        "puntuacion_fija_amplio": lambda: Puntuacion(universos, tamano_variable=False, amplio=True),
+        # control para el backtest: el universo amplio de hoy sin mirar la pertenencia histórica
+        "momentum_amplio_hoy": lambda: Momentum(universos, "momentum_amplio_hoy", ("amplio_hoy",),
+                                                Momentum.descripcion + ". Control: universo amplio de hoy, sin "
+                                                "pertenencia histórica (con sesgo de supervivencia)"),
+        "momentum_amplio_hoy_hist": lambda: Momentum(universos, "momentum_amplio_hoy_hist", ("amplio_hoy_hist",),
+                                                     Momentum.descripcion + ". Control: universo amplio de hoy, "
+                                                     "solo índices con historia, sin pertenencia histórica"),
+        "azar_amplio": lambda: AzarGrandes(universos, "azar_amplio", ("amplio",),
+                                           "Grupo de control del universo amplio: acciones al azar, cada semana se "
+                                           "rellenan los huecos" + TXT_AMPLIO),
     }
+    disponibles["momentum_externa_amplio"] = lambda: con_externos(disponibles["momentum_amplio"](),
+                                                                  "momentum_externa_amplio")
+    disponibles["puntuacion_externa_amplio"] = lambda: con_externos(disponibles["puntuacion_fija_amplio"](),
+                                                                    "puntuacion_externa_amplio")
+    disponibles["puntuacion_sorpresa_amplio"] = lambda: con_yahoo(disponibles["puntuacion_fija_amplio"](),
+                                                                  "puntuacion_sorpresa_amplio", "sorpresa")
+    disponibles["momentum_analistas_amplio"] = lambda: con_yahoo(disponibles["momentum_amplio"](),
+                                                                 "momentum_analistas_amplio", "bajadas")
     for clave, (ticker, desc) in config.REFERENCIAS.items():
         disponibles[clave] = (lambda c=clave, t=ticker, de=desc: ComprarMantener(universos, c, t, de))
     for n in list(disponibles):

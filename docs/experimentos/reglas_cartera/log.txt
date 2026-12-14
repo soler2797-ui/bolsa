@@ -1,0 +1,86 @@
+Descargando 2367 valores desde 2013-12-13...
+  ronda 1: 2367 pedidos
+  1 valores sin datos; se vuelven a pedir (ronda 2)
+  ronda 2: 1 pedidos
+  ronda 1: 14 pedidos
+  puntuacion base: 24.0 %/año, caída -40.0, nota 12.0
+  puntuacion curva_ma100: 4.2 %/año, caída -20.5, nota -2.0
+  puntuacion curva_ma100_vende: 6.9 %/año, caída -14.2, nota 2.7
+  puntuacion freno_dd20: 7.4 %/año, caída -27.8, nota -0.9
+  puntuacion vol_objetivo: 21.1 %/año, caída -34.8, nota 10.7
+  puntuacion correlacion: 18.7 %/año, caída -39.1, nota 7.0
+  puntuacion salida_ranking: 24.6 %/año, caída -41.0, nota 12.3
+  puntuacion pais_tendencia: 12.2 %/año, caída -37.2, nota 1.0
+  puntuacion sector_tendencia: 10.0 %/año, caída -31.5, nota 0.6
+puntuacion: mejor combinación ['salida_ranking'] (nota 12.3 frente a 12.0)
+  momentum base: 7.7 %/año, caída -49.6, nota -7.2
+  momentum curva_ma100: 3.6 %/año, caída -24.4, nota -3.7
+  momentum curva_ma100_vende: 1.4 %/año, caída -14.8, nota -3.1
+  momentum freno_dd20: 4.2 %/año, caída -30.1, nota -4.8
+  momentum vol_objetivo: 3.6 %/año, caída -49.0, nota -11.1
+  momentum correlacion: 7.3 %/año, caída -45.0, nota -6.2
+  momentum salida_ranking: 5.9 %/año, caída -50.0, nota -9.1
+  momentum pais_tendencia: 7.3 %/año, caída -37.8, nota -4.0
+  momentum sector_tendencia: 6.2 %/año, caída -33.1, nota -3.7
+  momentum curva_ma100_vende+sector_tendencia: 0.4 %/año, caída -10.0, nota -2.6
+  momentum curva_ma100_vende+pais_tendencia+sector_tendencia: -0.1 %/año, caída -11.7, nota -3.7
+  momentum correlacion+curva_ma100_vende+sector_tendencia: 0.4 %/año, caída -10.6, nota -2.8
+momentum: mejor combinación ['curva_ma100_vende', 'sector_tendencia'] (nota -2.6 frente a -7.2)
+inicio 0 hecho (21 min)
+inicio 1 hecho (24 min)
+inicio 2 hecho (27 min)
+inicio 3 hecho (30 min)
+inicio 4 hecho (34 min)
+inicio 5 hecho (37 min)
+inicio 6 hecho (40 min)
+inicio 7 hecho (44 min)
+inicio 8 hecho (47 min)
+inicio 9 hecho (50 min)
+inicio 10 hecho (53 min)
+inicio 11 hecho (56 min)
+inicio 12 hecho (59 min)
+inicio 13 hecho (63 min)
+inicio 14 hecho (66 min)
+inicio 15 hecho (69 min)
+inicio 16 hecho (72 min)
+inicio 17 hecho (75 min)
+inicio 18 hecho (78 min)
+inicio 19 hecho (81 min)
+config           momentum:base  momentum:curva_ma100  momentum:curva_ma100_vende  momentum:curva_ma100_vende+sector_tendencia  momentum:pais_tendencia  momentum:sector_tendencia  puntuacion:base  puntuacion:correlacion  puntuacion:curva_ma100_vende  puntuacion:salida_ranking  puntuacion:vol_objetivo
+r_total    mean           10.9                   2.3                         0.5                                          0.5                      4.5                        5.4             16.3                    16.3                           3.4                       16.6                     13.3
+           std             2.6                   1.8                         1.2                                          1.0                      0.9                        1.1              1.2                     1.7                           2.5                        0.9                      0.7
+dd_total   mean          -53.7                 -23.0                       -15.9                                        -10.8                    -54.0                      -36.4            -65.4                   -51.7                         -14.5                      -65.5                    -51.7
+           std             0.5                   6.1                         6.5                                          3.3                      1.2                        0.5              0.2                     2.4                           4.5                        0.1                      0.2
+r_2016-21  mean            6.9                   3.4                         1.2                                          0.9                      7.4                        5.9             25.9                    21.0                           6.5                       26.1                     21.5
+           std             3.1                   2.1                         1.6                                          1.9                      1.4                        2.3              2.2                     2.5                           4.7                        1.8                      1.5
+dd_2016-21 mean          -50.6                 -22.4                       -15.0                                        -10.8                    -37.8                      -33.7            -38.9                   -38.8                         -14.2                      -38.6                    -35.1
+           std             2.5                   5.6                         4.2                                          3.3                      2.8                        2.3              2.6                     1.8                           3.9                        2.7                      1.4
+r_2022-25  mean           19.9                   0.8                        -0.3                                          0.0                      3.5                        6.7             18.3                    17.5                          -0.1                       18.7                     14.5
+           std             3.7                   2.4                         1.2                                          0.0                      0.5                        0.5              0.6                     1.3                           0.4                        0.6                      0.3
+dd_2022-25 mean          -27.1                  -8.4                        -2.3                                          0.0                    -29.8                      -25.7            -34.3                   -34.4                          -0.4                      -34.3                    -31.2
+           std             0.9                  12.1                         8.0                                          0.0                      0.1                        0.3              0.2                     1.7                           1.7                        0.2                      0.1
+r_2026     mean            0.5                   1.5                        -0.3                                          0.0                     -7.3                       -2.8            -32.3                   -11.8                           0.0                      -32.2                    -28.4
+           std             3.0                   6.9                         1.2                                          0.0                      3.8                        2.3              0.5                     8.0                           0.0                        0.5                      0.3
+dd_2026    mean          -53.7                  -1.7                        -0.3                                          0.0                    -54.0                      -36.3            -65.4                   -51.7                           0.0                      -65.5                    -51.7
+           std             0.5                   7.7                         1.4                                          0.0                      1.2                        0.6              0.2                     2.4                           0.0                        0.1                      0.2
+2017       mean           38.2                  14.6                        -2.5                                          0.6                     31.1                       43.4             23.7                    24.1                           6.9                       23.5                     22.6
+           std            10.0                  11.2                         1.8                                          7.5                      4.3                        4.9              3.5                     5.2                          14.6                        3.4                      3.1
+2018       mean          -31.0                  -9.8                        -2.1                                          1.4                    -25.2                      -21.5            -14.0                   -16.4                           1.5                      -14.2                    -12.5
+           std             2.9                   5.4                         2.6                                          4.2                      4.6                        1.9              2.4                     1.6                           7.8                        2.3                      1.1
+2019       mean           18.0                   8.2                        -0.3                                         -0.6                     17.6                       32.6             26.3                    26.9                          -0.9                       26.0                     30.5
+           std             4.4                   6.5                         1.8                                          1.3                      0.3                        2.8              4.4                     1.7                           1.5                        4.6                      3.6
+2020       mean            3.2                  -4.4                        -0.8                                          0.0                      6.0                       -8.6             36.2                    31.0                           0.4                       38.0                     11.7
+           std             4.1                   3.5                         3.0                                          0.0                      3.2                        0.7              5.2                     1.8                           4.6                        4.1                      3.6
+2021       mean           13.2                   2.5                        -0.3                                          0.0                     21.7                        3.8             48.8                    23.3                          -0.3                       48.2                     42.4
+           std             3.6                   7.4                         1.5                                          0.0                      0.3                        6.8              2.7                     4.3                           0.9                        2.4                      4.4
+2022       mean           22.7                  -1.4                        -0.1                                          0.0                    -17.0                       -6.4             34.7                    14.7                          -0.4                       36.2                     25.9
+           std             8.4                   3.9                         1.2                                          0.0                      0.4                        1.6              2.3                     2.3                           1.7                        2.4                      1.4
+2023       mean            9.4                   2.7                        -0.1                                          0.0                     11.9                        7.4            -11.3                    -9.3                           0.0                      -11.2                     -9.0
+           std             2.3                   7.1                         0.6                                          0.0                      0.1                        0.7              0.3                     2.2                           0.0                        0.3                      0.1
+2024       mean           24.4                   2.0                        -0.3                                          0.0                     18.2                       36.2             26.0                    30.3                           0.0                       26.0                     19.2
+           std             8.4                   4.2                         1.4                                          0.0                      0.6                        1.0              0.2                     4.0                           0.0                        0.2                      0.2
+2025       mean           24.1                   0.0                        -0.8                                          0.0                      4.6                       -5.5             30.2                    41.0                           0.0                       30.4                     25.7
+           std             4.0                   0.9                         3.4                                          0.0                      1.7                        0.7              0.8                     7.2                           0.0                        0.7                      0.3
+2026       mean            0.5                   1.5                        -0.3                                          0.0                     -7.3                       -2.8            -32.3                   -11.8                           0.0                      -32.2                    -28.4
+           std             3.0                   6.9                         1.2                                          0.0                      3.8                        2.3              0.5                     8.0                           0.0                        0.5                      0.3
+Total 81 min

@@ -18,7 +18,7 @@ SUFIJOS = {
     "TO": "CAD", "V": "CAD", "NE": "CAD", "T": "JPY", "HK": "HKD", "AX": "AUD",
     "KS": "KRW", "TW": "TWD", "NS": "INR", "SS": "CNY", "SZ": "CNY",
     "SG": "EUR", "MU": "EUR", "DU": "EUR", "BE": "EUR", "HM": "EUR", "HA": "EUR",
-    "AQ": "GBp", "CN": "CAD",
+    "AQ": "GBp", "CN": "CAD", "AT": "EUR", "WA": "PLN", "KQ": "KRW", "BO": "INR",
 }
 # moneda que da el buscador de Yahoo para las acciones pequeñas (tiene prioridad sobre el sufijo)
 MONEDAS_CONOCIDAS = {}
@@ -32,27 +32,83 @@ def moneda(ticker):
     return "USD"
 
 
-def _descargar_yahoo(tickers, inicio):
+class _AvisosYahoo:
+    """Recoge los mensajes de error de yfinance para saber si Yahoo ha cortado por exceso de peticiones."""
+
+    def __enter__(self):
+        import logging
+        self.mensajes = []
+        captura = self
+
+        class H(logging.Handler):
+            def emit(self, rec):
+                captura.mensajes.append(rec.getMessage())
+        self.h = H(level=logging.ERROR)
+        self.log = logging.getLogger("yfinance")
+        self.log.addHandler(self.h)
+        return self
+
+    def __exit__(self, *a):
+        self.log.removeHandler(self.h)
+
+    @property
+    def limitado(self):
+        return any("Rate limited" in m or "Too Many Requests" in m for m in self.mensajes)
+
+
+def _descargar_lotes(tickers, inicio, tam=80, pausa=1.0, esperas=(60, 120, 300, 600)):
+    """Descarga por lotes. Si Yahoo corta por exceso de peticiones, espera y repite el lote."""
     import yfinance as yf
     trozos = []
-    tickers = list(tickers)
-    for i in range(0, len(tickers), 80):
-        lote = tickers[i:i + 80]
-        for intento in range(3):
-            try:
-                df = yf.download(lote, start=inicio, auto_adjust=False, actions=True,
-                                 group_by="column", threads=True, progress=False,
-                                 multi_level_index=True)
+    for i in range(0, len(tickers), tam):
+        lote = tickers[i:i + tam]
+        for k in range(len(esperas) + 1):
+            df = None
+            with _AvisosYahoo() as av:
+                for intento in range(3):
+                    try:
+                        df = yf.download(lote, start=inicio, auto_adjust=False, actions=True,
+                                         group_by="column", threads=True, progress=False,
+                                         multi_level_index=True)
+                        break
+                    except Exception as e:  # red caída...
+                        print(f"  aviso: fallo descargando lote {i}: {e}; reintento")
+                        time.sleep(5 * (intento + 1))
+            if not av.limitado or k == len(esperas):
                 break
-            except Exception as e:  # red caída, límite de peticiones...
-                print(f"  aviso: fallo descargando lote {i}: {e}; reintento")
-                time.sleep(5 * (intento + 1))
-                df = None
+            print(f"  Yahoo limita las peticiones (lote {i}); espera de {esperas[k]} s", flush=True)
+            time.sleep(esperas[k])
         if df is not None and len(df):
             trozos.append(df)
+        if pausa and i + tam < len(tickers):
+            time.sleep(pausa)
+    return trozos
+
+
+def _descargar_yahoo(tickers, inicio, rondas=3):
+    """Descarga por lotes. Yahoo corta cuando se le piden muchos valores seguidos y devuelve columnas vacías
+    sin avisar: los que llegan vacíos se vuelven a pedir, más despacio, hasta `rondas` veces."""
+    tickers = list(tickers)
+    pendientes, trozos = tickers, []
+    for ronda in range(rondas):
+        if ronda:
+            print(f"  {len(pendientes)} valores sin datos; se vuelven a pedir (ronda {ronda + 1})")
+            time.sleep(30 * ronda)
+        nuevos = _descargar_lotes(pendientes, inicio, tam=80 if ronda == 0 else 40, pausa=1.0 + 2 * ronda)
+        print(f"  ronda {ronda + 1}: {len(pendientes)} pedidos", flush=True)
+        trozos += nuevos
+        con = set()
+        for df in nuevos:
+            if "Close" in df.columns.get_level_values(0):
+                c = df["Close"]
+                con |= {t for t in c.columns if c[t].notna().any()}
+        pendientes = [t for t in pendientes if t not in con]
+        if not pendientes:
+            break
     if not trozos:
         return {}
     df = pd.concat(trozos, axis=1)
+    df = df.loc[:, ~df.columns.duplicated(keep="last")]  # un valor repetido entre rondas: vale la última
     df.index = pd.to_datetime(df.index).tz_localize(None).normalize()
     campos = {"Open": "open", "High": "high", "Low": "low", "Close": "close",
               "Volume": "volume", "Dividends": "div", "Stock Splits": "split"}

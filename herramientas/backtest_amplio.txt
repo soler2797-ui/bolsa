@@ -1,0 +1,4 @@
+2016-01-01
+2026-12-12
+momentum_amplio,momentum_semaforo_amplio,momentum_reserva_amplio,puntuacion_fija_amplio,azar_amplio,ref_mundo,ref_sp500,ref_europa
+completo_2026

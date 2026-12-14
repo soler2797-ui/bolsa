@@ -1,0 +1,40 @@
+name: Experimento
+
+# Ejecuta el script de experimentos/ indicado en herramientas/experimento.txt y guarda la salida en docs/experimentos.
+on:
+  push:
+    branches: [universo-ampliado]
+    paths: [herramientas/experimento.txt]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: backtest-amplio
+  cancel-in-progress: false
+
+jobs:
+  experimento:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt && pip install torch --index-url https://download.pytorch.org/whl/cpu && pip install transformers
+      - name: Ejecutar
+        run: |
+          NOMBRE=$(sed -n 1p herramientas/experimento.txt)
+          mkdir -p docs/experimentos/$NOMBRE
+          python experimentos/$NOMBRE.py docs/experimentos/$NOMBRE 2>&1 | grep -v "possibly delisted\|YFPrice\|Failed download" | tee docs/experimentos/$NOMBRE/log.txt
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name "simulador-bot"
+          git config user.email "simulador-bot@users.noreply.github.com"
+          git add docs/experimentos || true
+          git diff --cached --quiet || git commit -m "Experimento $(sed -n 1p herramientas/experimento.txt)"
+          git pull --rebase --autostash
+          git push
