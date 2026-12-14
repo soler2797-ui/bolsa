@@ -1,0 +1,8 @@
+Descargando 2367 valores desde 2013-12-14...
+  ronda 1: 2367 pedidos
+  ronda 1: 14 pedidos
+2367 columnas; 2367 con datos; fechas 3394
+sorpresas: 1777 tickers; cambios: 735 tickers
+base: 16.33 %/año, 1300 operaciones
+sorpresa: 14.77 %/año, 1310 operaciones
+Total 3 min
