@@ -1,0 +1,4 @@
+comparacion,nota_2016_21,et_nota_2016_21,r_2022-25,et_r_2022-25,r_2026,et_r_2026,r_total,et_r_total,dd_total,et_dd_total,real
+bajadas - base,4.54,0.23,1.72,0.36,11.05,1.83,3.45,0.27,2.06,0.86,True
+control_bajadas - base,-2.04,0.18,-2.09,0.6,18.58,1.52,0.42,0.28,1.48,0.51,False
+bajadas_40_20 - bajadas,14.94,0.29,-3.06,0.3,-35.8,3.12,0.37,0.32,1.44,1.47,True

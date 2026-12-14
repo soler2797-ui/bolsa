@@ -1,0 +1,77 @@
+Descargando 2367 valores desde 2013-12-14...
+  ronda 1: 2367 pedidos
+  ronda 1: 14 pedidos
+sorpresas: 1777 tickers; cambios: 735 tickers
+semilla 0 inicio 0 hecho (5 min)
+semilla 0 inicio 1 hecho (5 min)
+semilla 0 inicio 2 hecho (5 min)
+semilla 0 inicio 3 hecho (6 min)
+semilla 0 inicio 4 hecho (6 min)
+semilla 0 inicio 5 hecho (7 min)
+semilla 0 inicio 6 hecho (7 min)
+semilla 0 inicio 7 hecho (8 min)
+semilla 0 inicio 8 hecho (8 min)
+semilla 0 inicio 9 hecho (8 min)
+semilla 1 inicio 0 hecho (9 min)
+semilla 1 inicio 1 hecho (9 min)
+semilla 1 inicio 2 hecho (10 min)
+semilla 1 inicio 3 hecho (10 min)
+semilla 1 inicio 4 hecho (11 min)
+semilla 1 inicio 5 hecho (11 min)
+semilla 1 inicio 6 hecho (11 min)
+semilla 1 inicio 7 hecho (12 min)
+semilla 1 inicio 8 hecho (12 min)
+semilla 1 inicio 9 hecho (12 min)
+semilla 2 inicio 0 hecho (13 min)
+semilla 2 inicio 1 hecho (13 min)
+semilla 2 inicio 2 hecho (14 min)
+semilla 2 inicio 3 hecho (14 min)
+semilla 2 inicio 4 hecho (14 min)
+semilla 2 inicio 5 hecho (15 min)
+semilla 2 inicio 6 hecho (15 min)
+semilla 2 inicio 7 hecho (16 min)
+semilla 2 inicio 8 hecho (16 min)
+semilla 2 inicio 9 hecho (16 min)
+semilla 3 inicio 0 hecho (17 min)
+semilla 3 inicio 1 hecho (17 min)
+semilla 3 inicio 2 hecho (18 min)
+semilla 3 inicio 3 hecho (18 min)
+semilla 3 inicio 4 hecho (19 min)
+semilla 3 inicio 5 hecho (19 min)
+semilla 3 inicio 6 hecho (19 min)
+semilla 3 inicio 7 hecho (20 min)
+semilla 3 inicio 8 hecho (20 min)
+semilla 3 inicio 9 hecho (21 min)
+semilla 4 inicio 0 hecho (21 min)
+semilla 4 inicio 1 hecho (21 min)
+semilla 4 inicio 2 hecho (22 min)
+semilla 4 inicio 3 hecho (22 min)
+semilla 4 inicio 4 hecho (23 min)
+semilla 4 inicio 5 hecho (23 min)
+semilla 4 inicio 6 hecho (23 min)
+semilla 4 inicio 7 hecho (24 min)
+semilla 4 inicio 8 hecho (24 min)
+semilla 4 inicio 9 hecho (24 min)
+
+Medias de 50 casos (desviación entre casos):
+                r_total      dd_total      nota_2016_21      r_2022-25      r_2026     
+                   mean  std     mean  std         mean  std      mean  std   mean  std
+config                                                                                 
+bajadas            15.0  1.8    -52.6  2.4         -2.9  2.5      23.3  1.7    8.8  5.6
+bajadas_40_20      15.4  1.7    -51.2  4.4         12.0  2.8      20.2  3.8  -27.0  4.9
+base               11.6  2.2    -54.7  1.2         -7.5  3.5      21.6  3.5   -2.2  4.3
+control_bajadas    12.0  1.5    -53.2  2.2         -9.5  2.8      19.5  1.9   16.4  1.8
+
+Media por semilla (nota 2016-21):
+semilla             0     1     2     3     4
+config                                       
+bajadas          -2.9  -2.8  -2.4  -3.6  -2.9
+bajadas_40_20    12.1  11.4  12.1  12.3  12.1
+base             -7.2  -7.8  -7.1  -7.4  -7.8
+control_bajadas  -9.5  -9.7  -9.5  -9.6  -9.3
+
+Comparaciones (diferencia emparejada; error típico entre semillas):
+  bajadas - base: nota +4.5 (et 0.2), 2022-25 +1.7 (et 0.4), 2026 +11.1, 2016-26 +3.5, caída +2.1; real: True
+  control_bajadas - base: nota -2.0 (et 0.2), 2022-25 -2.1 (et 0.6), 2026 +18.6, 2016-26 +0.4, caída +1.5; real: False
+  bajadas_40_20 - bajadas: nota +14.9 (et 0.3), 2022-25 -3.1 (et 0.3), 2026 -35.8, 2016-26 +0.4, caída +1.4; real: True
+Total 24 min
