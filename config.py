@@ -175,6 +175,8 @@ ESTRATEGIAS_ACTIVAS = [
     "momentum_externa_amplio",
     "puntuacion_externa_amplio",
     "puntuacion_sorpresa_amplio",
+    "puntuacion_sorpresa_25_15_amplio",
+    "puntuacion_sorpresa_25_10_amplio",
     "momentum_analistas_amplio",
     "azar_amplio",
     *REFERENCIAS.keys(),
