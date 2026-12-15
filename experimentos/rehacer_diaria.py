@@ -22,4 +22,5 @@ for n, e in estados.items():
     h = e["historial"]
     print(f"{n}: {h[0][0]} a {h[-1][0]} ({len(h)} días), {h[-1][1]:,.0f} €, {len(e.get('posiciones', {}))} posiciones, "
           f"{len(e.get('operaciones', []))} operaciones")
+shutil.rmtree(os.path.join(sal, "estado"), ignore_errors=True)
 shutil.copytree(tmp, os.path.join(sal, "estado"))
