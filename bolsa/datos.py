@@ -145,6 +145,20 @@ class Mercado:
         self.fechas = fechas
         conv = pd.DataFrame(1.0, index=fechas, columns=close.columns)
         fx = fx.reindex(fechas).ffill().bfill() if fx is not None and len(fx.columns) else None
+        # Yahoo da a veces barras de Londres en libras en vez de peniques (100 veces menos), sobre todo la última:
+        # se corrigen las barras que difieren unas 100 veces de la mediana de los 10 cierres anteriores
+        for t in close.columns:
+            if moneda(t) != "GBp":
+                continue
+            c = crudo["close"][t]
+            ref = c.rolling(10, min_periods=3).median().shift(1)
+            r = c / ref
+            por = pd.Series(1.0, index=fechas).mask(r < 0.03, 100.0).mask(r > 33, 0.01)
+            if (por != 1).any():
+                for k in ("open", "high", "low", "close", "div"):
+                    if k in crudo:
+                        crudo[k][t] = crudo[k][t] * por
+        close = crudo["close"]
         for t in close.columns:
             m = moneda(t)
             factor = 1.0
