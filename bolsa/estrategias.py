@@ -722,6 +722,25 @@ def con_yahoo(base, nombre, regla):
     return base
 
 
+def con_stops(base, nombre, fase1, fase2):
+    """Misma estrategia con otros stops: fase 1 a `fase1` del máximo y, cuando el stop llega al precio de compra,
+    fase 2 a `fase2` (experimentos/stops_amplio.py y stops_caidas.py)."""
+    original = base.al_cierre
+
+    def al_cierre(est, d, m):
+        ordenes = original(est, d, m) or []
+        for o in ordenes:
+            if o.get("accion") == "comprar":
+                o["stop_inicial"] = fase1
+        return ordenes
+    base.al_cierre = al_cierre
+    base.distancias_fase2 = lambda est, d, m: {t: fase2 for t in est["posiciones"]}
+    base.nombre = nombre
+    base.descripcion += (f". Stops: {round(fase1 * 100)} % del máximo y, cuando el stop alcanza el precio de compra, "
+                         f"{round(fase2 * 100)} %")
+    return base
+
+
 def crear_estrategias(universos):
     disponibles = {
         "pares_largo_corto": lambda: Pares(universos, solo_largo=False),
@@ -765,6 +784,10 @@ def crear_estrategias(universos):
                                                                   "puntuacion_sorpresa_amplio", "sorpresa")
     disponibles["momentum_analistas_amplio"] = lambda: con_yahoo(disponibles["momentum_amplio"](),
                                                                  "momentum_analistas_amplio", "bajadas")
+    for f1, f2 in ((25, 15), (25, 10)):
+        disponibles[f"puntuacion_sorpresa_{f1}_{f2}_amplio"] = (
+            lambda a=f1, b=f2: con_stops(disponibles["puntuacion_sorpresa_amplio"](),
+                                         f"puntuacion_sorpresa_{a}_{b}_amplio", a / 100, b / 100))
     for clave, (ticker, desc) in config.REFERENCIAS.items():
         disponibles[clave] = (lambda c=clave, t=ticker, de=desc: ComprarMantener(universos, c, t, de))
     for n in list(disponibles):

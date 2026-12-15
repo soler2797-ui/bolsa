@@ -42,21 +42,29 @@ def preparar(con_pequenas=True, mercado=None, anios=None, desde=None):
     return univ, estrategias, m
 
 
-def diario(mercado=None, carpeta_estado=None, ahora=None):
+def diario(mercado=None, carpeta_estado=None, ahora=None, rehacer_desde=None):
+    """rehacer_desde: vuelve a simular todas las estrategias desde esa fecha (primer día solo deciden), con
+    10.000 € y sin el estado anterior."""
     carpeta_estado = carpeta_estado or os.path.join(RAIZ, "estado")
     ruta = os.path.join(carpeta_estado, "estado.json")
     estados = json.load(open(ruta, encoding="utf-8")) if os.path.exists(ruta) else {}
+    if rehacer_desde:
+        estados = {}
     univ, estrategias, m = preparar(True, mercado)
     from bolsa import externos
     externos.actualizar(carpeta_estado, estados, estrategias, m, univ)
     fechas = m.fechas
     ahora = ahora or dt.datetime.now(dt.timezone.utc)
-    # si los mercados de EE. UU. aún no han cerrado, el último día está incompleto
-    if len(fechas) and fechas[-1].date() >= ahora.date() and ahora.hour < 22:
+    # solo días con EE. UU. cerrado: fuera las fechas posteriores a hoy (UTC), que existen porque Australia y Japón
+    # abren a las 23:00-00:00 UTC, y hoy si aún no son las 22:00 UTC
+    while len(fechas) and (fechas[-1].date() > ahora.date() or
+                           (fechas[-1].date() == ahora.date() and ahora.hour < 22)):
         fechas = fechas[:-1]
     for e in estrategias:
         est = estados.get(e.nombre) or nuevo_estado(e.nombre)
-        if est["ultima_fecha"] is None:
+        if rehacer_desde:
+            nuevas = fechas[fechas >= pd.Timestamp(rehacer_desde)]
+        elif est["ultima_fecha"] is None:
             nuevas = fechas[-1:]  # el primer día solo se decide; se compra en la apertura siguiente
         else:
             nuevas = fechas[fechas > pd.Timestamp(est["ultima_fecha"])]
@@ -146,11 +154,12 @@ if __name__ == "__main__":
     ap.add_argument("--con-pequenas", action="store_true")
     ap.add_argument("--carpeta", default=None, help="carpeta de resultados del backtest")
     ap.add_argument("--solo", default=None, help="estrategias del backtest separadas por comas (por defecto, todas)")
+    ap.add_argument("--rehacer-desde", default=None, help="diario: vuelve a simular todo desde esa fecha")
     a = ap.parse_args()
     os.chdir(RAIZ)
     sys.path.insert(0, RAIZ)
     if a.modo == "diario":
-        diario()
+        diario(rehacer_desde=a.rehacer_desde)
     elif a.modo == "backtest":
         backtest(a.desde, a.hasta, a.con_pequenas, carpeta=a.carpeta, solo=a.solo.split(",") if a.solo else None)
     elif a.modo == "senales":
