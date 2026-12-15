@@ -1,0 +1,54 @@
+Descargando 2367 valores desde 2013-12-15...
+  ronda 1: 2367 pedidos
+  1 valores sin datos; se vuelven a pedir (ronda 2)
+  ronda 2: 1 pedidos
+  ronda 1: 14 pedidos
+sorpresas: 1777 tickers; cambios: 735 tickers
+semilla 0 inicio 0 hecho (6 min)
+semilla 0 inicio 1 hecho (7 min)
+semilla 0 inicio 2 hecho (9 min)
+semilla 0 inicio 3 hecho (11 min)
+semilla 0 inicio 4 hecho (12 min)
+semilla 0 inicio 5 hecho (14 min)
+semilla 0 inicio 6 hecho (15 min)
+semilla 0 inicio 7 hecho (17 min)
+semilla 0 inicio 8 hecho (18 min)
+semilla 0 inicio 9 hecho (20 min)
+semilla 1 inicio 0 hecho (21 min)
+semilla 1 inicio 1 hecho (23 min)
+semilla 1 inicio 2 hecho (24 min)
+semilla 1 inicio 3 hecho (26 min)
+semilla 1 inicio 4 hecho (27 min)
+semilla 1 inicio 5 hecho (29 min)
+semilla 1 inicio 6 hecho (30 min)
+semilla 1 inicio 7 hecho (32 min)
+semilla 1 inicio 8 hecho (33 min)
+semilla 1 inicio 9 hecho (35 min)
+semilla 2 inicio 0 hecho (36 min)
+semilla 2 inicio 1 hecho (38 min)
+semilla 2 inicio 2 hecho (39 min)
+semilla 2 inicio 3 hecho (41 min)
+semilla 2 inicio 4 hecho (42 min)
+semilla 2 inicio 5 hecho (44 min)
+semilla 2 inicio 6 hecho (45 min)
+semilla 2 inicio 7 hecho (47 min)
+semilla 2 inicio 8 hecho (48 min)
+semilla 2 inicio 9 hecho (50 min)
+config                 fija_20_10  fija_25_10  fija_25_15  sorpresa_20_10  sorpresa_25_10  sorpresa_25_15
+r_total          mean        17.0        16.7        17.0            18.4            24.9            21.1
+                 std          1.5         1.7         1.1             2.0             2.6             1.9
+dd_total         mean       -65.5       -60.7       -63.2           -63.9           -54.3           -60.6
+                 std          0.2         2.3         0.4             1.3             1.5             0.5
+dd_hasta_marzo26 mean       -38.4       -39.7       -36.3           -38.9           -38.8           -37.8
+                 std          2.3         2.1         1.9             2.2             1.3             2.1
+dd_2016_21       mean       -38.4       -38.3       -36.3           -36.6           -38.8           -35.2
+                 std          2.3         1.8         1.9             0.1             1.3             1.1
+dd_2022_25       mean       -35.4       -37.5       -31.5           -38.8           -34.2           -37.3
+                 std          1.6         3.3         0.8             2.4             2.4             2.8
+dd_2026          mean       -65.5       -60.7       -63.2           -63.9           -54.3           -60.6
+                 std          0.2         2.3         0.4             1.3             1.5             0.5
+pct_bajo_20      mean        14.6        19.6        16.0            17.0            16.9            18.1
+                 std          2.3         1.9         2.5             1.6             1.4             1.7
+caida_mas_larga  mean       507.6       526.8       479.4           483.0           448.7           465.1
+                 std         65.5        59.3        55.6           104.2            41.1            40.2
+Total 50 min
