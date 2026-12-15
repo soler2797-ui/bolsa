@@ -6,15 +6,15 @@ Descargando 2375 valores desde 2014-12-15...
   ronda 3: 1 pedidos
   ronda 1: 14 pedidos
   Sin datos (1): ROG.SW
-Información externa de 54 acciones...
-Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 6137.02it/s]
+Información externa de 57 acciones...
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 10291.45it/s]
 006110.KS: No earnings dates found, symbol may be delisted
 007340.KS: No earnings dates found, symbol may be delisted
 298020.KS: No earnings dates found, symbol may be delisted
 457190.KS: No earnings dates found, symbol may be delisted
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-  noticias nuevas: 215
-  información externa en 108 s
+  noticias nuevas: 246
+  información externa en 115 s
 pares_largo_corto: 23 día(s) procesados hasta 2026-12-14
 pares_solo_largo: 23 día(s) procesados hasta 2026-12-14
 pequenas_azar: 23 día(s) procesados hasta 2026-12-14
@@ -38,6 +38,8 @@ puntuacion_fija_amplio: 23 día(s) procesados hasta 2026-12-14
 momentum_externa_amplio: 23 día(s) procesados hasta 2026-12-14
 puntuacion_externa_amplio: 23 día(s) procesados hasta 2026-12-14
 puntuacion_sorpresa_amplio: 23 día(s) procesados hasta 2026-12-14
+puntuacion_sorpresa_25_15_amplio: 23 día(s) procesados hasta 2026-12-14
+puntuacion_sorpresa_25_10_amplio: 23 día(s) procesados hasta 2026-12-14
 momentum_analistas_amplio: 23 día(s) procesados hasta 2026-12-14
 azar_amplio: 23 día(s) procesados hasta 2026-12-14
 ref_mundo: 23 día(s) procesados hasta 2026-12-14
@@ -54,43 +56,55 @@ tendencia_200_kronos: 23 día(s) procesados hasta 2026-12-14
 rebote_kronos: 23 día(s) procesados hasta 2026-12-14
 baja_volatilidad_kronos: 23 día(s) procesados hasta 2026-12-14
 azar_grandes_kronos: 23 día(s) procesados hasta 2026-12-14
-Kronos: 53 previsiones guardadas
-Total 3210 s
-pares_largo_corto: 2026-11-12 a 2026-12-14 (23 días), 48,099 €, 4 posiciones, 4 operaciones
+Kronos: 233 previsiones guardadas
+Total 4366 s
+pares_largo_corto: 2026-11-12 a 2026-12-14 (23 días), 48,114 €, 4 posiciones, 4 operaciones
 pares_solo_largo: 2026-11-12 a 2026-12-14 (23 días), 48,770 €, 2 posiciones, 2 operaciones
-pequenas_azar: 2026-11-12 a 2026-12-14 (23 días), 6,727 €, 7 posiciones, 19 operaciones
-momentum_pequenas: 2026-11-12 a 2026-12-14 (23 días), 8,450 €, 8 posiciones, 30 operaciones
-maximo_52s: 2026-11-12 a 2026-12-14 (23 días), 10,472 €, 10 posiciones, 10 operaciones
-puntuacion_fija: 2026-11-12 a 2026-12-14 (23 días), 8,717 €, 10 posiciones, 24 operaciones
-puntuacion_tamano: 2026-11-12 a 2026-12-14 (23 días), 7,984 €, 6 posiciones, 14 operaciones
-kronos_prevision: 2026-11-12 a 2026-12-14 (23 días), 8,935 €, 10 posiciones, 16 operaciones
-momentum: 2026-11-12 a 2026-12-14 (23 días), 8,669 €, 10 posiciones, 20 operaciones
-momentum_semaforo: 2026-11-12 a 2026-12-14 (23 días), 8,669 €, 10 posiciones, 20 operaciones
-momentum_reserva: 2026-11-12 a 2026-12-14 (23 días), 8,727 €, 6 posiciones, 16 operaciones
-tendencia_200: 2026-11-12 a 2026-12-14 (23 días), 9,585 €, 10 posiciones, 12 operaciones
-rebote: 2026-11-12 a 2026-12-14 (23 días), 9,898 €, 4 posiciones, 4 operaciones
-baja_volatilidad: 2026-11-12 a 2026-12-14 (23 días), 9,789 €, 10 posiciones, 10 operaciones
-azar_grandes: 2026-11-12 a 2026-12-14 (23 días), 9,422 €, 10 posiciones, 14 operaciones
+pequenas_azar: 2026-11-12 a 2026-12-14 (23 días), 9,344 €, 10 posiciones, 16 operaciones
+momentum_pequenas: 2026-11-12 a 2026-12-14 (23 días), 8,370 €, 8 posiciones, 30 operaciones
+maximo_52s: 2026-11-12 a 2026-12-14 (23 días), 10,508 €, 10 posiciones, 10 operaciones
+puntuacion_fija: 2026-11-12 a 2026-12-14 (23 días), 8,784 €, 10 posiciones, 24 operaciones
+puntuacion_tamano: 2026-11-12 a 2026-12-14 (23 días), 8,017 €, 6 posiciones, 14 operaciones
+kronos_prevision: 2026-11-12 a 2026-12-14 (23 días), 8,849 €, 9 posiciones, 15 operaciones
+momentum: 2026-11-12 a 2026-12-14 (23 días), 8,713 €, 10 posiciones, 20 operaciones
+momentum_semaforo: 2026-11-12 a 2026-12-14 (23 días), 8,713 €, 10 posiciones, 20 operaciones
+momentum_reserva: 2026-11-12 a 2026-12-14 (23 días), 8,733 €, 6 posiciones, 16 operaciones
+tendencia_200: 2026-11-12 a 2026-12-14 (23 días), 9,557 €, 10 posiciones, 12 operaciones
+rebote: 2026-11-12 a 2026-12-14 (23 días), 9,953 €, 4 posiciones, 4 operaciones
+baja_volatilidad: 2026-11-12 a 2026-12-14 (23 días), 9,795 €, 10 posiciones, 10 operaciones
+azar_grandes: 2026-11-12 a 2026-12-14 (23 días), 9,408 €, 10 posiciones, 14 operaciones
 momentum_amplio: 2026-11-12 a 2026-12-14 (23 días), 9,032 €, 10 posiciones, 22 operaciones
 momentum_semaforo_amplio: 2026-11-12 a 2026-12-14 (23 días), 9,032 €, 10 posiciones, 22 operaciones
 momentum_reserva_amplio: 2026-11-12 a 2026-12-14 (23 días), 9,122 €, 8 posiciones, 20 operaciones
 puntuacion_fija_amplio: 2026-11-12 a 2026-12-14 (23 días), 8,901 €, 8 posiciones, 26 operaciones
-momentum_externa_amplio: 2026-11-12 a 2026-12-14 (23 días), 9,032 €, 10 posiciones, 22 operaciones
-puntuacion_externa_amplio: 2026-11-12 a 2026-12-14 (23 días), 8,901 €, 8 posiciones, 26 operaciones
-puntuacion_sorpresa_amplio: 2026-11-12 a 2026-12-14 (23 días), 8,901 €, 8 posiciones, 26 operaciones
-momentum_analistas_amplio: 2026-11-12 a 2026-12-14 (23 días), 9,257 €, 10 posiciones, 22 operaciones
-azar_amplio: 2026-11-12 a 2026-12-14 (23 días), 9,664 €, 10 posiciones, 10 operaciones
-ref_mundo: 2026-11-12 a 2026-12-14 (23 días), 9,671 €, 1 posiciones, 1 operaciones
+momentum_externa_amplio: 2026-11-12 a 2026-12-14 (23 días), 9,036 €, 10 posiciones, 22 operaciones
+puntuacion_externa_amplio: 2026-11-12 a 2026-12-14 (23 días), 9,049 €, 8 posiciones, 26 operaciones
+puntuacion_sorpresa_amplio: 2026-11-12 a 2026-12-14 (23 días), 9,043 €, 8 posiciones, 26 operaciones
+puntuacion_sorpresa_25_15_amplio: 2026-11-12 a 2026-12-14 (23 días), 9,004 €, 10 posiciones, 22 operaciones
+puntuacion_sorpresa_25_10_amplio: 2026-11-12 a 2026-12-14 (23 días), 9,045 €, 10 posiciones, 22 operaciones
+momentum_analistas_amplio: 2026-11-12 a 2026-12-14 (23 días), 8,730 €, 9 posiciones, 25 operaciones
+azar_amplio: 2026-11-12 a 2026-12-14 (23 días), 9,689 €, 10 posiciones, 10 operaciones
+ref_mundo: 2026-11-12 a 2026-12-14 (23 días), 9,641 €, 1 posiciones, 1 operaciones
 ref_sp500: 2026-11-12 a 2026-12-14 (23 días), 9,414 €, 1 posiciones, 1 operaciones
 ref_mundo_sin_eeuu: 2026-11-12 a 2026-12-14 (23 días), 9,555 €, 1 posiciones, 1 operaciones
-ref_europa: 2026-11-12 a 2026-12-14 (23 días), 9,740 €, 1 posiciones, 1 operaciones
+ref_europa: 2026-11-12 a 2026-12-14 (23 días), 9,707 €, 1 posiciones, 1 operaciones
 ref_bono_eeuu: 2026-11-12 a 2026-12-14 (23 días), 10,491 €, 1 posiciones, 1 operaciones
 ref_bono_china: 2026-11-12 a 2026-12-14 (23 días), 10,196 €, 1 posiciones, 1 operaciones
-pequenas_azar_kronos: 2026-11-12 a 2026-12-14 (23 días), 6,727 €, 7 posiciones, 19 operaciones
-momentum_pequenas_kronos: 2026-11-12 a 2026-12-14 (23 días), 8,450 €, 8 posiciones, 30 operaciones
-maximo_52s_kronos: 2026-11-12 a 2026-12-14 (23 días), 10,472 €, 10 posiciones, 10 operaciones
-momentum_kronos: 2026-11-12 a 2026-12-14 (23 días), 8,669 €, 10 posiciones, 20 operaciones
-tendencia_200_kronos: 2026-11-12 a 2026-12-14 (23 días), 9,585 €, 10 posiciones, 12 operaciones
-rebote_kronos: 2026-11-12 a 2026-12-14 (23 días), 9,898 €, 4 posiciones, 4 operaciones
-baja_volatilidad_kronos: 2026-11-12 a 2026-12-14 (23 días), 9,789 €, 10 posiciones, 10 operaciones
-azar_grandes_kronos: 2026-11-12 a 2026-12-14 (23 días), 9,422 €, 10 posiciones, 14 operaciones
+pequenas_azar_kronos: 2026-11-12 a 2026-12-14 (23 días), 9,344 €, 10 posiciones, 16 operaciones
+momentum_pequenas_kronos: 2026-11-12 a 2026-12-14 (23 días), 8,370 €, 8 posiciones, 30 operaciones
+maximo_52s_kronos: 2026-11-12 a 2026-12-14 (23 días), 10,508 €, 10 posiciones, 10 operaciones
+momentum_kronos: 2026-11-12 a 2026-12-14 (23 días), 8,713 €, 10 posiciones, 20 operaciones
+tendencia_200_kronos: 2026-11-12 a 2026-12-14 (23 días), 9,557 €, 10 posiciones, 12 operaciones
+rebote_kronos: 2026-11-12 a 2026-12-14 (23 días), 9,953 €, 4 posiciones, 4 operaciones
+baja_volatilidad_kronos: 2026-11-12 a 2026-12-14 (23 días), 9,795 €, 10 posiciones, 10 operaciones
+azar_grandes_kronos: 2026-11-12 a 2026-12-14 (23 días), 9,408 €, 10 posiciones, 14 operaciones
+Traceback (most recent call last):
+  File "/home/runner/work/bolsa/bolsa/experimentos/rehacer_diaria.py", line 25, in <module>
+    shutil.copytree(tmp, os.path.join(sal, "estado"))
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/shutil.py", line 600, in copytree
+    return _copytree(entries=entries, src=src, dst=dst, symlinks=symlinks,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/shutil.py", line 498, in _copytree
+    os.makedirs(dst, exist_ok=dirs_exist_ok)
+  File "<frozen os>", line 226, in makedirs
+FileExistsError: [Errno 17] File exists: '/home/runner/work/bolsa/bolsa/docs/experimentos/rehacer_diaria/estado'
