@@ -51,8 +51,10 @@ def diario(mercado=None, carpeta_estado=None, ahora=None):
     externos.actualizar(carpeta_estado, estados, estrategias, m, univ)
     fechas = m.fechas
     ahora = ahora or dt.datetime.now(dt.timezone.utc)
-    # si los mercados de EE. UU. aún no han cerrado, el último día está incompleto
-    if len(fechas) and fechas[-1].date() >= ahora.date() and ahora.hour < 22:
+    # solo días con EE. UU. cerrado: fuera las fechas posteriores a hoy (UTC), que existen porque Australia y Japón
+    # abren a las 23:00-00:00 UTC, y hoy si aún no son las 22:00 UTC
+    while len(fechas) and (fechas[-1].date() > ahora.date() or
+                           (fechas[-1].date() == ahora.date() and ahora.hour < 22)):
         fechas = fechas[:-1]
     for e in estrategias:
         est = estados.get(e.nombre) or nuevo_estado(e.nombre)
