@@ -1,0 +1,50 @@
+name: Rehacer diaria
+
+on:
+  push:
+    branches: [rehacer]
+    paths: [experimentos/rehacer_diaria.py, .github/workflows/rehacer.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rehacer
+  cancel-in-progress: false
+
+jobs:
+  simular:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Instalar Kronos (IA para el stop)
+        continue-on-error: true
+        run: |
+          git clone https://github.com/shiyu-coder/Kronos kronos_src
+          git -C kronos_src checkout 67b630e
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install einops huggingface_hub safetensors tqdm transformers
+      - name: Guardar el modelo entre ejecuciones
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: kronos-small-finbert-v1
+      - name: Rehacer
+        run: |
+          mkdir -p docs/experimentos/rehacer_diaria
+          python experimentos/rehacer_diaria.py docs/experimentos/rehacer_diaria 2>&1 | grep -v "possibly delisted\|YFPrice\|Failed download" | tee docs/experimentos/rehacer_diaria/log.txt
+      - name: Guardar resultados en el repositorio
+        if: always()
+        run: |
+          git config user.name "simulador-bot"
+          git config user.email "simulador-bot@users.noreply.github.com"
+          git add docs/experimentos/rehacer_diaria
+          git diff --cached --quiet || git commit -m "Rehacer diaria"
+          git pull --rebase --autostash
+          git push
