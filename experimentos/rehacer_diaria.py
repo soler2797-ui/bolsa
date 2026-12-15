@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import ejecutar
 from bolsa import informe
 
-DESDE = "2026-11-12"
+DESDE = "2026-11-12"  # primer día de decisión de la diaria (lanzada el 13-11-2026)
 sal = os.path.abspath(sys.argv[1])
 os.makedirs(sal, exist_ok=True)
 tmp = os.path.join(tempfile.mkdtemp(), "estado")
