@@ -7,14 +7,14 @@ Descargando 2375 valores desde 2014-12-15...
   ronda 1: 14 pedidos
   Sin datos (1): ROG.SW
 Información externa de 57 acciones...
-Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 10291.45it/s]
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 13949.55it/s]
 006110.KS: No earnings dates found, symbol may be delisted
 007340.KS: No earnings dates found, symbol may be delisted
 298020.KS: No earnings dates found, symbol may be delisted
 457190.KS: No earnings dates found, symbol may be delisted
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-  noticias nuevas: 246
-  información externa en 115 s
+  noticias nuevas: 252
+  información externa en 114 s
 pares_largo_corto: 23 día(s) procesados hasta 2026-12-14
 pares_solo_largo: 23 día(s) procesados hasta 2026-12-14
 pequenas_azar: 23 día(s) procesados hasta 2026-12-14
@@ -56,8 +56,8 @@ tendencia_200_kronos: 23 día(s) procesados hasta 2026-12-14
 rebote_kronos: 23 día(s) procesados hasta 2026-12-14
 baja_volatilidad_kronos: 23 día(s) procesados hasta 2026-12-14
 azar_grandes_kronos: 23 día(s) procesados hasta 2026-12-14
-Kronos: 233 previsiones guardadas
-Total 4366 s
+Kronos: 232 previsiones guardadas
+Total 4100 s
 pares_largo_corto: 2026-11-12 a 2026-12-14 (23 días), 48,114 €, 4 posiciones, 4 operaciones
 pares_solo_largo: 2026-11-12 a 2026-12-14 (23 días), 48,770 €, 2 posiciones, 2 operaciones
 pequenas_azar: 2026-11-12 a 2026-12-14 (23 días), 9,344 €, 10 posiciones, 16 operaciones
@@ -65,7 +65,7 @@ momentum_pequenas: 2026-11-12 a 2026-12-14 (23 días), 8,370 €, 8 posiciones, 
 maximo_52s: 2026-11-12 a 2026-12-14 (23 días), 10,508 €, 10 posiciones, 10 operaciones
 puntuacion_fija: 2026-11-12 a 2026-12-14 (23 días), 8,784 €, 10 posiciones, 24 operaciones
 puntuacion_tamano: 2026-11-12 a 2026-12-14 (23 días), 8,017 €, 6 posiciones, 14 operaciones
-kronos_prevision: 2026-11-12 a 2026-12-14 (23 días), 8,849 €, 9 posiciones, 15 operaciones
+kronos_prevision: 2026-11-12 a 2026-12-14 (23 días), 9,177 €, 9 posiciones, 15 operaciones
 momentum: 2026-11-12 a 2026-12-14 (23 días), 8,713 €, 10 posiciones, 20 operaciones
 momentum_semaforo: 2026-11-12 a 2026-12-14 (23 días), 8,713 €, 10 posiciones, 20 operaciones
 momentum_reserva: 2026-11-12 a 2026-12-14 (23 días), 8,733 €, 6 posiciones, 16 operaciones
@@ -98,13 +98,3 @@ tendencia_200_kronos: 2026-11-12 a 2026-12-14 (23 días), 9,557 €, 10 posicion
 rebote_kronos: 2026-11-12 a 2026-12-14 (23 días), 9,953 €, 4 posiciones, 4 operaciones
 baja_volatilidad_kronos: 2026-11-12 a 2026-12-14 (23 días), 9,795 €, 10 posiciones, 10 operaciones
 azar_grandes_kronos: 2026-11-12 a 2026-12-14 (23 días), 9,408 €, 10 posiciones, 14 operaciones
-Traceback (most recent call last):
-  File "/home/runner/work/bolsa/bolsa/experimentos/rehacer_diaria.py", line 25, in <module>
-    shutil.copytree(tmp, os.path.join(sal, "estado"))
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/shutil.py", line 600, in copytree
-    return _copytree(entries=entries, src=src, dst=dst, symlinks=symlinks,
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/shutil.py", line 498, in _copytree
-    os.makedirs(dst, exist_ok=dirs_exist_ok)
-  File "<frozen os>", line 226, in makedirs
-FileExistsError: [Errno 17] File exists: '/home/runner/work/bolsa/bolsa/docs/experimentos/rehacer_diaria/estado'
