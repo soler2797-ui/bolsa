@@ -1,577 +1,591 @@
 estrategia,fecha,tipo,ticker,acciones,precio,comision,motivo,grupo,resultado,rentabilidad_pct,fecha_entrada
-baja_volatilidad,2026-11-13,compra,ZURN.SW,1,706.7306,2.0,volatilidad 18 % anual,,,,
-momentum_amplio,2026-11-13,compra,LITE,1,554.7405,2.0,momentum 12-1: +266 %,,,,
-momentum_amplio,2026-11-13,compra,5801.T,74,13.3647,2.0,momentum 12-1: +274 %,,,,
-momentum_amplio,2026-11-13,compra,DELL,3,332.5819,2.0,momentum 12-1: +278 %,,,,
-momentum_amplio,2026-11-13,compra,MU,1,708.3031,2.0,momentum 12-1: +291 %,,,,
-momentum_amplio,2026-11-13,compra,047040.KS,129,7.7408,2.0,momentum 12-1: +364 %,,,,
-momentum_amplio,2026-11-13,compra,SNDK,9,103.6021,2.0,momentum 12-1: +433 %,,,,
-momentum_amplio,2026-11-13,compra,402340.KS,1,546.1293,2.0,momentum 12-1: +260 %,,,,
-momentum_amplio,2026-11-13,compra,009150.KS,1,619.3988,2.0,momentum 12-1: +516 %,,,,
-puntuacion_sorpresa_amplio,2026-11-13,compra,010060.KS,7,133.1063,2.0,"puntuación 0.99, tamaño x1.00",,,,
-puntuacion_sorpresa_amplio,2026-11-13,compra,MU,1,708.3031,2.0,"puntuación 0.98, tamaño x1.00",,,,
-momentum_pequenas_kronos,2026-11-13,compra,SLG.V,274,3.6422,2.0,momentum 12-1: +738 %,,,,
-azar_grandes,2026-11-13,compra,DHL.DE,16,60.48,2.0,azar,,,,
-azar_grandes,2026-11-13,compra,INFY.NS,90,11.0497,2.0,azar,,,,
-azar_grandes,2026-11-13,compra,VOW3.DE,14,67.56,2.0,azar,,,,
-momentum_amplio,2026-11-13,compra,MRNA,4,203.5255,2.0,momentum 12-1: +784 %,,,,
-momentum_amplio,2026-11-13,compra,4DX.AX,699,1.4292,2.0,momentum 12-1: +193 %,,,,
-puntuacion_sorpresa_amplio,2026-11-13,compra,5801.T,74,13.3647,2.0,"puntuación 0.99, tamaño x1.00",,,,
-puntuacion_sorpresa_amplio,2026-11-13,compra,LITE,1,554.7405,2.0,"puntuación 0.99, tamaño x1.00",,,,
-momentum_semaforo_amplio,2026-11-13,compra,5801.T,74,13.3647,2.0,momentum 12-1: +274 %,,,,
-momentum_semaforo_amplio,2026-11-13,compra,DELL,3,332.5819,2.0,momentum 12-1: +278 %,,,,
-momentum_semaforo_amplio,2026-11-13,compra,MU,1,708.3031,2.0,momentum 12-1: +291 %,,,,
+baja_volatilidad,2026-11-13,compra,DUK,8,115.8349,2.0,volatilidad 18 % anual,,,,
 momentum_semaforo_amplio,2026-11-13,compra,047040.KS,129,7.7408,2.0,momentum 12-1: +364 %,,,,
 momentum_semaforo_amplio,2026-11-13,compra,SNDK,9,103.6021,2.0,momentum 12-1: +433 %,,,,
 momentum_semaforo_amplio,2026-11-13,compra,009150.KS,1,619.3988,2.0,momentum 12-1: +516 %,,,,
 momentum_semaforo_amplio,2026-11-13,compra,MRNA,4,203.5255,2.0,momentum 12-1: +784 %,,,,
+pequenas_azar_kronos,2026-11-13,compra,CVO.TO,317,3.1536,2.0,pequeña al azar,,,,
+pequenas_azar_kronos,2026-11-13,compra,AGMR.TO,562,1.7767,2.0,pequeña al azar,,,,
+pequenas_azar_kronos,2026-11-13,compra,GF.MI,52,18.95,2.0,pequeña al azar,,,,
+momentum_semaforo_amplio,2026-11-13,compra,MU,1,708.3031,2.0,momentum 12-1: +291 %,,,,
 pequenas_azar_kronos,2026-11-13,compra,ESPE.MI,208,4.8,2.0,pequeña al azar,,,,
-pequenas_azar_kronos,2026-11-13,compra,ICOS.MI,72,13.8,2.0,pequeña al azar,,,,
 pequenas_azar_kronos,2026-11-13,compra,FAE.MI,289,3.45,2.0,pequeña al azar,,,,
 pequenas_azar_kronos,2026-11-13,compra,SVV,108,9.2306,2.0,pequeña al azar,,,,
-pequenas_azar_kronos,2026-11-13,compra,0ABF.IL,24,41.25,2.0,pequeña al azar,,,,
-puntuacion_sorpresa_amplio,2026-11-13,compra,009150.KS,1,619.3988,2.0,"puntuación 1.00, tamaño x1.00",,,,
-puntuacion_sorpresa_amplio,2026-11-13,compra,4DX.AX,699,1.4292,2.0,"puntuación 1.00, tamaño x1.00",,,,
-puntuacion_sorpresa_amplio,2026-11-13,compra,402340.KS,1,546.1293,2.0,"puntuación 0.99, tamaño x1.00",,,,
-azar_grandes,2026-11-13,compra,RHM.DE,1,753.1,2.0,azar,,,,
-azar_grandes,2026-11-13,compra,GE,3,300.7906,2.0,azar,,,,
-azar_grandes,2026-11-13,compra,005930.KS,6,145.1822,2.0,azar,,,,
-azar_grandes,2026-11-13,compra,C,8,113.3462,2.0,azar,,,,
-tendencia_200,2026-11-13,compra,FER.MC,18,55.36,2.0,cruza media 200,,,,
-tendencia_200,2026-11-13,compra,AVGO,3,322.6544,2.0,cruza media 200,,,,
-tendencia_200,2026-11-13,compra,GSK.L,44,22.724,2.0,cruza media 200,,,,
-momentum_pequenas_kronos,2026-11-13,compra,CVX.PA,196,5.1,2.0,momentum 12-1: +228 %,,,,
-momentum_pequenas_kronos,2026-11-13,compra,PALI.V,401,2.4937,2.0,momentum 12-1: +199 %,,,,
-momentum_pequenas_kronos,2026-11-13,compra,VSTS,77,12.8685,2.0,momentum 12-1: +168 %,,,,
-momentum_pequenas_kronos,2026-11-13,compra,BLU.V,739,1.3515,2.0,momentum 12-1: +168 %,,,,
-momentum_reserva,2026-11-13,compra,TGT,6,145.8976,2.0,momentum 12-1: +75 %,,,,
-puntuacion_externa_amplio,2026-11-13,compra,009150.KS,1,619.3988,2.0,"puntuación 1.00, tamaño x1.00",,,,
-momentum_reserva,2026-11-13,compra,SU.TO,15,63.1992,2.0,momentum 12-1: +78 %,,,,
-momentum_reserva,2026-11-13,compra,TXN,3,282.1484,2.0,momentum 12-1: +81 %,,,,
-momentum_reserva,2026-11-13,compra,8035.T,18,54.3646,2.0,momentum 12-1: +85 %,,,,
-momentum_reserva,2026-11-13,compra,EQNR.OL,26,38.2287,2.0,momentum 12-1: +97 %,,,,
-momentum_reserva,2026-11-13,compra,005930.KS,6,145.1822,2.0,momentum 12-1: +137 %,,,,
-momentum_reserva,2026-11-13,compra,AMD,1,512.9222,2.0,momentum 12-1: +148 %,,,,
-tendencia_200,2026-11-13,compra,ADBE,4,217.5071,2.0,cruza media 200,,,,
+momentum_amplio,2026-11-13,compra,4DX.AX,699,1.4292,2.0,momentum 12-1: +193 %,,,,
+momentum_amplio,2026-11-13,compra,402340.KS,1,546.1293,2.0,momentum 12-1: +260 %,,,,
+momentum_amplio,2026-11-13,compra,LITE,1,554.7405,2.0,momentum 12-1: +266 %,,,,
+momentum_amplio,2026-11-13,compra,5801.T,74,13.3647,2.0,momentum 12-1: +274 %,,,,
+momentum_amplio,2026-11-13,compra,DELL,3,332.5819,2.0,momentum 12-1: +278 %,,,,
+pequenas_azar_kronos,2026-11-13,compra,ICOS.MI,72,13.8,2.0,pequeña al azar,,,,
+momentum_amplio,2026-11-13,compra,MU,1,708.3031,2.0,momentum 12-1: +291 %,,,,
+momentum_semaforo_amplio,2026-11-13,compra,DELL,3,332.5819,2.0,momentum 12-1: +278 %,,,,
 momentum_semaforo_amplio,2026-11-13,compra,LITE,1,554.7405,2.0,momentum 12-1: +266 %,,,,
-tendencia_200,2026-11-13,compra,INFY.NS,90,11.0497,2.0,cruza media 200,,,,
-momentum_pequenas_kronos,2026-11-13,compra,MAXX.CN,784,1.2754,2.0,momentum 12-1: +313 %,,,,
-azar_grandes,2026-11-13,compra,CABK.MC,81,12.3,2.0,azar,,,,
-azar_grandes,2026-11-13,compra,UNH,2,369.1241,2.0,azar,,,,
-baja_volatilidad,2026-11-13,compra,CS.PA,21,46.78,2.0,volatilidad 19 % anual,,,,
-puntuacion_sorpresa_25_10_amplio,2026-11-13,compra,MRNA,4,203.5255,2.0,"puntuación 1.00, tamaño x1.00",,,,
-baja_volatilidad,2026-11-13,compra,DUK,8,115.8349,2.0,volatilidad 18 % anual,,,,
-baja_volatilidad,2026-11-13,compra,TD.TO,8,112.1722,2.0,volatilidad 18 % anual,,,,
-baja_volatilidad,2026-11-13,compra,AI.PA,5,193.5,2.0,volatilidad 18 % anual,,,,
-baja_volatilidad,2026-11-13,compra,RY.TO,5,183.6964,2.0,volatilidad 16 % anual,,,,
-baja_volatilidad,2026-11-13,compra,BRK-B,1,536.1888,2.0,volatilidad 16 % anual,,,,
-baja_volatilidad,2026-11-13,compra,RED.MC,63,15.87,2.0,volatilidad 16 % anual,,,,
-baja_volatilidad,2026-11-13,compra,IBE.MC,42,23.34,2.0,volatilidad 15 % anual,,,,
-baja_volatilidad,2026-11-13,compra,0941.HK,107,9.2643,2.0,volatilidad 13 % anual,,,,
-momentum_pequenas_kronos,2026-11-13,compra,LCFS.TO,66,15.0193,2.0,momentum 12-1: +488 %,,,,
-momentum_pequenas_kronos,2026-11-13,compra,AGL,9,101.3374,2.0,momentum 12-1: +483 %,,,,
-momentum_pequenas_kronos,2026-11-13,compra,SCRI.NE,44,22.4052,2.0,momentum 12-1: +474 %,,,,
-momentum_pequenas_kronos,2026-11-13,compra,SREMF,123,8.0722,2.0,momentum 12-1: +261 %,,,,
-momentum_reserva,2026-11-13,compra,INTC,18,54.8949,2.0,momentum 12-1: +167 %,,,,
-momentum_semaforo_amplio,2026-11-13,compra,402340.KS,1,546.1293,2.0,momentum 12-1: +260 %,,,,
-puntuacion_sorpresa_amplio,2026-11-13,compra,047040.KS,129,7.7408,2.0,"puntuación 1.00, tamaño x1.00",,,,
-momentum_externa_amplio,2026-11-13,compra,SNDK,9,103.6021,2.0,momentum 12-1: +433 %,,,,
-momentum_externa_amplio,2026-11-13,compra,009150.KS,1,619.3988,2.0,momentum 12-1: +516 %,,,,
-momentum_externa_amplio,2026-11-13,compra,MRNA,4,203.5255,2.0,momentum 12-1: +784 %,,,,
-puntuacion_externa_amplio,2026-11-13,compra,MRVL,6,146.2415,2.0,"puntuación 0.98, tamaño x1.00",,,,
-azar_amplio,2026-11-13,compra,QSR.TO,14,68.6117,2.0,azar,,,,
-azar_amplio,2026-11-13,compra,SPX.L,11,88.8003,2.0,azar,,,,
-momentum_externa_amplio,2026-11-13,compra,047040.KS,129,7.7408,2.0,momentum 12-1: +364 %,,,,
-azar_amplio,2026-11-13,compra,BEN,30,32.6781,2.0,azar,,,,
-azar_amplio,2026-11-13,compra,CLX,10,98.6859,2.0,azar,,,,
-azar_amplio,2026-11-13,compra,NXPI,4,242.0225,2.0,azar,,,,
-azar_amplio,2026-11-13,compra,FTV,16,61.8178,2.0,azar,,,,
-azar_amplio,2026-11-13,compra,S32.AX,355,2.8091,2.0,azar,,,,
-azar_amplio,2026-11-13,compra,UCG.MI,11,84.0,2.0,azar,,,,
-momentum_analistas_amplio,2026-11-13,compra,402340.KS,1,546.1293,2.0,momentum 12-1: +260 %,,,,
-azar_amplio,2026-11-13,compra,BMED.MI,42,23.33,2.0,azar,,,,
-momentum_externa_amplio,2026-11-13,compra,MU,1,708.3031,2.0,momentum 12-1: +291 %,,,,
-momentum_externa_amplio,2026-11-13,compra,DELL,3,332.5819,2.0,momentum 12-1: +278 %,,,,
-momentum_externa_amplio,2026-11-13,compra,LITE,1,554.7405,2.0,momentum 12-1: +266 %,,,,
-puntuacion_externa_amplio,2026-11-13,compra,047040.KS,129,7.7408,2.0,"puntuación 1.00, tamaño x1.00",,,,
-puntuacion_externa_amplio,2026-11-13,compra,SNDK,9,103.6021,2.0,"puntuación 1.00, tamaño x1.00",,,,
-puntuacion_externa_amplio,2026-11-13,compra,MRNA,4,203.5255,2.0,"puntuación 1.00, tamaño x1.00",,,,
-momentum_analistas_amplio,2026-11-13,compra,4DX.AX,699,1.4292,2.0,momentum 12-1: +193 %,,,,
-momentum_analistas_amplio,2026-11-13,compra,0992.HK,456,2.1886,2.0,momentum 12-1: +180 %,,,,
-momentum_analistas_amplio,2026-11-13,compra,000660.KS,1,876.5205,2.0,momentum 12-1: +179 %,,,,
-momentum_analistas_amplio,2026-11-13,compra,4004.T,12,81.1167,2.0,momentum 12-1: +177 %,,,,
-momentum_analistas_amplio,2026-11-13,compra,6976.T,23,42.3698,2.0,momentum 12-1: +160 %,,,,
-puntuacion_externa_amplio,2026-11-13,compra,402340.KS,1,546.1293,2.0,"puntuación 0.99, tamaño x1.00",,,,
-puntuacion_externa_amplio,2026-11-13,compra,LITE,1,554.7405,2.0,"puntuación 0.99, tamaño x1.00",,,,
-puntuacion_externa_amplio,2026-11-13,compra,010060.KS,7,133.1063,2.0,"puntuación 0.99, tamaño x1.00",,,,
-puntuacion_externa_amplio,2026-11-13,compra,MU,1,708.3031,2.0,"puntuación 0.98, tamaño x1.00",,,,
-momentum_externa_amplio,2026-11-13,compra,HPE,22,45.1123,2.0,momentum 12-1: +184 %,,,,
-momentum_externa_amplio,2026-11-13,compra,4DX.AX,699,1.4292,2.0,momentum 12-1: +193 %,,,,
-momentum_externa_amplio,2026-11-13,compra,402340.KS,1,546.1293,2.0,momentum 12-1: +260 %,,,,
-puntuacion_fija_amplio,2026-11-13,compra,6976.T,23,42.3698,2.0,"puntuación 0.99, tamaño x1.00",,,,
-puntuacion_fija_amplio,2026-11-13,compra,000660.KS,1,876.5205,2.0,"puntuación 0.99, tamaño x1.00",,,,
-puntuacion_fija_amplio,2026-11-13,compra,5801.T,74,13.3647,2.0,"puntuación 0.99, tamaño x1.00",,,,
-puntuacion_fija_amplio,2026-11-13,compra,LITE,1,554.7405,2.0,"puntuación 0.99, tamaño x1.00",,,,
+momentum_reserva_amplio,2026-11-13,compra,5801.T,74,13.3647,2.0,momentum 12-1: +274 %,,,,
 momentum_reserva_amplio,2026-11-13,compra,DELL,3,332.5819,2.0,momentum 12-1: +278 %,,,,
 momentum_reserva_amplio,2026-11-13,compra,MU,1,708.3031,2.0,momentum 12-1: +291 %,,,,
 momentum_reserva_amplio,2026-11-13,compra,047040.KS,129,7.7408,2.0,momentum 12-1: +364 %,,,,
 momentum_reserva_amplio,2026-11-13,compra,SNDK,9,103.6021,2.0,momentum 12-1: +433 %,,,,
 momentum_reserva_amplio,2026-11-13,compra,009150.KS,1,619.3988,2.0,momentum 12-1: +516 %,,,,
 momentum_reserva_amplio,2026-11-13,compra,MRNA,4,203.5255,2.0,momentum 12-1: +784 %,,,,
+momentum_semaforo_amplio,2026-11-13,compra,5801.T,74,13.3647,2.0,momentum 12-1: +274 %,,,,
+ref_sp500,2026-11-13,compra,SPY,14,687.8329,9.63,referencia,,,,
+ref_europa,2026-11-13,compra,EXSA.DE,150,65.63,9.84,referencia,,,,
 ref_bono_eeuu,2026-11-13,compra,IEF,121,81.4735,9.86,referencia,,,,
 ref_bono_china,2026-11-13,compra,CBON,453,21.8104,9.88,referencia,,,,
 pequenas_azar_kronos,2026-11-13,compra,0AAR.IL,72,13.88,2.0,pequeña al azar,,,,
 pequenas_azar_kronos,2026-11-13,compra,EPRX.TO,141,7.0496,2.0,pequeña al azar,,,,
-pequenas_azar_kronos,2026-11-13,compra,CVO.TO,317,3.1536,2.0,pequeña al azar,,,,
-pequenas_azar_kronos,2026-11-13,compra,AGMR.TO,562,1.7767,2.0,pequeña al azar,,,,
-pequenas_azar_kronos,2026-11-13,compra,GF.MI,52,18.95,2.0,pequeña al azar,,,,
-puntuacion_sorpresa_amplio,2026-11-13,compra,MRNA,4,203.5255,2.0,"puntuación 1.00, tamaño x1.00",,,,
-puntuacion_sorpresa_amplio,2026-11-13,compra,SNDK,9,103.6021,2.0,"puntuación 1.00, tamaño x1.00",,,,
-momentum_reserva_amplio,2026-11-13,compra,5801.T,74,13.3647,2.0,momentum 12-1: +274 %,,,,
 momentum_semaforo_amplio,2026-11-13,compra,4DX.AX,699,1.4292,2.0,momentum 12-1: +193 %,,,,
+momentum_semaforo_amplio,2026-11-13,compra,402340.KS,1,546.1293,2.0,momentum 12-1: +260 %,,,,
+ref_mundo_sin_eeuu,2026-11-13,compra,ACWX,148,66.6503,9.86,referencia,,,,
+momentum_amplio,2026-11-13,compra,047040.KS,129,7.7408,2.0,momentum 12-1: +364 %,,,,
+momentum_amplio,2026-11-13,compra,SNDK,9,103.6021,2.0,momentum 12-1: +433 %,,,,
+momentum_amplio,2026-11-13,compra,009150.KS,1,619.3988,2.0,momentum 12-1: +516 %,,,,
+momentum_pequenas_kronos,2026-11-13,compra,SLG.V,274,3.6422,2.0,momentum 12-1: +738 %,,,,
+momentum_pequenas_kronos,2026-11-13,compra,LCFS.TO,66,15.0193,2.0,momentum 12-1: +488 %,,,,
+momentum_pequenas_kronos,2026-11-13,compra,AGL,9,101.3374,2.0,momentum 12-1: +483 %,,,,
+tendencia_200,2026-11-13,compra,INFY.NS,90,11.0497,2.0,cruza media 200,,,,
+tendencia_200,2026-11-13,compra,ADBE,4,217.5071,2.0,cruza media 200,,,,
+tendencia_200,2026-11-13,compra,FER.MC,18,55.36,2.0,cruza media 200,,,,
+tendencia_200,2026-11-13,compra,AVGO,3,322.6544,2.0,cruza media 200,,,,
+baja_volatilidad,2026-11-13,compra,0941.HK,107,9.2643,2.0,volatilidad 13 % anual,,,,
+tendencia_200,2026-11-13,compra,GSK.L,44,22.724,2.0,cruza media 200,,,,
+momentum_pequenas_kronos,2026-11-13,compra,MAXX.CN,784,1.2754,2.0,momentum 12-1: +313 %,,,,
+momentum_pequenas_kronos,2026-11-13,compra,SREMF,123,8.0722,2.0,momentum 12-1: +261 %,,,,
+momentum_pequenas_kronos,2026-11-13,compra,CVX.PA,196,5.1,2.0,momentum 12-1: +228 %,,,,
+momentum_pequenas_kronos,2026-11-13,compra,PALI.V,401,2.4937,2.0,momentum 12-1: +199 %,,,,
+momentum_reserva,2026-11-13,compra,TGT,6,145.8976,2.0,momentum 12-1: +75 %,,,,
+momentum_reserva,2026-11-13,compra,REP.MC,33,30.13,2.0,momentum 12-1: +78 %,,,,
+momentum_reserva,2026-11-13,compra,SU.TO,15,63.1992,2.0,momentum 12-1: +78 %,,,,
+momentum_pequenas_kronos,2026-11-13,compra,SCRI.NE,44,22.4052,2.0,momentum 12-1: +474 %,,,,
+baja_volatilidad,2026-11-13,compra,IBE.MC,42,23.34,2.0,volatilidad 15 % anual,,,,
+baja_volatilidad,2026-11-13,compra,RED.MC,63,15.87,2.0,volatilidad 16 % anual,,,,
+baja_volatilidad,2026-11-13,compra,BRK-B,1,536.1888,2.0,volatilidad 16 % anual,,,,
+momentum_amplio,2026-11-13,compra,MRNA,4,203.5255,2.0,momentum 12-1: +784 %,,,,
+pequenas_azar_kronos,2026-11-13,compra,0ABF.IL,24,41.25,2.0,pequeña al azar,,,,
+azar_grandes,2026-11-13,compra,DHL.DE,16,60.48,2.0,azar,,,,
+azar_grandes,2026-11-13,compra,INFY.NS,90,11.0497,2.0,azar,,,,
+azar_grandes,2026-11-13,compra,VOW3.DE,14,67.56,2.0,azar,,,,
+azar_grandes,2026-11-13,compra,RHM.DE,1,753.1,2.0,azar,,,,
+azar_grandes,2026-11-13,compra,GE,3,300.7906,2.0,azar,,,,
+azar_grandes,2026-11-13,compra,005930.KS,6,145.1822,2.0,azar,,,,
+azar_grandes,2026-11-13,compra,C,8,113.3462,2.0,azar,,,,
+azar_grandes,2026-11-13,compra,CABK.MC,81,12.3,2.0,azar,,,,
+azar_grandes,2026-11-13,compra,UNH,2,369.1241,2.0,azar,,,,
+baja_volatilidad,2026-11-13,compra,CS.PA,21,46.78,2.0,volatilidad 19 % anual,,,,
+baja_volatilidad,2026-11-13,compra,ZURN.SW,1,706.7306,2.0,volatilidad 18 % anual,,,,
+puntuacion_sorpresa_25_15_amplio,2026-11-13,compra,5801.T,74,13.3647,2.0,"puntuación 0.99, tamaño x1.00",,,,
+baja_volatilidad,2026-11-13,compra,TD.TO,8,112.1722,2.0,volatilidad 18 % anual,,,,
+baja_volatilidad,2026-11-13,compra,AI.PA,5,193.5,2.0,volatilidad 18 % anual,,,,
+baja_volatilidad,2026-11-13,compra,RY.TO,5,183.6964,2.0,volatilidad 16 % anual,,,,
 momentum_reserva_amplio,2026-11-13,compra,LITE,1,554.7405,2.0,momentum 12-1: +266 %,,,,
+momentum_reserva_amplio,2026-11-13,compra,402340.KS,1,546.1293,2.0,momentum 12-1: +260 %,,,,
 momentum_reserva_amplio,2026-11-13,compra,4DX.AX,699,1.4292,2.0,momentum 12-1: +193 %,,,,
+ref_mundo,2026-11-13,compra,IWDA.AS,75,130.93,9.82,referencia,,,,
+puntuacion_sorpresa_amplio,2026-11-13,compra,MRNA,4,203.5255,2.0,"puntuación 1.00, tamaño x1.00",,,,
+puntuacion_sorpresa_25_10_amplio,2026-11-13,compra,4DX.AX,699,1.4292,2.0,"puntuación 1.00, tamaño x1.00",,,,
+puntuacion_sorpresa_25_10_amplio,2026-11-13,compra,402340.KS,1,546.1293,2.0,"puntuación 0.99, tamaño x1.00",,,,
+puntuacion_sorpresa_25_10_amplio,2026-11-13,compra,LITE,1,554.7405,2.0,"puntuación 0.99, tamaño x1.00",,,,
+puntuacion_sorpresa_25_10_amplio,2026-11-13,compra,5801.T,74,13.3647,2.0,"puntuación 0.99, tamaño x1.00",,,,
+puntuacion_sorpresa_25_10_amplio,2026-11-13,compra,010060.KS,7,133.1063,2.0,"puntuación 0.99, tamaño x1.00",,,,
+puntuacion_sorpresa_25_10_amplio,2026-11-13,compra,MU,1,708.3031,2.0,"puntuación 0.98, tamaño x1.00",,,,
+puntuacion_sorpresa_amplio,2026-11-13,compra,SNDK,9,103.6021,2.0,"puntuación 1.00, tamaño x1.00",,,,
+puntuacion_externa_amplio,2026-11-13,compra,MRVL,6,146.2415,2.0,"puntuación 0.98, tamaño x1.00",,,,
+puntuacion_externa_amplio,2026-11-13,compra,010060.KS,7,133.1063,2.0,"puntuación 0.99, tamaño x1.00",,,,
+puntuacion_externa_amplio,2026-11-13,compra,LITE,1,554.7405,2.0,"puntuación 0.99, tamaño x1.00",,,,
+puntuacion_externa_amplio,2026-11-13,compra,402340.KS,1,546.1293,2.0,"puntuación 0.99, tamaño x1.00",,,,
+puntuacion_externa_amplio,2026-11-13,compra,4DX.AX,699,1.4292,2.0,"puntuación 1.00, tamaño x1.00",,,,
+puntuacion_externa_amplio,2026-11-13,compra,009150.KS,1,619.3988,2.0,"puntuación 1.00, tamaño x1.00",,,,
+puntuacion_externa_amplio,2026-11-13,compra,047040.KS,129,7.7408,2.0,"puntuación 1.00, tamaño x1.00",,,,
+puntuacion_externa_amplio,2026-11-13,compra,SNDK,9,103.6021,2.0,"puntuación 1.00, tamaño x1.00",,,,
+puntuacion_externa_amplio,2026-11-13,compra,MU,1,708.3031,2.0,"puntuación 0.98, tamaño x1.00",,,,
+puntuacion_sorpresa_amplio,2026-11-13,compra,047040.KS,129,7.7408,2.0,"puntuación 1.00, tamaño x1.00",,,,
+puntuacion_sorpresa_amplio,2026-11-13,compra,009150.KS,1,619.3988,2.0,"puntuación 1.00, tamaño x1.00",,,,
+puntuacion_sorpresa_amplio,2026-11-13,compra,4DX.AX,699,1.4292,2.0,"puntuación 1.00, tamaño x1.00",,,,
+puntuacion_sorpresa_25_15_amplio,2026-11-13,compra,LITE,1,554.7405,2.0,"puntuación 0.99, tamaño x1.00",,,,
+puntuacion_sorpresa_25_15_amplio,2026-11-13,compra,402340.KS,1,546.1293,2.0,"puntuación 0.99, tamaño x1.00",,,,
+puntuacion_sorpresa_25_15_amplio,2026-11-13,compra,4DX.AX,699,1.4292,2.0,"puntuación 1.00, tamaño x1.00",,,,
+puntuacion_sorpresa_25_15_amplio,2026-11-13,compra,009150.KS,1,619.3988,2.0,"puntuación 1.00, tamaño x1.00",,,,
+puntuacion_sorpresa_25_15_amplio,2026-11-13,compra,047040.KS,129,7.7408,2.0,"puntuación 1.00, tamaño x1.00",,,,
+puntuacion_sorpresa_25_15_amplio,2026-11-13,compra,SNDK,9,103.6021,2.0,"puntuación 1.00, tamaño x1.00",,,,
+puntuacion_sorpresa_25_15_amplio,2026-11-13,compra,MRNA,4,203.5255,2.0,"puntuación 1.00, tamaño x1.00",,,,
+puntuacion_sorpresa_25_15_amplio,2026-11-13,compra,MU,1,708.3031,2.0,"puntuación 0.98, tamaño x1.00",,,,
+puntuacion_sorpresa_25_10_amplio,2026-11-13,compra,MRNA,4,203.5255,2.0,"puntuación 1.00, tamaño x1.00",,,,
+puntuacion_sorpresa_25_10_amplio,2026-11-13,compra,SNDK,9,103.6021,2.0,"puntuación 1.00, tamaño x1.00",,,,
+puntuacion_sorpresa_25_10_amplio,2026-11-13,compra,047040.KS,129,7.7408,2.0,"puntuación 1.00, tamaño x1.00",,,,
+puntuacion_sorpresa_25_10_amplio,2026-11-13,compra,009150.KS,1,619.3988,2.0,"puntuación 1.00, tamaño x1.00",,,,
+puntuacion_sorpresa_amplio,2026-11-13,compra,MU,1,708.3031,2.0,"puntuación 0.98, tamaño x1.00",,,,
+puntuacion_sorpresa_amplio,2026-11-13,compra,010060.KS,7,133.1063,2.0,"puntuación 0.99, tamaño x1.00",,,,
+puntuacion_sorpresa_amplio,2026-11-13,compra,5801.T,74,13.3647,2.0,"puntuación 0.99, tamaño x1.00",,,,
+puntuacion_sorpresa_amplio,2026-11-13,compra,LITE,1,554.7405,2.0,"puntuación 0.99, tamaño x1.00",,,,
+puntuacion_sorpresa_amplio,2026-11-13,compra,402340.KS,1,546.1293,2.0,"puntuación 0.99, tamaño x1.00",,,,
+puntuacion_externa_amplio,2026-11-13,compra,MRNA,4,203.5255,2.0,"puntuación 1.00, tamaño x1.00",,,,
+momentum_reserva,2026-11-13,compra,TXN,3,282.1484,2.0,momentum 12-1: +81 %,,,,
+momentum_analistas_amplio,2026-11-13,compra,009150.KS,1,619.3988,2.0,momentum 12-1: +516 %,,,,
+momentum_analistas_amplio,2026-11-13,compra,MU,1,708.3031,2.0,momentum 12-1: +291 %,,,,
+puntuacion_fija_amplio,2026-11-13,compra,6976.T,23,42.3698,2.0,"puntuación 0.99, tamaño x1.00",,,,
+puntuacion_fija_amplio,2026-11-13,compra,000660.KS,1,876.5205,2.0,"puntuación 0.99, tamaño x1.00",,,,
+puntuacion_fija_amplio,2026-11-13,compra,5801.T,74,13.3647,2.0,"puntuación 0.99, tamaño x1.00",,,,
+puntuacion_fija_amplio,2026-11-13,compra,LITE,1,554.7405,2.0,"puntuación 0.99, tamaño x1.00",,,,
 puntuacion_fija_amplio,2026-11-13,compra,402340.KS,1,546.1293,2.0,"puntuación 0.99, tamaño x1.00",,,,
 puntuacion_fija_amplio,2026-11-13,compra,4DX.AX,699,1.4292,2.0,"puntuación 1.00, tamaño x1.00",,,,
 puntuacion_fija_amplio,2026-11-13,compra,009150.KS,1,619.3988,2.0,"puntuación 1.00, tamaño x1.00",,,,
+azar_amplio,2026-11-13,compra,BMED.MI,42,23.33,2.0,azar,,,,
 puntuacion_fija_amplio,2026-11-13,compra,047040.KS,129,7.7408,2.0,"puntuación 1.00, tamaño x1.00",,,,
-puntuacion_fija_amplio,2026-11-13,compra,SNDK,9,103.6021,2.0,"puntuación 1.00, tamaño x1.00",,,,
 puntuacion_fija_amplio,2026-11-13,compra,MRNA,4,203.5255,2.0,"puntuación 1.00, tamaño x1.00",,,,
+azar_amplio,2026-11-13,compra,CLX,10,98.6859,2.0,azar,,,,
+azar_amplio,2026-11-13,compra,NXPI,4,242.0225,2.0,azar,,,,
+azar_amplio,2026-11-13,compra,FTV,16,61.8178,2.0,azar,,,,
+azar_amplio,2026-11-13,compra,S32.AX,355,2.8091,2.0,azar,,,,
+azar_amplio,2026-11-13,compra,UCG.MI,11,84.0,2.0,azar,,,,
 azar_amplio,2026-11-13,compra,RWE.DE,16,59.48,2.0,azar,,,,
-ref_mundo,2026-11-13,compra,IWDA.AS,75,130.93,9.82,referencia,,,,
-ref_sp500,2026-11-13,compra,SPY,14,687.8329,9.63,referencia,,,,
-ref_mundo_sin_eeuu,2026-11-13,compra,ACWX,148,66.6503,9.86,referencia,,,,
-ref_europa,2026-11-13,compra,EXSA.DE,150,65.63,9.84,referencia,,,,
+puntuacion_fija_amplio,2026-11-13,compra,SNDK,9,103.6021,2.0,"puntuación 1.00, tamaño x1.00",,,,
+azar_amplio,2026-11-13,compra,BEN,30,32.6781,2.0,azar,,,,
+azar_amplio,2026-11-13,compra,SPX.L,11,88.8003,2.0,azar,,,,
+azar_amplio,2026-11-13,compra,QSR.TO,14,68.6117,2.0,azar,,,,
 momentum_analistas_amplio,2026-11-13,compra,5801.T,74,13.3647,2.0,momentum 12-1: +274 %,,,,
-momentum_analistas_amplio,2026-11-13,compra,MU,1,708.3031,2.0,momentum 12-1: +291 %,,,,
+momentum_analistas_amplio,2026-11-13,compra,402340.KS,1,546.1293,2.0,momentum 12-1: +260 %,,,,
+momentum_analistas_amplio,2026-11-13,compra,4DX.AX,699,1.4292,2.0,momentum 12-1: +193 %,,,,
+momentum_analistas_amplio,2026-11-13,compra,0992.HK,456,2.1886,2.0,momentum 12-1: +180 %,,,,
+momentum_externa_amplio,2026-11-13,compra,HPE,22,45.1123,2.0,momentum 12-1: +184 %,,,,
+momentum_externa_amplio,2026-11-13,compra,4DX.AX,699,1.4292,2.0,momentum 12-1: +193 %,,,,
+momentum_externa_amplio,2026-11-13,compra,402340.KS,1,546.1293,2.0,momentum 12-1: +260 %,,,,
+momentum_externa_amplio,2026-11-13,compra,LITE,1,554.7405,2.0,momentum 12-1: +266 %,,,,
+momentum_externa_amplio,2026-11-13,compra,DELL,3,332.5819,2.0,momentum 12-1: +278 %,,,,
+momentum_externa_amplio,2026-11-13,compra,MU,1,708.3031,2.0,momentum 12-1: +291 %,,,,
+momentum_externa_amplio,2026-11-13,compra,047040.KS,129,7.7408,2.0,momentum 12-1: +364 %,,,,
+momentum_externa_amplio,2026-11-13,compra,SNDK,9,103.6021,2.0,momentum 12-1: +433 %,,,,
+momentum_externa_amplio,2026-11-13,compra,009150.KS,1,619.3988,2.0,momentum 12-1: +516 %,,,,
+momentum_externa_amplio,2026-11-13,compra,MRNA,4,203.5255,2.0,momentum 12-1: +784 %,,,,
+momentum_analistas_amplio,2026-11-13,compra,000660.KS,1,876.5205,2.0,momentum 12-1: +179 %,,,,
+momentum_analistas_amplio,2026-11-13,compra,4004.T,12,81.1167,2.0,momentum 12-1: +177 %,,,,
+momentum_analistas_amplio,2026-11-13,compra,6976.T,23,42.3698,2.0,momentum 12-1: +160 %,,,,
 momentum_analistas_amplio,2026-11-13,compra,047040.KS,129,7.7408,2.0,momentum 12-1: +364 %,,,,
-momentum_analistas_amplio,2026-11-13,compra,009150.KS,1,619.3988,2.0,momentum 12-1: +516 %,,,,
-momentum_reserva_amplio,2026-11-13,compra,402340.KS,1,546.1293,2.0,momentum 12-1: +260 %,,,,
-momentum_reserva,2026-11-13,compra,MU,1,708.3031,2.0,momentum 12-1: +291 %,,,,
-momentum_reserva,2026-11-13,compra,REP.MC,33,30.13,2.0,momentum 12-1: +78 %,,,,
-tendencia_200_kronos,2026-11-13,compra,FER.MC,18,55.36,2.0,cruza media 200,,,,
-baja_volatilidad_kronos,2026-11-13,compra,BRK-B,1,536.1888,2.0,volatilidad 16 % anual,,,,
-baja_volatilidad_kronos,2026-11-13,compra,RED.MC,63,15.87,2.0,volatilidad 16 % anual,,,,
-baja_volatilidad_kronos,2026-11-13,compra,IBE.MC,42,23.34,2.0,volatilidad 15 % anual,,,,
-baja_volatilidad_kronos,2026-11-13,compra,0941.HK,107,9.2643,2.0,volatilidad 13 % anual,,,,
-puntuacion_fija,2026-11-13,compra,INTC,18,54.8949,2.0,"puntuación 1.00, tamaño x1.00",,,,
-puntuacion_fija,2026-11-13,compra,MU,1,708.3031,2.0,"puntuación 1.00, tamaño x1.00",,,,
-puntuacion_fija,2026-11-13,compra,005930.KS,6,145.1822,2.0,"puntuación 0.99, tamaño x1.00",,,,
-puntuacion_fija,2026-11-13,compra,AMD,1,512.9222,2.0,"puntuación 0.99, tamaño x1.00",,,,
-puntuacion_fija,2026-11-13,compra,8035.T,18,54.3646,2.0,"puntuación 0.98, tamaño x1.00",,,,
-puntuacion_fija,2026-11-13,compra,FCX,18,54.3247,2.0,"puntuación 0.94, tamaño x1.00",,,,
-puntuacion_fija,2026-11-13,compra,IFX.DE,19,51.21,2.0,"puntuación 0.93, tamaño x1.00",,,,
-puntuacion_fija,2026-11-13,compra,TXN,3,282.1484,2.0,"puntuación 0.93, tamaño x1.00",,,,
-puntuacion_fija,2026-11-13,compra,NOKIA.HE,133,7.516,2.0,"puntuación 0.92, tamaño x1.00",,,,
+momentum_reserva,2026-11-13,compra,8035.T,18,54.3646,2.0,momentum 12-1: +85 %,,,,
 puntuacion_sorpresa_25_15_amplio,2026-11-13,compra,010060.KS,7,133.1063,2.0,"puntuación 0.99, tamaño x1.00",,,,
-puntuacion_sorpresa_25_15_amplio,2026-11-13,compra,5801.T,74,13.3647,2.0,"puntuación 0.99, tamaño x1.00",,,,
-puntuacion_sorpresa_25_15_amplio,2026-11-13,compra,LITE,1,554.7405,2.0,"puntuación 0.99, tamaño x1.00",,,,
-tendencia_200_kronos,2026-11-13,compra,INFY.NS,90,11.0497,2.0,cruza media 200,,,,
-puntuacion_tamano,2026-11-13,compra,8035.T,35,54.3646,2.0,"puntuación 0.98, tamaño x1.93",,,,
-puntuacion_tamano,2026-11-13,compra,AMD,3,512.9222,2.0,"puntuación 0.99, tamaño x1.96",,,,
-puntuacion_tamano,2026-11-13,compra,005930.KS,13,145.1822,2.0,"puntuación 0.99, tamaño x1.96",,,,
-puntuacion_tamano,2026-11-13,compra,MU,2,708.3031,2.0,"puntuación 1.00, tamaño x1.99",,,,
-puntuacion_tamano,2026-11-13,compra,INTC,36,54.8949,2.0,"puntuación 1.00, tamaño x1.99",,,,
-momentum_kronos,2026-11-13,compra,REP.MC,33,30.13,2.0,momentum 12-1: +78 %,,,,
-baja_volatilidad_kronos,2026-11-13,compra,RY.TO,5,183.6964,2.0,volatilidad 16 % anual,,,,
-momentum_kronos,2026-11-13,compra,TGT,6,145.8976,2.0,momentum 12-1: +75 %,,,,
-puntuacion_sorpresa_25_15_amplio,2026-11-13,compra,009150.KS,1,619.3988,2.0,"puntuación 1.00, tamaño x1.00",,,,
-puntuacion_sorpresa_25_15_amplio,2026-11-13,compra,4DX.AX,699,1.4292,2.0,"puntuación 1.00, tamaño x1.00",,,,
-puntuacion_sorpresa_25_15_amplio,2026-11-13,compra,402340.KS,1,546.1293,2.0,"puntuación 0.99, tamaño x1.00",,,,
-tendencia_200_kronos,2026-11-13,compra,GSK.L,44,22.724,2.0,cruza media 200,,,,
-tendencia_200_kronos,2026-11-13,compra,AVGO,3,322.6544,2.0,cruza media 200,,,,
-tendencia_200_kronos,2026-11-13,compra,ADBE,4,217.5071,2.0,cruza media 200,,,,
-puntuacion_sorpresa_25_15_amplio,2026-11-13,compra,047040.KS,129,7.7408,2.0,"puntuación 1.00, tamaño x1.00",,,,
-baja_volatilidad_kronos,2026-11-13,compra,AI.PA,5,193.5,2.0,volatilidad 18 % anual,,,,
-baja_volatilidad_kronos,2026-11-13,compra,TD.TO,8,112.1722,2.0,volatilidad 18 % anual,,,,
-baja_volatilidad_kronos,2026-11-13,compra,DUK,8,115.8349,2.0,volatilidad 18 % anual,,,,
+momentum_reserva,2026-11-13,compra,005930.KS,6,145.1822,2.0,momentum 12-1: +137 %,,,,
+momentum_kronos,2026-11-13,compra,8035.T,18,54.3646,2.0,momentum 12-1: +85 %,,,,
+azar_grandes_kronos,2026-11-13,compra,GE,3,300.7906,2.0,azar,,,,
 azar_grandes_kronos,2026-11-13,compra,RHM.DE,1,753.1,2.0,azar,,,,
 azar_grandes_kronos,2026-11-13,compra,VOW3.DE,14,67.56,2.0,azar,,,,
-pequenas_azar,2026-11-13,compra,0ABF.IL,24,41.25,2.0,pequeña al azar,,,,
-pequenas_azar,2026-11-13,compra,SVV,108,9.2306,2.0,pequeña al azar,,,,
-pequenas_azar,2026-11-13,compra,FAE.MI,289,3.45,2.0,pequeña al azar,,,,
-pequenas_azar,2026-11-13,compra,ICOS.MI,72,13.8,2.0,pequeña al azar,,,,
-azar_grandes_kronos,2026-11-13,compra,GE,3,300.7906,2.0,azar,,,,
-pequenas_azar,2026-11-13,compra,ESPE.MI,208,4.8,2.0,pequeña al azar,,,,
-pequenas_azar,2026-11-13,compra,AGMR.TO,562,1.7767,2.0,pequeña al azar,,,,
-pequenas_azar,2026-11-13,compra,CVO.TO,317,3.1536,2.0,pequeña al azar,,,,
-pequenas_azar,2026-11-13,compra,EPRX.TO,141,7.0496,2.0,pequeña al azar,,,,
-pequenas_azar,2026-11-13,compra,0AAR.IL,72,13.88,2.0,pequeña al azar,,,,
-azar_grandes_kronos,2026-11-13,compra,INFY.NS,90,11.0497,2.0,azar,,,,
-azar_grandes_kronos,2026-11-13,compra,DHL.DE,16,60.48,2.0,azar,,,,
-pequenas_azar,2026-11-13,compra,GF.MI,52,18.95,2.0,pequeña al azar,,,,
-puntuacion_sorpresa_25_15_amplio,2026-11-13,compra,SNDK,9,103.6021,2.0,"puntuación 1.00, tamaño x1.00",,,,
-azar_grandes_kronos,2026-11-13,compra,005930.KS,6,145.1822,2.0,azar,,,,
-momentum_pequenas,2026-11-13,compra,LCFS.TO,66,15.0193,2.0,momentum 12-1: +488 %,,,,
-baja_volatilidad_kronos,2026-11-13,compra,ZURN.SW,1,706.7306,2.0,volatilidad 18 % anual,,,,
-baja_volatilidad_kronos,2026-11-13,compra,CS.PA,21,46.78,2.0,volatilidad 19 % anual,,,,
-azar_grandes_kronos,2026-11-13,compra,UNH,2,369.1241,2.0,azar,,,,
-azar_grandes_kronos,2026-11-13,compra,CABK.MC,81,12.3,2.0,azar,,,,
+puntuacion_fija,2026-11-13,compra,INTC,18,54.8949,2.0,"puntuación 1.00, tamaño x1.00",,,,
 azar_grandes_kronos,2026-11-13,compra,C,8,113.3462,2.0,azar,,,,
-puntuacion_sorpresa_25_15_amplio,2026-11-13,compra,MU,1,708.3031,2.0,"puntuación 0.98, tamaño x1.00",,,,
-momentum_pequenas,2026-11-13,compra,SLG.V,274,3.6422,2.0,momentum 12-1: +738 %,,,,
-momentum_pequenas,2026-11-13,compra,BLU.V,739,1.3515,2.0,momentum 12-1: +168 %,,,,
-momentum_pequenas,2026-11-13,compra,PALI.V,401,2.4937,2.0,momentum 12-1: +199 %,,,,
-momentum_pequenas,2026-11-13,compra,CVX.PA,196,5.1,2.0,momentum 12-1: +228 %,,,,
-momentum_pequenas,2026-11-13,compra,SREMF,123,8.0722,2.0,momentum 12-1: +261 %,,,,
-momentum_pequenas,2026-11-13,compra,MAXX.CN,784,1.2754,2.0,momentum 12-1: +313 %,,,,
-momentum_pequenas,2026-11-13,compra,SCRI.NE,44,22.4052,2.0,momentum 12-1: +474 %,,,,
-momentum_pequenas,2026-11-13,compra,AGL,9,101.3374,2.0,momentum 12-1: +483 %,,,,
-momentum_pequenas,2026-11-13,compra,VSTS,77,12.8685,2.0,momentum 12-1: +168 %,,,,
-puntuacion_sorpresa_25_15_amplio,2026-11-13,compra,MRNA,4,203.5255,2.0,"puntuación 1.00, tamaño x1.00",,,,
-puntuacion_externa_amplio,2026-11-13,compra,4DX.AX,699,1.4292,2.0,"puntuación 1.00, tamaño x1.00",,,,
-momentum_semaforo,2026-11-13,compra,AMD,1,512.9222,2.0,momentum 12-1: +148 %,,,,
-puntuacion_sorpresa_25_10_amplio,2026-11-13,compra,047040.KS,129,7.7408,2.0,"puntuación 1.00, tamaño x1.00",,,,
-momentum,2026-11-13,compra,INTC,18,54.8949,2.0,momentum 12-1: +167 %,,,,
-momentum,2026-11-13,compra,AMD,1,512.9222,2.0,momentum 12-1: +148 %,,,,
-momentum,2026-11-13,compra,005930.KS,6,145.1822,2.0,momentum 12-1: +137 %,,,,
-momentum,2026-11-13,compra,EQNR.OL,26,38.2287,2.0,momentum 12-1: +97 %,,,,
-momentum,2026-11-13,compra,8035.T,18,54.3646,2.0,momentum 12-1: +85 %,,,,
-momentum_semaforo,2026-11-13,compra,005930.KS,6,145.1822,2.0,momentum 12-1: +137 %,,,,
-puntuacion_sorpresa_25_10_amplio,2026-11-13,compra,MU,1,708.3031,2.0,"puntuación 0.98, tamaño x1.00",,,,
-momentum_semaforo,2026-11-13,compra,TGT,6,145.8976,2.0,momentum 12-1: +75 %,,,,
-momentum_semaforo,2026-11-13,compra,EQNR.OL,26,38.2287,2.0,momentum 12-1: +97 %,,,,
-momentum,2026-11-13,compra,TXN,3,282.1484,2.0,momentum 12-1: +81 %,,,,
-momentum,2026-11-13,compra,SU.TO,15,63.1992,2.0,momentum 12-1: +78 %,,,,
-momentum,2026-11-13,compra,REP.MC,33,30.13,2.0,momentum 12-1: +78 %,,,,
-momentum,2026-11-13,compra,TGT,6,145.8976,2.0,momentum 12-1: +75 %,,,,
-puntuacion_sorpresa_25_10_amplio,2026-11-13,compra,009150.KS,1,619.3988,2.0,"puntuación 1.00, tamaño x1.00",,,,
-puntuacion_sorpresa_25_10_amplio,2026-11-13,compra,4DX.AX,699,1.4292,2.0,"puntuación 1.00, tamaño x1.00",,,,
-momentum_semaforo,2026-11-13,compra,REP.MC,33,30.13,2.0,momentum 12-1: +78 %,,,,
-momentum_kronos,2026-11-13,compra,SU.TO,15,63.1992,2.0,momentum 12-1: +78 %,,,,
-momentum_semaforo,2026-11-13,compra,SU.TO,15,63.1992,2.0,momentum 12-1: +78 %,,,,
-momentum_semaforo,2026-11-13,compra,8035.T,18,54.3646,2.0,momentum 12-1: +85 %,,,,
-momentum_semaforo,2026-11-13,compra,TXN,3,282.1484,2.0,momentum 12-1: +81 %,,,,
-puntuacion_sorpresa_25_10_amplio,2026-11-13,compra,402340.KS,1,546.1293,2.0,"puntuación 0.99, tamaño x1.00",,,,
-momentum_kronos,2026-11-13,compra,MU,1,708.3031,2.0,momentum 12-1: +291 %,,,,
-momentum,2026-11-13,compra,MU,1,708.3031,2.0,momentum 12-1: +291 %,,,,
-puntuacion_sorpresa_25_10_amplio,2026-11-13,compra,SNDK,9,103.6021,2.0,"puntuación 1.00, tamaño x1.00",,,,
-momentum_kronos,2026-11-13,compra,TXN,3,282.1484,2.0,momentum 12-1: +81 %,,,,
-momentum_kronos,2026-11-13,compra,8035.T,18,54.3646,2.0,momentum 12-1: +85 %,,,,
 momentum_kronos,2026-11-13,compra,EQNR.OL,26,38.2287,2.0,momentum 12-1: +97 %,,,,
 momentum_kronos,2026-11-13,compra,005930.KS,6,145.1822,2.0,momentum 12-1: +137 %,,,,
-momentum_semaforo,2026-11-13,compra,INTC,18,54.8949,2.0,momentum 12-1: +167 %,,,,
 momentum_kronos,2026-11-13,compra,AMD,1,512.9222,2.0,momentum 12-1: +148 %,,,,
+momentum_kronos,2026-11-13,compra,INTC,18,54.8949,2.0,momentum 12-1: +167 %,,,,
 kronos_prevision,2026-11-13,compra,RHM.DE,1,753.1,2.0,Kronos prevé +29.9 % en 10 sesiones,,,,
 kronos_prevision,2026-11-13,compra,STLAM.MI,284,3.52,2.0,Kronos prevé +25.9 % en 10 sesiones,,,,
 kronos_prevision,2026-11-13,compra,9984.T,47,21.1594,2.0,Kronos prevé +19.2 % en 10 sesiones,,,,
 kronos_prevision,2026-11-13,compra,KER.PA,5,186.56,2.0,Kronos prevé +18.0 % en 10 sesiones,,,,
 kronos_prevision,2026-11-13,compra,005930.KS,6,145.1822,2.0,Kronos prevé +16.0 % en 10 sesiones,,,,
 kronos_prevision,2026-11-13,compra,BA,6,155.1916,2.0,Kronos prevé +14.8 % en 10 sesiones,,,,
-momentum_kronos,2026-11-13,compra,INTC,18,54.8949,2.0,momentum 12-1: +167 %,,,,
-momentum_semaforo,2026-11-13,compra,MU,1,708.3031,2.0,momentum 12-1: +291 %,,,,
-kronos_prevision,2026-11-13,compra,7974.T,20,48.2908,2.0,Kronos prevé +11.4 % en 10 sesiones,,,,
-puntuacion_sorpresa_25_10_amplio,2026-11-13,compra,010060.KS,7,133.1063,2.0,"puntuación 0.99, tamaño x1.00",,,,
-puntuacion_sorpresa_25_10_amplio,2026-11-13,compra,LITE,1,554.7405,2.0,"puntuación 0.99, tamaño x1.00",,,,
-kronos_prevision,2026-11-13,compra,CSCO,10,90.9213,2.0,Kronos prevé +10.0 % en 10 sesiones,,,,
 kronos_prevision,2026-11-13,compra,K.TO,53,18.6806,2.0,Kronos prevé +13.4 % en 10 sesiones,,,,
-puntuacion_sorpresa_25_10_amplio,2026-11-13,compra,5801.T,74,13.3647,2.0,"puntuación 0.99, tamaño x1.00",,,,
+kronos_prevision,2026-11-13,compra,7974.T,20,48.2908,2.0,Kronos prevé +11.4 % en 10 sesiones,,,,
 kronos_prevision,2026-11-13,compra,CAT,1,553.7722,2.0,Kronos prevé +10.3 % en 10 sesiones,,,,
+kronos_prevision,2026-11-13,compra,CSCO,10,90.9213,2.0,Kronos prevé +10.0 % en 10 sesiones,,,,
+momentum_kronos,2026-11-13,compra,MU,1,708.3031,2.0,momentum 12-1: +291 %,,,,
+pequenas_azar,2026-11-13,compra,0ABF.IL,24,41.25,2.0,pequeña al azar,,,,
+pequenas_azar,2026-11-13,compra,SVV,108,9.2306,2.0,pequeña al azar,,,,
+pequenas_azar,2026-11-13,compra,FAE.MI,289,3.45,2.0,pequeña al azar,,,,
+puntuacion_fija,2026-11-13,compra,NOKIA.HE,133,7.516,2.0,"puntuación 0.92, tamaño x1.00",,,,
+momentum_kronos,2026-11-13,compra,TXN,3,282.1484,2.0,momentum 12-1: +81 %,,,,
+momentum_pequenas,2026-11-13,compra,VSTS,77,12.8685,2.0,momentum 12-1: +168 %,,,,
+azar_grandes_kronos,2026-11-13,compra,005930.KS,6,145.1822,2.0,azar,,,,
+puntuacion_fija,2026-11-13,compra,MU,1,708.3031,2.0,"puntuación 1.00, tamaño x1.00",,,,
+puntuacion_fija,2026-11-13,compra,IFX.DE,19,51.21,2.0,"puntuación 0.93, tamaño x1.00",,,,
+puntuacion_fija,2026-11-13,compra,FCX,18,54.3247,2.0,"puntuación 0.94, tamaño x1.00",,,,
+momentum_reserva,2026-11-13,compra,EQNR.OL,26,38.2287,2.0,momentum 12-1: +97 %,,,,
+tendencia_200_kronos,2026-11-13,compra,INFY.NS,90,11.0497,2.0,cruza media 200,,,,
+tendencia_200_kronos,2026-11-13,compra,ADBE,4,217.5071,2.0,cruza media 200,,,,
+tendencia_200_kronos,2026-11-13,compra,FER.MC,18,55.36,2.0,cruza media 200,,,,
+tendencia_200_kronos,2026-11-13,compra,AVGO,3,322.6544,2.0,cruza media 200,,,,
+tendencia_200_kronos,2026-11-13,compra,GSK.L,44,22.724,2.0,cruza media 200,,,,
+puntuacion_fija,2026-11-13,compra,8035.T,18,54.3646,2.0,"puntuación 0.98, tamaño x1.00",,,,
+puntuacion_fija,2026-11-13,compra,AMD,1,512.9222,2.0,"puntuación 0.99, tamaño x1.00",,,,
+momentum_pequenas,2026-11-13,compra,CVX.PA,196,5.1,2.0,momentum 12-1: +228 %,,,,
+momentum_pequenas,2026-11-13,compra,SREMF,123,8.0722,2.0,momentum 12-1: +261 %,,,,
+puntuacion_fija,2026-11-13,compra,005930.KS,6,145.1822,2.0,"puntuación 0.99, tamaño x1.00",,,,
+momentum_pequenas,2026-11-13,compra,MAXX.CN,784,1.2754,2.0,momentum 12-1: +313 %,,,,
+momentum_pequenas,2026-11-13,compra,SCRI.NE,44,22.4052,2.0,momentum 12-1: +474 %,,,,
+momentum_pequenas,2026-11-13,compra,AGL,9,101.3374,2.0,momentum 12-1: +483 %,,,,
+momentum_pequenas,2026-11-13,compra,LCFS.TO,66,15.0193,2.0,momentum 12-1: +488 %,,,,
+momentum_kronos,2026-11-13,compra,TGT,6,145.8976,2.0,momentum 12-1: +75 %,,,,
+momentum_kronos,2026-11-13,compra,REP.MC,33,30.13,2.0,momentum 12-1: +78 %,,,,
+momentum_kronos,2026-11-13,compra,SU.TO,15,63.1992,2.0,momentum 12-1: +78 %,,,,
+puntuacion_tamano,2026-11-13,compra,INTC,36,54.8949,2.0,"puntuación 1.00, tamaño x1.99",,,,
+puntuacion_tamano,2026-11-13,compra,MU,2,708.3031,2.0,"puntuación 1.00, tamaño x1.99",,,,
+puntuacion_tamano,2026-11-13,compra,005930.KS,13,145.1822,2.0,"puntuación 0.99, tamaño x1.96",,,,
+puntuacion_tamano,2026-11-13,compra,AMD,3,512.9222,2.0,"puntuación 0.99, tamaño x1.96",,,,
+puntuacion_tamano,2026-11-13,compra,8035.T,35,54.3646,2.0,"puntuación 0.98, tamaño x1.93",,,,
+momentum_pequenas,2026-11-13,compra,SLG.V,274,3.6422,2.0,momentum 12-1: +738 %,,,,
+momentum,2026-11-13,compra,MU,1,708.3031,2.0,momentum 12-1: +291 %,,,,
+momentum_pequenas,2026-11-13,compra,PALI.V,401,2.4937,2.0,momentum 12-1: +199 %,,,,
+momentum,2026-11-13,compra,AMD,1,512.9222,2.0,momentum 12-1: +148 %,,,,
+momentum,2026-11-13,compra,INTC,18,54.8949,2.0,momentum 12-1: +167 %,,,,
+momentum_semaforo,2026-11-13,compra,EQNR.OL,26,38.2287,2.0,momentum 12-1: +97 %,,,,
+momentum_semaforo,2026-11-13,compra,8035.T,18,54.3646,2.0,momentum 12-1: +85 %,,,,
+momentum_semaforo,2026-11-13,compra,TXN,3,282.1484,2.0,momentum 12-1: +81 %,,,,
+pequenas_azar,2026-11-13,compra,CVO.TO,317,3.1536,2.0,pequeña al azar,,,,
+pequenas_azar,2026-11-13,compra,EPRX.TO,141,7.0496,2.0,pequeña al azar,,,,
+momentum_semaforo,2026-11-13,compra,SU.TO,15,63.1992,2.0,momentum 12-1: +78 %,,,,
+baja_volatilidad_kronos,2026-11-13,compra,RY.TO,5,183.6964,2.0,volatilidad 16 % anual,,,,
+momentum_semaforo,2026-11-13,compra,REP.MC,33,30.13,2.0,momentum 12-1: +78 %,,,,
+momentum_semaforo,2026-11-13,compra,TGT,6,145.8976,2.0,momentum 12-1: +75 %,,,,
+baja_volatilidad_kronos,2026-11-13,compra,AI.PA,5,193.5,2.0,volatilidad 18 % anual,,,,
+pequenas_azar,2026-11-13,compra,0AAR.IL,72,13.88,2.0,pequeña al azar,,,,
+azar_grandes_kronos,2026-11-13,compra,INFY.NS,90,11.0497,2.0,azar,,,,
+azar_grandes_kronos,2026-11-13,compra,DHL.DE,16,60.48,2.0,azar,,,,
+baja_volatilidad_kronos,2026-11-13,compra,TD.TO,8,112.1722,2.0,volatilidad 18 % anual,,,,
+baja_volatilidad_kronos,2026-11-13,compra,DUK,8,115.8349,2.0,volatilidad 18 % anual,,,,
+baja_volatilidad_kronos,2026-11-13,compra,ZURN.SW,1,706.7306,2.0,volatilidad 18 % anual,,,,
+baja_volatilidad_kronos,2026-11-13,compra,CS.PA,21,46.78,2.0,volatilidad 19 % anual,,,,
+momentum_pequenas_kronos,2026-11-13,compra,BLU.V,739,1.3515,2.0,momentum 12-1: +168 %,,,,
+momentum_pequenas_kronos,2026-11-13,compra,VSTS,77,12.8685,2.0,momentum 12-1: +168 %,,,,
+azar_grandes_kronos,2026-11-13,compra,UNH,2,369.1241,2.0,azar,,,,
+azar_grandes_kronos,2026-11-13,compra,CABK.MC,81,12.3,2.0,azar,,,,
+momentum_reserva,2026-11-13,compra,MU,1,708.3031,2.0,momentum 12-1: +291 %,,,,
+momentum_reserva,2026-11-13,compra,INTC,18,54.8949,2.0,momentum 12-1: +167 %,,,,
+momentum_reserva,2026-11-13,compra,AMD,1,512.9222,2.0,momentum 12-1: +148 %,,,,
+momentum_semaforo,2026-11-13,compra,AMD,1,512.9222,2.0,momentum 12-1: +148 %,,,,
+momentum_semaforo,2026-11-13,compra,INTC,18,54.8949,2.0,momentum 12-1: +167 %,,,,
+momentum_semaforo,2026-11-13,compra,005930.KS,6,145.1822,2.0,momentum 12-1: +137 %,,,,
+baja_volatilidad_kronos,2026-11-13,compra,BRK-B,1,536.1888,2.0,volatilidad 16 % anual,,,,
+momentum,2026-11-13,compra,005930.KS,6,145.1822,2.0,momentum 12-1: +137 %,,,,
+momentum,2026-11-13,compra,EQNR.OL,26,38.2287,2.0,momentum 12-1: +97 %,,,,
+momentum,2026-11-13,compra,8035.T,18,54.3646,2.0,momentum 12-1: +85 %,,,,
+momentum,2026-11-13,compra,TXN,3,282.1484,2.0,momentum 12-1: +81 %,,,,
+momentum,2026-11-13,compra,SU.TO,15,63.1992,2.0,momentum 12-1: +78 %,,,,
+momentum_pequenas,2026-11-13,compra,BLU.V,739,1.3515,2.0,momentum 12-1: +168 %,,,,
+momentum_semaforo,2026-11-13,compra,MU,1,708.3031,2.0,momentum 12-1: +291 %,,,,
+momentum,2026-11-13,compra,REP.MC,33,30.13,2.0,momentum 12-1: +78 %,,,,
+momentum,2026-11-13,compra,TGT,6,145.8976,2.0,momentum 12-1: +75 %,,,,
+puntuacion_fija,2026-11-13,compra,TXN,3,282.1484,2.0,"puntuación 0.93, tamaño x1.00",,,,
+pequenas_azar,2026-11-13,compra,ICOS.MI,72,13.8,2.0,pequeña al azar,,,,
+baja_volatilidad_kronos,2026-11-13,compra,RED.MC,63,15.87,2.0,volatilidad 16 % anual,,,,
+baja_volatilidad_kronos,2026-11-13,compra,IBE.MC,42,23.34,2.0,volatilidad 15 % anual,,,,
+pequenas_azar,2026-11-13,compra,AGMR.TO,562,1.7767,2.0,pequeña al azar,,,,
+pequenas_azar,2026-11-13,compra,GF.MI,52,18.95,2.0,pequeña al azar,,,,
+baja_volatilidad_kronos,2026-11-13,compra,0941.HK,107,9.2643,2.0,volatilidad 13 % anual,,,,
+pequenas_azar,2026-11-13,compra,ESPE.MI,208,4.8,2.0,pequeña al azar,,,,
+momentum_pequenas,2026-11-16,venta,MAXX.CN,784,1.0203,2.0,stop fase 1,,-203.98,-20.0,2026-11-13
+tendencia_200,2026-11-16,compra,GS,1,822.2227,2.0,cruza media 200,,,,
 momentum_pequenas_kronos,2026-11-16,venta,MAXX.CN,784,1.0203,2.0,stop fase 1,,-203.98,-20.0,2026-11-13
 tendencia_200,2026-11-16,compra,AD.AS,27,36.13,2.0,cruza media 200,,,,
+tendencia_200,2026-11-16,compra,EL.PA,5,184.3,2.0,cruza media 200,,,,
 tendencia_200_kronos,2026-11-16,compra,GS,1,822.2227,2.0,cruza media 200,,,,
-momentum_pequenas,2026-11-16,venta,MAXX.CN,784,1.0203,2.0,stop fase 1,,-203.98,-20.0,2026-11-13
 tendencia_200_kronos,2026-11-16,compra,AD.AS,27,36.13,2.0,cruza media 200,,,,
 tendencia_200_kronos,2026-11-16,compra,EL.PA,5,184.3,2.0,cruza media 200,,,,
-tendencia_200,2026-11-16,compra,GS,1,822.2227,2.0,cruza media 200,,,,
-tendencia_200,2026-11-16,compra,EL.PA,5,184.3,2.0,cruza media 200,,,,
-puntuacion_fija_amplio,2026-11-17,venta,5801.T,74,10.6918,2.0,stop fase 1,,-201.8,-20.0,2026-11-13
-momentum_pequenas,2026-11-17,compra,TLRY.TO,426,2.1242,2.0,momentum 12-1: +176 %,,,,
-puntuacion_sorpresa_amplio,2026-11-17,venta,5801.T,74,10.6918,2.0,stop fase 1,,-201.8,-20.0,2026-11-13
-maximo_52s_kronos,2026-11-17,compra,PG,6,155.7892,2.0,"máximo 52 semanas, volumen x1.6",,,,
-momentum_amplio,2026-11-17,venta,5801.T,74,10.6918,2.0,stop fase 1,,-201.8,-20.0,2026-11-13
-tendencia_200,2026-11-17,compra,NOVO-B.CO,26,37.9681,2.0,cruza media 200,,,,
-puntuacion_tamano,2026-11-17,compra,FCX,25,50.5265,2.0,"puntuación 0.95, tamaño x1.85",,,,
-azar_grandes_kronos,2026-11-17,compra,RY.TO,5,180.1918,2.0,azar,,,,
-azar_grandes,2026-11-17,compra,RY.TO,5,180.1918,2.0,azar,,,,
-momentum_semaforo_amplio,2026-11-17,venta,5801.T,74,10.6918,2.0,stop fase 1,,-201.8,-20.0,2026-11-13
-momentum_pequenas_kronos,2026-11-17,compra,TLRY.TO,426,2.1242,2.0,momentum 12-1: +176 %,,,,
-tendencia_200,2026-11-17,compra,0005.HK,62,16.0504,2.0,cruza media 200,,,,
-tendencia_200_kronos,2026-11-17,compra,0005.HK,62,16.0504,2.0,cruza media 200,,,,
-maximo_52s,2026-11-17,compra,DUK,8,117.6375,2.0,"máximo 52 semanas, volumen x1.5",,,,
-momentum_reserva_amplio,2026-11-17,venta,5801.T,74,10.6918,2.0,stop fase 1,,-201.8,-20.0,2026-11-13
 maximo_52s,2026-11-17,compra,PG,6,155.7892,2.0,"máximo 52 semanas, volumen x1.6",,,,
-maximo_52s_kronos,2026-11-17,compra,DUK,8,117.6375,2.0,"máximo 52 semanas, volumen x1.5",,,,
+puntuacion_fija_amplio,2026-11-17,venta,5801.T,74,10.6918,2.0,stop fase 1,,-201.8,-20.0,2026-11-13
+maximo_52s,2026-11-17,compra,DUK,8,117.6375,2.0,"máximo 52 semanas, volumen x1.5",,,,
+tendencia_200_kronos,2026-11-17,compra,0005.HK,62,16.0504,2.0,cruza media 200,,,,
+momentum_pequenas,2026-11-17,compra,TLRY.TO,426,2.1242,2.0,momentum 12-1: +176 %,,,,
 momentum_analistas_amplio,2026-11-17,venta,5801.T,74,10.6918,2.0,stop fase 1,,-201.8,-20.0,2026-11-13
 tendencia_200_kronos,2026-11-17,compra,NOVO-B.CO,26,37.9681,2.0,cruza media 200,,,,
+momentum_semaforo_amplio,2026-11-17,venta,5801.T,74,10.6918,2.0,stop fase 1,,-201.8,-20.0,2026-11-13
+momentum_amplio,2026-11-17,venta,5801.T,74,10.6918,2.0,stop fase 1,,-201.8,-20.0,2026-11-13
+maximo_52s_kronos,2026-11-17,compra,PG,6,155.7892,2.0,"máximo 52 semanas, volumen x1.6",,,,
+azar_grandes_kronos,2026-11-17,compra,RY.TO,5,180.1918,2.0,azar,,,,
+momentum_reserva_amplio,2026-11-17,venta,5801.T,74,10.6918,2.0,stop fase 1,,-201.8,-20.0,2026-11-13
+puntuacion_tamano,2026-11-17,compra,FCX,25,50.5265,2.0,"puntuación 0.95, tamaño x1.85",,,,
+momentum_pequenas_kronos,2026-11-17,compra,TLRY.TO,426,2.1242,2.0,momentum 12-1: +176 %,,,,
+tendencia_200,2026-11-17,compra,0005.HK,62,16.0504,2.0,cruza media 200,,,,
+puntuacion_sorpresa_amplio,2026-11-17,venta,5801.T,74,10.6918,2.0,stop fase 1,,-201.8,-20.0,2026-11-13
+azar_grandes,2026-11-17,compra,RY.TO,5,180.1918,2.0,azar,,,,
+tendencia_200,2026-11-17,compra,NOVO-B.CO,26,37.9681,2.0,cruza media 200,,,,
+maximo_52s_kronos,2026-11-17,compra,DUK,8,117.6375,2.0,"máximo 52 semanas, volumen x1.5",,,,
 momentum_analistas_amplio,2026-11-18,venta,4004.T,12,64.8934,2.0,stop fase 1,,-198.68,-20.0,2026-11-13
-momentum_pequenas_kronos,2026-11-18,venta,AGL,9,84.7175,2.0,stop fase 1,,-153.58,-16.4,2026-11-13
-momentum_pequenas_kronos,2026-11-18,venta,SREMF,123,6.4578,2.0,stop fase 1,,-202.58,-20.0,2026-11-13
-pequenas_azar,2026-11-18,venta,EPRX.TO,141,5.9138,2.0,stop fase 1,,-164.15,-16.11,2026-11-13
-momentum_pequenas_kronos,2026-11-18,venta,PALI.V,401,2.066,2.0,stop fase 1,,-175.5,-17.15,2026-11-13
+momentum_pequenas,2026-11-18,venta,SREMF,123,6.4578,2.0,stop fase 1,,-202.58,-20.0,2026-11-13
 pequenas_azar_kronos,2026-11-18,venta,EPRX.TO,141,5.9138,2.0,stop fase 1,,-164.15,-16.11,2026-11-13
 momentum_pequenas,2026-11-18,venta,AGL,9,84.7175,2.0,stop fase 1,,-153.58,-16.4,2026-11-13
-momentum_pequenas,2026-11-18,venta,SREMF,123,6.4578,2.0,stop fase 1,,-202.58,-20.0,2026-11-13
+momentum_pequenas_kronos,2026-11-18,venta,PALI.V,401,2.066,2.0,stop fase 1,,-175.5,-17.15,2026-11-13
+momentum_pequenas_kronos,2026-11-18,venta,SREMF,123,6.4578,2.0,stop fase 1,,-202.58,-20.0,2026-11-13
+momentum_pequenas_kronos,2026-11-18,venta,AGL,9,84.7175,2.0,stop fase 1,,-153.58,-16.4,2026-11-13
+pequenas_azar,2026-11-18,venta,EPRX.TO,141,5.9138,2.0,stop fase 1,,-164.15,-16.11,2026-11-13
 momentum_pequenas,2026-11-18,venta,PALI.V,401,2.066,2.0,stop fase 1,,-175.5,-17.15,2026-11-13
-rebote,2026-11-19,compra,NKE,30,32.5829,2.0,"rebote, caída 79 % desde máximo 5 años",,,,
-momentum_analistas_amplio,2026-11-19,venta,0992.HK,456,1.7509,2.0,stop fase 1,,-203.6,-20.0,2026-11-13
-maximo_52s_kronos,2026-11-19,compra,MEDZ.XC,8,124.4854,2.0,"máximo 52 semanas, volumen x2.6",,,,
-maximo_52s,2026-11-19,compra,CY4.MI,84,11.9,2.0,"máximo 52 semanas, volumen x2.7",,,,
-maximo_52s,2026-11-19,compra,TGT,6,152.1781,2.0,"máximo 52 semanas, volumen x3.2",,,,
-maximo_52s_kronos,2026-11-19,compra,CY4.MI,84,11.9,2.0,"máximo 52 semanas, volumen x2.7",,,,
 rebote_kronos,2026-11-19,compra,NKE,30,32.5829,2.0,"rebote, caída 79 % desde máximo 5 años",,,,
+maximo_52s,2026-11-19,compra,TGT,6,152.1781,2.0,"máximo 52 semanas, volumen x3.2",,,,
 maximo_52s,2026-11-19,compra,MEDZ.XC,8,124.4854,2.0,"máximo 52 semanas, volumen x2.6",,,,
-azar_grandes,2026-11-19,venta,UNH,2,298.9749,2.0,stop fase 1,,-144.3,-19.0,2026-11-13
-azar_grandes_kronos,2026-11-19,venta,UNH,2,298.9749,2.0,stop fase 1,,-144.3,-19.0,2026-11-13
 maximo_52s_kronos,2026-11-19,compra,TGT,6,152.1781,2.0,"máximo 52 semanas, volumen x3.2",,,,
+azar_grandes,2026-11-19,venta,UNH,2,298.9749,2.0,stop fase 1,,-144.3,-19.0,2026-11-13
+momentum_analistas_amplio,2026-11-19,venta,0992.HK,456,1.7509,2.0,stop fase 1,,-203.6,-20.0,2026-11-13
+maximo_52s_kronos,2026-11-19,compra,CY4.MI,84,11.9,2.0,"máximo 52 semanas, volumen x2.7",,,,
+maximo_52s_kronos,2026-11-19,compra,MEDZ.XC,8,124.4854,2.0,"máximo 52 semanas, volumen x2.6",,,,
+azar_grandes_kronos,2026-11-19,venta,UNH,2,298.9749,2.0,stop fase 1,,-144.3,-19.0,2026-11-13
+maximo_52s,2026-11-19,compra,CY4.MI,84,11.9,2.0,"máximo 52 semanas, volumen x2.7",,,,
+rebote,2026-11-19,compra,NKE,30,32.5829,2.0,"rebote, caída 79 % desde máximo 5 años",,,,
 puntuacion_sorpresa_25_10_amplio,2026-11-20,venta,5801.T,74,10.0075,2.0,stop fase 1,,-252.43,-25.12,2026-11-13
-puntuacion_sorpresa_25_15_amplio,2026-11-20,venta,5801.T,74,10.0075,2.0,stop fase 1,,-252.43,-25.12,2026-11-13
-puntuacion_sorpresa_amplio,2026-11-20,venta,LITE,1,443.7924,2.0,stop fase 1,,-114.95,-20.0,2026-11-13
-puntuacion_externa_amplio,2026-11-20,venta,LITE,1,443.7924,2.0,stop fase 1,,-114.95,-20.0,2026-11-13
-puntuacion_sorpresa_25_10_amplio,2026-11-20,venta,LITE,1,416.0554,2.0,stop fase 1,,-142.69,-25.0,2026-11-13
-puntuacion_externa_amplio,2026-11-20,venta,SNDK,9,82.0258,2.0,stop fase 1,,-198.19,-20.83,2026-11-13
-puntuacion_sorpresa_25_15_amplio,2026-11-20,venta,SNDK,9,77.7016,2.0,stop fase 1,,-237.1,-25.0,2026-11-13
 puntuacion_sorpresa_25_15_amplio,2026-11-20,venta,LITE,1,416.0554,2.0,stop fase 1,,-142.69,-25.0,2026-11-13
-puntuacion_sorpresa_amplio,2026-11-20,venta,SNDK,9,82.0258,2.0,stop fase 1,,-198.19,-20.83,2026-11-13
-puntuacion_externa_amplio,2026-11-20,venta,MRVL,6,116.9932,2.0,stop fase 1,,-179.49,-20.0,2026-11-13
-puntuacion_externa_amplio,2026-11-20,venta,MU,1,566.6425,2.0,stop fase 1,,-145.66,-20.0,2026-11-13
+puntuacion_sorpresa_25_15_amplio,2026-11-20,venta,5801.T,74,10.0075,2.0,stop fase 1,,-252.43,-25.12,2026-11-13
 puntuacion_sorpresa_amplio,2026-11-20,venta,MU,1,566.6425,2.0,stop fase 1,,-145.66,-20.0,2026-11-13
+puntuacion_externa_amplio,2026-11-20,venta,MRVL,6,116.9932,2.0,stop fase 1,,-179.49,-20.0,2026-11-13
+puntuacion_sorpresa_amplio,2026-11-20,venta,LITE,1,443.7924,2.0,stop fase 1,,-114.95,-20.0,2026-11-13
+puntuacion_externa_amplio,2026-11-20,venta,SNDK,9,82.0258,2.0,stop fase 1,,-198.19,-20.83,2026-11-13
+puntuacion_sorpresa_amplio,2026-11-20,venta,SNDK,9,82.0258,2.0,stop fase 1,,-198.19,-20.83,2026-11-13
+puntuacion_externa_amplio,2026-11-20,venta,LITE,1,443.7924,2.0,stop fase 1,,-114.95,-20.0,2026-11-13
+puntuacion_externa_amplio,2026-11-20,venta,MU,1,566.6425,2.0,stop fase 1,,-145.66,-20.0,2026-11-13
+pequenas_azar,2026-11-20,venta,AGMR.TO,562,1.3859,2.0,stop fase 1,,-223.64,-22.0,2026-11-13
 puntuacion_sorpresa_25_10_amplio,2026-11-20,venta,SNDK,9,77.7016,2.0,stop fase 1,,-237.1,-25.0,2026-11-13
-puntuacion_fija_amplio,2026-11-20,venta,LITE,1,443.7924,2.0,stop fase 1,,-114.95,-20.0,2026-11-13
-momentum_externa_amplio,2026-11-20,venta,DELL,3,266.0655,2.0,stop fase 1,,-203.55,-20.0,2026-11-13
+puntuacion_sorpresa_25_10_amplio,2026-11-20,venta,LITE,1,416.0554,2.0,stop fase 1,,-142.69,-25.0,2026-11-13
+puntuacion_sorpresa_25_15_amplio,2026-11-20,venta,SNDK,9,77.7016,2.0,stop fase 1,,-237.1,-25.0,2026-11-13
+momentum_pequenas,2026-11-20,venta,BLU.V,739,1.0807,2.0,stop fase 1,,-204.14,-20.04,2026-11-13
+puntuacion_fija,2026-11-20,venta,FCX,18,43.4598,2.0,stop fase 1,,-199.57,-20.0,2026-11-13
+momentum_semaforo_amplio,2026-11-20,venta,MU,1,566.6425,2.0,stop fase 1,,-145.66,-20.0,2026-11-13
+momentum_reserva_amplio,2026-11-20,venta,SNDK,9,82.0258,2.0,stop fase 1,,-198.19,-20.83,2026-11-13
+momentum,2026-11-20,venta,AMD,1,410.3378,2.0,stop fase 1,,-106.58,-20.0,2026-11-13
+momentum_pequenas_kronos,2026-11-20,venta,TLRY.TO,426,1.7095,2.0,stop fase 1,,-180.64,-19.52,2026-11-17
+momentum_kronos,2026-11-20,venta,AMD,1,410.3378,2.0,stop fase 1,,-106.58,-20.0,2026-11-13
+momentum_kronos,2026-11-20,venta,MU,1,566.6425,2.0,stop fase 1,,-145.66,-20.0,2026-11-13
+puntuacion_tamano,2026-11-20,venta,MU,2,566.6425,2.0,stop fase 1,,-287.32,-20.0,2026-11-13
+puntuacion_tamano,2026-11-20,venta,AMD,3,410.3378,2.0,stop fase 1,,-311.75,-20.0,2026-11-13
+momentum_reserva_amplio,2026-11-20,venta,MU,1,566.6425,2.0,stop fase 1,,-145.66,-20.0,2026-11-13
+momentum_semaforo_amplio,2026-11-20,venta,LITE,1,443.7924,2.0,stop fase 1,,-114.95,-20.0,2026-11-13
+momentum_pequenas,2026-11-20,venta,TLRY.TO,426,1.7095,2.0,stop fase 1,,-180.64,-19.52,2026-11-17
+momentum_semaforo_amplio,2026-11-20,venta,SNDK,9,82.0258,2.0,stop fase 1,,-198.19,-20.83,2026-11-13
+kronos_prevision,2026-11-20,venta,9984.T,47,16.9275,2.0,stop fase 1,,-202.9,-20.0,2026-11-13
+momentum_amplio,2026-11-20,venta,LITE,1,443.7924,2.0,stop fase 1,,-114.95,-20.0,2026-11-13
+momentum_amplio,2026-11-20,venta,DELL,3,266.0655,2.0,stop fase 1,,-203.55,-20.0,2026-11-13
 momentum_amplio,2026-11-20,venta,MU,1,566.6425,2.0,stop fase 1,,-145.66,-20.0,2026-11-13
 momentum_amplio,2026-11-20,venta,SNDK,9,82.0258,2.0,stop fase 1,,-198.19,-20.83,2026-11-13
-momentum_externa_amplio,2026-11-20,venta,LITE,1,443.7924,2.0,stop fase 1,,-114.95,-20.0,2026-11-13
-momentum_reserva,2026-11-20,venta,MU,1,566.6425,2.0,stop fase 1,,-145.66,-20.0,2026-11-13
-momentum_pequenas_kronos,2026-11-20,venta,BLU.V,739,1.0807,2.0,stop fase 1,,-204.14,-20.04,2026-11-13
-momentum_pequenas_kronos,2026-11-20,venta,TLRY.TO,426,1.7095,2.0,stop fase 1,,-180.64,-19.52,2026-11-17
-momentum_semaforo,2026-11-20,venta,AMD,1,410.3378,2.0,stop fase 1,,-106.58,-20.0,2026-11-13
-momentum_semaforo,2026-11-20,venta,MU,1,566.6425,2.0,stop fase 1,,-145.66,-20.0,2026-11-13
-momentum,2026-11-20,venta,AMD,1,410.3378,2.0,stop fase 1,,-106.58,-20.0,2026-11-13
-momentum,2026-11-20,venta,MU,1,566.6425,2.0,stop fase 1,,-145.66,-20.0,2026-11-13
-kronos_prevision,2026-11-20,venta,9984.T,47,16.9275,2.0,stop fase 1,,-202.9,-20.0,2026-11-13
-puntuacion_tamano,2026-11-20,venta,AMD,3,410.3378,2.0,stop fase 1,,-311.75,-20.0,2026-11-13
-puntuacion_tamano,2026-11-20,venta,MU,2,566.6425,2.0,stop fase 1,,-287.32,-20.0,2026-11-13
-momentum_kronos,2026-11-20,venta,MU,1,566.6425,2.0,stop fase 1,,-145.66,-20.0,2026-11-13
-momentum_kronos,2026-11-20,venta,AMD,1,410.3378,2.0,stop fase 1,,-106.58,-20.0,2026-11-13
-puntuacion_fija,2026-11-20,venta,FCX,18,43.4598,2.0,stop fase 1,,-199.57,-20.0,2026-11-13
+momentum_semaforo_amplio,2026-11-20,venta,DELL,3,266.0655,2.0,stop fase 1,,-203.55,-20.0,2026-11-13
+pequenas_azar_kronos,2026-11-20,venta,AGMR.TO,562,1.3859,2.0,stop fase 1,,-223.64,-22.0,2026-11-13
+momentum_reserva_amplio,2026-11-20,venta,DELL,3,266.0655,2.0,stop fase 1,,-203.55,-20.0,2026-11-13
 puntuacion_fija,2026-11-20,venta,AMD,1,410.3378,2.0,stop fase 1,,-106.58,-20.0,2026-11-13
-puntuacion_fija,2026-11-20,venta,MU,1,566.6425,2.0,stop fase 1,,-145.66,-20.0,2026-11-13
-momentum_pequenas,2026-11-20,venta,TLRY.TO,426,1.7095,2.0,stop fase 1,,-180.64,-19.52,2026-11-17
-momentum_pequenas,2026-11-20,venta,BLU.V,739,1.0807,2.0,stop fase 1,,-204.14,-20.04,2026-11-13
-pequenas_azar,2026-11-20,venta,AGMR.TO,562,1.3859,2.0,stop fase 1,,-223.64,-22.0,2026-11-13
-momentum_amplio,2026-11-20,venta,DELL,3,266.0655,2.0,stop fase 1,,-203.55,-20.0,2026-11-13
-momentum_amplio,2026-11-20,venta,LITE,1,443.7924,2.0,stop fase 1,,-114.95,-20.0,2026-11-13
-momentum_reserva,2026-11-20,venta,AMD,1,410.3378,2.0,stop fase 1,,-106.58,-20.0,2026-11-13
-momentum_semaforo_amplio,2026-11-20,venta,SNDK,9,82.0258,2.0,stop fase 1,,-198.19,-20.83,2026-11-13
+momentum_externa_amplio,2026-11-20,venta,LITE,1,443.7924,2.0,stop fase 1,,-114.95,-20.0,2026-11-13
+momentum_externa_amplio,2026-11-20,venta,DELL,3,266.0655,2.0,stop fase 1,,-203.55,-20.0,2026-11-13
 momentum_externa_amplio,2026-11-20,venta,MU,1,566.6425,2.0,stop fase 1,,-145.66,-20.0,2026-11-13
 momentum_externa_amplio,2026-11-20,venta,SNDK,9,82.0258,2.0,stop fase 1,,-198.19,-20.83,2026-11-13
 momentum_analistas_amplio,2026-11-20,venta,MU,1,566.6425,2.0,stop fase 1,,-145.66,-20.0,2026-11-13
-puntuacion_fija_amplio,2026-11-20,venta,SNDK,9,82.0258,2.0,stop fase 1,,-198.19,-20.83,2026-11-13
+momentum_reserva,2026-11-20,venta,MU,1,566.6425,2.0,stop fase 1,,-145.66,-20.0,2026-11-13
 momentum_reserva_amplio,2026-11-20,venta,LITE,1,443.7924,2.0,stop fase 1,,-114.95,-20.0,2026-11-13
-momentum_reserva_amplio,2026-11-20,venta,DELL,3,266.0655,2.0,stop fase 1,,-203.55,-20.0,2026-11-13
-pequenas_azar_kronos,2026-11-20,venta,AGMR.TO,562,1.3859,2.0,stop fase 1,,-223.64,-22.0,2026-11-13
-momentum_reserva_amplio,2026-11-20,venta,SNDK,9,82.0258,2.0,stop fase 1,,-198.19,-20.83,2026-11-13
-momentum_reserva_amplio,2026-11-20,venta,MU,1,566.6425,2.0,stop fase 1,,-145.66,-20.0,2026-11-13
-momentum_semaforo_amplio,2026-11-20,venta,MU,1,566.6425,2.0,stop fase 1,,-145.66,-20.0,2026-11-13
-momentum_semaforo_amplio,2026-11-20,venta,DELL,3,266.0655,2.0,stop fase 1,,-203.55,-20.0,2026-11-13
-momentum_semaforo_amplio,2026-11-20,venta,LITE,1,443.7924,2.0,stop fase 1,,-114.95,-20.0,2026-11-13
-puntuacion_externa_amplio,2026-11-23,venta,010060.KS,7,103.7684,2.0,stop fase 1,,-209.37,-22.04,2026-11-13
+momentum_pequenas_kronos,2026-11-20,venta,BLU.V,739,1.0807,2.0,stop fase 1,,-204.14,-20.04,2026-11-13
+momentum_reserva,2026-11-20,venta,AMD,1,410.3378,2.0,stop fase 1,,-106.58,-20.0,2026-11-13
+puntuacion_fija_amplio,2026-11-20,venta,SNDK,9,82.0258,2.0,stop fase 1,,-198.19,-20.83,2026-11-13
+puntuacion_fija,2026-11-20,venta,MU,1,566.6425,2.0,stop fase 1,,-145.66,-20.0,2026-11-13
+momentum_semaforo,2026-11-20,venta,AMD,1,410.3378,2.0,stop fase 1,,-106.58,-20.0,2026-11-13
+momentum_semaforo,2026-11-20,venta,MU,1,566.6425,2.0,stop fase 1,,-145.66,-20.0,2026-11-13
+puntuacion_fija_amplio,2026-11-20,venta,LITE,1,443.7924,2.0,stop fase 1,,-114.95,-20.0,2026-11-13
+momentum,2026-11-20,venta,MU,1,566.6425,2.0,stop fase 1,,-145.66,-20.0,2026-11-13
 puntuacion_sorpresa_25_15_amplio,2026-11-23,venta,010060.KS,7,99.8297,2.0,stop fase 1,,-236.94,-25.0,2026-11-13
-puntuacion_sorpresa_25_10_amplio,2026-11-23,venta,010060.KS,7,99.8297,2.0,stop fase 1,,-236.94,-25.0,2026-11-13
+puntuacion_externa_amplio,2026-11-23,venta,010060.KS,7,103.7684,2.0,stop fase 1,,-209.37,-22.04,2026-11-13
 puntuacion_sorpresa_amplio,2026-11-23,venta,010060.KS,7,103.7684,2.0,stop fase 1,,-209.37,-22.04,2026-11-13
-azar_grandes_kronos,2026-11-24,compra,JNJ,3,247.5133,2.0,azar,,,,
+puntuacion_sorpresa_25_10_amplio,2026-11-23,venta,010060.KS,7,99.8297,2.0,stop fase 1,,-236.94,-25.0,2026-11-13
+momentum_pequenas_kronos,2026-11-24,compra,FTRE,46,18.6009,2.0,momentum 12-1: +142 %,,,,
 pequenas_azar_kronos,2026-11-24,compra,0SKN.IL,12,74.7383,2.0,pequeña al azar,,,,
-momentum_analistas_amplio,2026-11-24,compra,DELL,2,285.1092,2.0,momentum 12-1: +300 %,,,,
-momentum_analistas_amplio,2026-11-24,compra,HPE,21,38.8335,2.0,momentum 12-1: +191 %,,,,
-momentum_analistas_amplio,2026-11-24,compra,OKTA,4,187.017,2.0,momentum 12-1: +180 %,,,,
-momentum_kronos,2026-11-24,compra,ENI.MI,38,23.78,2.0,momentum 12-1: +76 %,,,,
-momentum_kronos,2026-11-24,compra,COP,7,121.6986,2.0,momentum 12-1: +77 %,,,,
-momentum_pequenas_kronos,2026-11-24,compra,ADV.MI,140,6.12,2.0,momentum 12-1: +189 %,,,,
+puntuacion_sorpresa_25_15_amplio,2026-11-24,compra,BE,5,149.1461,2.0,"puntuación 0.99, tamaño x1.00",,,,
 pequenas_azar_kronos,2026-11-24,compra,CVX.PA,150,4.72,2.0,pequeña al azar,,,,
+azar_grandes_kronos,2026-11-24,compra,JNJ,3,247.5133,2.0,azar,,,,
+momentum_pequenas_kronos,2026-11-24,compra,ADV.MI,140,6.12,2.0,momentum 12-1: +189 %,,,,
+puntuacion_sorpresa_25_15_amplio,2026-11-24,compra,MRVL,6,127.9233,2.0,"puntuación 0.99, tamaño x1.00",,,,
+puntuacion_sorpresa_25_10_amplio,2026-11-24,compra,WDC,3,263.1072,2.0,"puntuación 0.98, tamaño x1.00",,,,
+puntuacion_sorpresa_25_15_amplio,2026-11-24,compra,WDC,3,263.1072,2.0,"puntuación 0.98, tamaño x1.00",,,,
+momentum_pequenas_kronos,2026-11-24,compra,DALXF,115,7.4807,2.0,momentum 12-1: +106 %,,,,
+momentum_pequenas_kronos,2026-11-24,compra,RBY.TO,432,1.9914,2.0,momentum 12-1: +96 %,,,,
+momentum_pequenas_kronos,2026-11-24,compra,AUXX.V,193,2.3808,2.0,momentum 12-1: +96 %,,,,
 maximo_52s_kronos,2026-11-24,compra,YUBCF,58,17.1524,2.0,"máximo 52 semanas, volumen x4.9",,,,
+momentum_kronos,2026-11-24,compra,COP,7,121.6986,2.0,momentum 12-1: +77 %,,,,
+momentum_kronos,2026-11-24,compra,ENI.MI,38,23.78,2.0,momentum 12-1: +76 %,,,,
 puntuacion_sorpresa_25_10_amplio,2026-11-24,compra,BE,5,149.1461,2.0,"puntuación 0.99, tamaño x1.00",,,,
 puntuacion_sorpresa_25_10_amplio,2026-11-24,compra,MRVL,6,127.9233,2.0,"puntuación 0.99, tamaño x1.00",,,,
-momentum_pequenas_kronos,2026-11-24,compra,AUXX.V,193,2.3808,2.0,momentum 12-1: +96 %,,,,
-momentum_pequenas_kronos,2026-11-24,compra,RBY.TO,432,1.9914,2.0,momentum 12-1: +96 %,,,,
-momentum_pequenas_kronos,2026-11-24,compra,DALXF,115,7.4807,2.0,momentum 12-1: +106 %,,,,
-momentum_pequenas_kronos,2026-11-24,compra,FTRE,46,18.6009,2.0,momentum 12-1: +142 %,,,,
-puntuacion_sorpresa_25_10_amplio,2026-11-24,compra,WDC,3,263.1072,2.0,"puntuación 0.98, tamaño x1.00",,,,
 puntuacion_sorpresa_25_10_amplio,2026-11-24,compra,INTC,16,52.5298,2.0,"puntuación 0.98, tamaño x1.00",,,,
 momentum_analistas_amplio,2026-11-24,compra,STX,1,459.7868,2.0,momentum 12-1: +170 %,,,,
-puntuacion_sorpresa_25_15_amplio,2026-11-24,compra,WDC,3,263.1072,2.0,"puntuación 0.98, tamaño x1.00",,,,
-pares_largo_corto,2026-11-24,compra,NVDA,34,145.8549,4.96,diferencial vuelve (z=1.10),AVGO|NVDA,,,
-puntuacion_sorpresa_25_15_amplio,2026-11-24,compra,MRVL,6,127.9233,2.0,"puntuación 0.99, tamaño x1.00",,,,
+momentum_analistas_amplio,2026-11-24,compra,OKTA,4,187.017,2.0,momentum 12-1: +180 %,,,,
+momentum_analistas_amplio,2026-11-24,compra,HPE,21,38.8335,2.0,momentum 12-1: +191 %,,,,
+momentum_analistas_amplio,2026-11-24,compra,DELL,2,285.1092,2.0,momentum 12-1: +300 %,,,,
 puntuacion_sorpresa_25_15_amplio,2026-11-24,compra,INTC,16,52.5298,2.0,"puntuación 0.98, tamaño x1.00",,,,
+pares_largo_corto,2026-11-24,compra,NVDA,34,145.8549,4.96,diferencial vuelve (z=1.10),AVGO|NVDA,,,
+puntuacion_fija_amplio,2026-11-24,compra,MU,1,613.6633,2.0,"puntuación 0.99, tamaño x1.00",,,,
+momentum,2026-11-24,compra,ENI.MI,38,23.78,2.0,momentum 12-1: +76 %,,,,
+puntuacion_externa_amplio,2026-11-24,compra,WDC,3,263.1072,2.0,"puntuación 0.98, tamaño x1.00",,,,
+puntuacion_externa_amplio,2026-11-24,compra,INTC,16,52.5298,2.0,"puntuación 0.98, tamaño x1.00",,,,
+puntuacion_externa_amplio,2026-11-24,compra,BE,5,149.1461,2.0,"puntuación 0.99, tamaño x1.00",,,,
+momentum_semaforo_amplio,2026-11-24,compra,HPE,22,38.8335,2.0,momentum 12-1: +191 %,,,,
+momentum_semaforo_amplio,2026-11-24,compra,MRVL,6,127.9233,2.0,momentum 12-1: +206 %,,,,
+kronos_prevision,2026-11-24,compra,9988.HK,91,10.1246,2.0,Kronos prevé +20.7 % en 10 sesiones,,,,
 momentum_reserva_amplio,2026-11-24,compra,MRVL,6,127.9233,2.0,momentum 12-1: +206 %,,,,
+maximo_52s,2026-11-24,compra,YUBCF,58,17.1524,2.0,"máximo 52 semanas, volumen x4.9",,,,
+momentum_amplio,2026-11-24,compra,INTC,16,52.5298,2.0,momentum 12-1: +166 %,,,,
+momentum_amplio,2026-11-24,compra,STX,1,459.7868,2.0,momentum 12-1: +170 %,,,,
 momentum_externa_amplio,2026-11-24,compra,INTC,16,52.5298,2.0,momentum 12-1: +166 %,,,,
 momentum_externa_amplio,2026-11-24,compra,STX,1,459.7868,2.0,momentum 12-1: +170 %,,,,
 momentum_externa_amplio,2026-11-24,compra,OKTA,4,187.017,2.0,momentum 12-1: +180 %,,,,
 momentum_externa_amplio,2026-11-24,compra,MRVL,6,127.9233,2.0,momentum 12-1: +206 %,,,,
+momentum_amplio,2026-11-24,compra,OKTA,4,187.017,2.0,momentum 12-1: +180 %,,,,
+puntuacion_tamano,2026-11-24,compra,IFX.DE,16,48.41,2.0,"puntuación 0.93, tamaño x1.80",,,,
+azar_grandes,2026-11-24,compra,JNJ,3,247.5133,2.0,azar,,,,
+momentum_amplio,2026-11-24,compra,HPE,22,38.8335,2.0,momentum 12-1: +191 %,,,,
 puntuacion_fija,2026-11-24,compra,EQNR.OL,25,35.4543,2.0,"puntuación 0.91, tamaño x1.00",,,,
 puntuacion_fija,2026-11-24,compra,2330.TW,14,62.2378,2.0,"puntuación 0.87, tamaño x1.00",,,,
 puntuacion_fija,2026-11-24,compra,NEM,9,91.4,2.0,"puntuación 0.87, tamaño x1.00",,,,
-azar_grandes,2026-11-24,compra,JNJ,3,247.5133,2.0,azar,,,,
-kronos_prevision,2026-11-24,compra,9988.HK,91,10.1246,2.0,Kronos prevé +20.7 % en 10 sesiones,,,,
-momentum_amplio,2026-11-24,compra,MRVL,6,127.9233,2.0,momentum 12-1: +206 %,,,,
-puntuacion_externa_amplio,2026-11-24,compra,BE,5,149.1461,2.0,"puntuación 0.99, tamaño x1.00",,,,
-momentum_amplio,2026-11-24,compra,HPE,22,38.8335,2.0,momentum 12-1: +191 %,,,,
-momentum_amplio,2026-11-24,compra,STX,1,459.7868,2.0,momentum 12-1: +170 %,,,,
-momentum_amplio,2026-11-24,compra,INTC,16,52.5298,2.0,momentum 12-1: +166 %,,,,
-momentum_semaforo_amplio,2026-11-24,compra,MRVL,6,127.9233,2.0,momentum 12-1: +206 %,,,,
-momentum_semaforo_amplio,2026-11-24,compra,HPE,22,38.8335,2.0,momentum 12-1: +191 %,,,,
-puntuacion_fija_amplio,2026-11-24,compra,MRVL,6,127.9233,2.0,"puntuación 0.99, tamaño x1.00",,,,
-puntuacion_fija_amplio,2026-11-24,compra,MU,1,613.6633,2.0,"puntuación 0.99, tamaño x1.00",,,,
-puntuacion_fija_amplio,2026-11-24,compra,BE,5,149.1461,2.0,"puntuación 0.99, tamaño x1.00",,,,
-momentum_semaforo_amplio,2026-11-24,compra,OKTA,4,187.017,2.0,momentum 12-1: +180 %,,,,
-momentum_semaforo_amplio,2026-11-24,compra,STX,1,459.7868,2.0,momentum 12-1: +170 %,,,,
-puntuacion_tamano,2026-11-24,compra,TXN,6,254.2514,2.0,"puntuación 0.94, tamaño x1.81",,,,
-puntuacion_tamano,2026-11-24,compra,IFX.DE,16,48.41,2.0,"puntuación 0.93, tamaño x1.80",,,,
-momentum_semaforo_amplio,2026-11-24,compra,INTC,16,52.5298,2.0,momentum 12-1: +166 %,,,,
-momentum_amplio,2026-11-24,compra,OKTA,4,187.017,2.0,momentum 12-1: +180 %,,,,
-puntuacion_externa_amplio,2026-11-24,compra,INTC,16,52.5298,2.0,"puntuación 0.98, tamaño x1.00",,,,
-momentum,2026-11-24,compra,COP,7,121.6986,2.0,momentum 12-1: +77 %,,,,
 puntuacion_externa_amplio,2026-11-24,compra,DELL,3,285.1092,2.0,"puntuación 0.98, tamaño x1.00",,,,
+puntuacion_tamano,2026-11-24,compra,TXN,6,254.2514,2.0,"puntuación 0.94, tamaño x1.81",,,,
+puntuacion_externa_amplio,2026-11-24,compra,EOS.AX,195,4.4127,2.0,"puntuación 0.98, tamaño x1.00",,,,
+momentum_semaforo,2026-11-24,compra,COP,7,121.6986,2.0,momentum 12-1: +77 %,,,,
 pares_largo_corto,2026-11-24,corto,AVGO,18,276.2076,4.97,diferencial vuelve (z=1.10),AVGO|NVDA,,,
 pares_solo_largo,2026-11-24,compra,NVDA,34,145.8549,4.96,diferencial vuelve (z=1.10),AVGO|NVDA,,,
 pequenas_azar,2026-11-24,compra,0SKN.IL,12,74.7383,2.0,pequeña al azar,,,,
-puntuacion_sorpresa_25_15_amplio,2026-11-24,compra,BE,5,149.1461,2.0,"puntuación 0.99, tamaño x1.00",,,,
 pequenas_azar,2026-11-24,compra,CVX.PA,150,4.72,2.0,pequeña al azar,,,,
 momentum_pequenas,2026-11-24,compra,ADV.MI,140,6.12,2.0,momentum 12-1: +189 %,,,,
+puntuacion_fija_amplio,2026-11-24,compra,BE,5,149.1461,2.0,"puntuación 0.99, tamaño x1.00",,,,
+puntuacion_sorpresa_amplio,2026-11-24,compra,DELL,3,285.1092,2.0,"puntuación 0.98, tamaño x1.00",,,,
 momentum_pequenas,2026-11-24,compra,FTRE,46,18.6009,2.0,momentum 12-1: +142 %,,,,
 momentum_pequenas,2026-11-24,compra,DALXF,115,7.4807,2.0,momentum 12-1: +106 %,,,,
+momentum_semaforo,2026-11-24,compra,ENI.MI,38,23.78,2.0,momentum 12-1: +76 %,,,,
 momentum_pequenas,2026-11-24,compra,RBY.TO,432,1.9914,2.0,momentum 12-1: +96 %,,,,
-momentum_semaforo,2026-11-24,compra,COP,7,121.6986,2.0,momentum 12-1: +77 %,,,,
-puntuacion_sorpresa_amplio,2026-11-24,compra,DELL,3,285.1092,2.0,"puntuación 0.98, tamaño x1.00",,,,
-puntuacion_sorpresa_amplio,2026-11-24,compra,WDC,3,263.1072,2.0,"puntuación 0.98, tamaño x1.00",,,,
 puntuacion_sorpresa_amplio,2026-11-24,compra,INTC,16,52.5298,2.0,"puntuación 0.98, tamaño x1.00",,,,
 puntuacion_sorpresa_amplio,2026-11-24,compra,MRVL,6,127.9233,2.0,"puntuación 0.99, tamaño x1.00",,,,
-puntuacion_externa_amplio,2026-11-24,compra,WDC,3,263.1072,2.0,"puntuación 0.98, tamaño x1.00",,,,
 puntuacion_sorpresa_amplio,2026-11-24,compra,BE,5,149.1461,2.0,"puntuación 0.99, tamaño x1.00",,,,
 momentum_pequenas,2026-11-24,compra,AUXX.V,193,2.3808,2.0,momentum 12-1: +96 %,,,,
-momentum_semaforo,2026-11-24,compra,ENI.MI,38,23.78,2.0,momentum 12-1: +76 %,,,,
-puntuacion_externa_amplio,2026-11-24,compra,EOS.AX,195,4.4127,2.0,"puntuación 0.98, tamaño x1.00",,,,
-maximo_52s,2026-11-24,compra,YUBCF,58,17.1524,2.0,"máximo 52 semanas, volumen x4.9",,,,
-momentum,2026-11-24,compra,ENI.MI,38,23.78,2.0,momentum 12-1: +76 %,,,,
-azar_grandes,2026-11-25,venta,005930.KS,6,116.1458,2.0,stop fase 1,,-178.22,-20.0,2026-11-13
-momentum_pequenas_kronos,2026-11-25,venta,AUXX.V,193,1.9046,2.0,stop fase 1,,-95.9,-20.0,2026-11-24
-momentum_reserva,2026-11-25,venta,TXN,3,225.7187,2.0,stop fase 1,,-173.29,-20.0,2026-11-13
-tendencia_200,2026-11-25,venta,AVGO,3,258.1236,2.0,stop fase 1,,-197.59,-20.0,2026-11-13
-rebote,2026-11-25,compra,PFE,38,26.0986,2.0,"rebote, caída 52 % desde máximo 5 años",,,,
-momentum_reserva,2026-11-25,venta,005930.KS,6,116.1458,2.0,stop fase 1,,-178.22,-20.0,2026-11-13
-momentum,2026-11-25,venta,005930.KS,6,116.1458,2.0,stop fase 1,,-178.22,-20.0,2026-11-13
-momentum,2026-11-25,venta,TXN,3,225.7187,2.0,stop fase 1,,-173.29,-20.0,2026-11-13
+puntuacion_fija_amplio,2026-11-24,compra,MRVL,6,127.9233,2.0,"puntuación 0.99, tamaño x1.00",,,,
+momentum_semaforo_amplio,2026-11-24,compra,INTC,16,52.5298,2.0,momentum 12-1: +166 %,,,,
+momentum,2026-11-24,compra,COP,7,121.6986,2.0,momentum 12-1: +77 %,,,,
+momentum_semaforo_amplio,2026-11-24,compra,STX,1,459.7868,2.0,momentum 12-1: +170 %,,,,
+momentum_semaforo_amplio,2026-11-24,compra,OKTA,4,187.017,2.0,momentum 12-1: +180 %,,,,
+puntuacion_sorpresa_amplio,2026-11-24,compra,WDC,3,263.1072,2.0,"puntuación 0.98, tamaño x1.00",,,,
+momentum_amplio,2026-11-24,compra,MRVL,6,127.9233,2.0,momentum 12-1: +206 %,,,,
 momentum_amplio,2026-11-25,venta,402340.KS,1,436.9034,2.0,stop fase 1,,-113.23,-20.0,2026-11-13
-maximo_52s_kronos,2026-11-25,compra,SAN.PA,10,95.0,2.0,"máximo 52 semanas, volumen x3.6",,,,
-maximo_52s_kronos,2026-11-25,compra,CPG.L,31,32.3838,2.0,"máximo 52 semanas, volumen x1.8",,,,
+momentum_semaforo_amplio,2026-11-25,venta,402340.KS,1,436.9034,2.0,stop fase 1,,-113.23,-20.0,2026-11-13
+momentum_reserva,2026-11-25,venta,005930.KS,6,116.1458,2.0,stop fase 1,,-178.22,-20.0,2026-11-13
+puntuacion_tamano,2026-11-25,venta,005930.KS,13,116.1458,2.0,stop fase 1,,-381.47,-20.0,2026-11-13
+rebote,2026-11-25,compra,PFE,38,26.0986,2.0,"rebote, caída 52 % desde máximo 5 años",,,,
+tendencia_200,2026-11-25,venta,AVGO,3,258.1236,2.0,stop fase 1,,-197.59,-20.0,2026-11-13
+momentum_reserva,2026-11-25,venta,TXN,3,225.7187,2.0,stop fase 1,,-173.29,-20.0,2026-11-13
 momentum_semaforo,2026-11-25,venta,TXN,3,225.7187,2.0,stop fase 1,,-173.29,-20.0,2026-11-13
 momentum_semaforo,2026-11-25,venta,005930.KS,6,116.1458,2.0,stop fase 1,,-178.22,-20.0,2026-11-13
+maximo_52s_kronos,2026-11-25,compra,CPG.L,31,32.3838,2.0,"máximo 52 semanas, volumen x1.8",,,,
+maximo_52s_kronos,2026-11-25,compra,SAN.PA,10,95.0,2.0,"máximo 52 semanas, volumen x3.6",,,,
 kronos_prevision,2026-11-25,venta,005930.KS,6,116.1458,2.0,stop fase 1,,-178.22,-20.0,2026-11-13
-momentum_semaforo_amplio,2026-11-25,venta,402340.KS,1,436.9034,2.0,stop fase 1,,-113.23,-20.0,2026-11-13
-momentum_kronos,2026-11-25,venta,TXN,3,225.7187,2.0,stop fase 1,,-173.29,-20.0,2026-11-13
+momentum,2026-11-25,venta,TXN,3,225.7187,2.0,stop fase 1,,-173.29,-20.0,2026-11-13
+momentum,2026-11-25,venta,005930.KS,6,116.1458,2.0,stop fase 1,,-178.22,-20.0,2026-11-13
+momentum_pequenas_kronos,2026-11-25,venta,SLG.V,274,3.1625,2.0,stop fase 1,,-135.44,-13.17,2026-11-13
+momentum_pequenas_kronos,2026-11-25,venta,AUXX.V,193,1.9046,2.0,stop fase 1,,-95.9,-20.0,2026-11-24
+azar_grandes,2026-11-25,venta,005930.KS,6,116.1458,2.0,stop fase 1,,-178.22,-20.0,2026-11-13
 momentum_reserva_amplio,2026-11-25,venta,402340.KS,1,436.9034,2.0,stop fase 1,,-113.23,-20.0,2026-11-13
-puntuacion_sorpresa_25_15_amplio,2026-11-25,venta,MU,1,524.49,2.0,stop fase 1,,-187.81,-25.95,2026-11-13
-puntuacion_sorpresa_amplio,2026-11-25,venta,402340.KS,1,436.9034,2.0,stop fase 1,,-113.23,-20.0,2026-11-13
-momentum_pequenas,2026-11-25,venta,SLG.V,274,3.1625,2.0,stop fase 1,,-135.44,-13.17,2026-11-13
-momentum_pequenas,2026-11-25,venta,AUXX.V,193,1.9046,2.0,stop fase 1,,-95.9,-20.0,2026-11-24
+momentum_kronos,2026-11-25,venta,TXN,3,225.7187,2.0,stop fase 1,,-173.29,-20.0,2026-11-13
 puntuacion_externa_amplio,2026-11-25,venta,402340.KS,1,436.9034,2.0,stop fase 1,,-113.23,-20.0,2026-11-13
-puntuacion_sorpresa_25_10_amplio,2026-11-25,venta,MU,1,524.49,2.0,stop fase 1,,-187.81,-25.95,2026-11-13
-rebote_kronos,2026-11-25,compra,PFE,38,26.0986,2.0,"rebote, caída 52 % desde máximo 5 años",,,,
-tendencia_200_kronos,2026-11-25,venta,AVGO,3,258.1236,2.0,stop fase 1,,-197.59,-20.0,2026-11-13
-maximo_52s,2026-11-25,compra,SAN.PA,10,95.0,2.0,"máximo 52 semanas, volumen x3.6",,,,
-momentum_externa_amplio,2026-11-25,venta,HPE,22,34.1991,2.0,stop fase 1,,-244.09,-24.19,2026-11-13
-momentum_externa_amplio,2026-11-25,venta,402340.KS,1,436.9034,2.0,stop fase 1,,-113.23,-20.0,2026-11-13
-puntuacion_tamano,2026-11-25,venta,005930.KS,13,116.1458,2.0,stop fase 1,,-381.47,-20.0,2026-11-13
-momentum_analistas_amplio,2026-11-25,venta,402340.KS,1,436.9034,2.0,stop fase 1,,-113.23,-20.0,2026-11-13
 maximo_52s,2026-11-25,compra,CPG.L,31,32.3838,2.0,"máximo 52 semanas, volumen x1.8",,,,
-momentum_kronos,2026-11-25,venta,005930.KS,6,116.1458,2.0,stop fase 1,,-178.22,-20.0,2026-11-13
-momentum_analistas_amplio,2026-11-25,venta,6976.T,23,33.8958,2.0,stop fase 1,,-198.9,-20.0,2026-11-13
+momentum_externa_amplio,2026-11-25,venta,HPE,22,34.1991,2.0,stop fase 1,,-244.09,-24.19,2026-11-13
+tendencia_200_kronos,2026-11-25,venta,AVGO,3,258.1236,2.0,stop fase 1,,-197.59,-20.0,2026-11-13
 puntuacion_fija,2026-11-25,venta,005930.KS,6,116.1458,2.0,stop fase 1,,-178.22,-20.0,2026-11-13
 puntuacion_fija,2026-11-25,venta,IFX.DE,19,40.968,2.0,stop fase 1,,-198.6,-20.0,2026-11-13
-puntuacion_fija,2026-11-25,venta,TXN,3,225.7187,2.0,stop fase 1,,-173.29,-20.0,2026-11-13
-azar_grandes_kronos,2026-11-25,venta,005930.KS,6,116.1458,2.0,stop fase 1,,-178.22,-20.0,2026-11-13
-momentum_pequenas_kronos,2026-11-25,venta,SLG.V,274,3.1625,2.0,stop fase 1,,-135.44,-13.17,2026-11-13
-momentum_analistas_amplio,2026-11-25,venta,000660.KS,1,701.2164,2.0,stop fase 1,,-179.3,-20.0,2026-11-13
 puntuacion_fija_amplio,2026-11-25,venta,6976.T,23,33.8958,2.0,stop fase 1,,-198.9,-20.0,2026-11-13
-puntuacion_fija_amplio,2026-11-25,venta,402340.KS,1,436.9034,2.0,stop fase 1,,-113.23,-20.0,2026-11-13
 puntuacion_fija_amplio,2026-11-25,venta,000660.KS,1,701.2164,2.0,stop fase 1,,-179.3,-20.0,2026-11-13
-tendencia_200,2026-11-26,compra,CNQ.TO,22,41.8353,2.0,cruza media 200,,,,
+momentum_analistas_amplio,2026-11-25,venta,402340.KS,1,436.9034,2.0,stop fase 1,,-113.23,-20.0,2026-11-13
+momentum_analistas_amplio,2026-11-25,venta,000660.KS,1,701.2164,2.0,stop fase 1,,-179.3,-20.0,2026-11-13
+momentum_analistas_amplio,2026-11-25,venta,6976.T,23,33.8958,2.0,stop fase 1,,-198.9,-20.0,2026-11-13
+momentum_pequenas,2026-11-25,venta,AUXX.V,193,1.9046,2.0,stop fase 1,,-95.9,-20.0,2026-11-24
+momentum_pequenas,2026-11-25,venta,SLG.V,274,3.1625,2.0,stop fase 1,,-135.44,-13.17,2026-11-13
+puntuacion_sorpresa_25_15_amplio,2026-11-25,venta,MU,1,524.49,2.0,stop fase 1,,-187.81,-25.95,2026-11-13
+puntuacion_sorpresa_amplio,2026-11-25,venta,402340.KS,1,436.9034,2.0,stop fase 1,,-113.23,-20.0,2026-11-13
+puntuacion_fija_amplio,2026-11-25,venta,402340.KS,1,436.9034,2.0,stop fase 1,,-113.23,-20.0,2026-11-13
+azar_grandes_kronos,2026-11-25,venta,005930.KS,6,116.1458,2.0,stop fase 1,,-178.22,-20.0,2026-11-13
+rebote_kronos,2026-11-25,compra,PFE,38,26.0986,2.0,"rebote, caída 52 % desde máximo 5 años",,,,
+momentum_kronos,2026-11-25,venta,005930.KS,6,116.1458,2.0,stop fase 1,,-178.22,-20.0,2026-11-13
+puntuacion_fija,2026-11-25,venta,TXN,3,225.7187,2.0,stop fase 1,,-173.29,-20.0,2026-11-13
+puntuacion_sorpresa_25_10_amplio,2026-11-25,venta,MU,1,524.49,2.0,stop fase 1,,-187.81,-25.95,2026-11-13
+momentum_externa_amplio,2026-11-25,venta,402340.KS,1,436.9034,2.0,stop fase 1,,-113.23,-20.0,2026-11-13
+maximo_52s,2026-11-25,compra,SAN.PA,10,95.0,2.0,"máximo 52 semanas, volumen x3.6",,,,
 tendencia_200_kronos,2026-11-26,compra,CNQ.TO,22,41.8353,2.0,cruza media 200,,,,
-puntuacion_fija,2026-11-27,venta,8035.T,18,43.4917,2.0,stop fase 1,,-199.71,-20.0,2026-11-13
-momentum_pequenas,2026-11-27,venta,LCFS.TO,66,12.0582,2.0,stop fase 1,,-199.44,-19.72,2026-11-13
-maximo_52s_kronos,2026-11-27,compra,DIS,8,114.3351,2.0,"máximo 52 semanas, volumen x1.8",,,,
-rebote_kronos,2026-11-27,compra,BMW.DE,17,57.92,2.0,"rebote, caída 50 % desde máximo 5 años",,,,
-puntuacion_tamano,2026-11-27,venta,8035.T,35,43.4917,2.0,stop fase 1,,-384.55,-20.0,2026-11-13
-momentum_kronos,2026-11-27,venta,8035.T,18,43.4917,2.0,stop fase 1,,-199.71,-20.0,2026-11-13
-maximo_52s,2026-11-27,compra,DIS,8,114.3351,2.0,"máximo 52 semanas, volumen x1.8",,,,
-momentum_pequenas_kronos,2026-11-27,venta,LCFS.TO,66,12.0582,2.0,stop fase 1,,-199.44,-19.72,2026-11-13
-momentum,2026-11-27,venta,8035.T,18,43.4917,2.0,stop fase 1,,-199.71,-20.0,2026-11-13
-momentum_reserva,2026-11-27,venta,8035.T,18,43.4917,2.0,stop fase 1,,-199.71,-20.0,2026-11-13
-momentum_semaforo,2026-11-27,venta,8035.T,18,43.4917,2.0,stop fase 1,,-199.71,-20.0,2026-11-13
+tendencia_200,2026-11-26,compra,CNQ.TO,22,41.8353,2.0,cruza media 200,,,,
 rebote,2026-11-27,compra,BMW.DE,17,57.92,2.0,"rebote, caída 50 % desde máximo 5 años",,,,
-momentum,2026-12-01,compra,BAYN.DE,17,53.32,2.0,momentum 12-1: +66 %,,,,
-puntuacion_fija,2026-12-01,compra,CPG.L,27,32.7669,2.0,"puntuación 0.87, tamaño x1.00",,,,
+puntuacion_fija,2026-11-27,venta,8035.T,18,43.4917,2.0,stop fase 1,,-199.71,-20.0,2026-11-13
+maximo_52s,2026-11-27,compra,DIS,8,114.3351,2.0,"máximo 52 semanas, volumen x1.8",,,,
+momentum_pequenas,2026-11-27,venta,LCFS.TO,66,12.0582,2.0,stop fase 1,,-199.44,-19.72,2026-11-13
+momentum_reserva,2026-11-27,venta,8035.T,18,43.4917,2.0,stop fase 1,,-199.71,-20.0,2026-11-13
+rebote_kronos,2026-11-27,compra,BMW.DE,17,57.92,2.0,"rebote, caída 50 % desde máximo 5 años",,,,
+momentum_kronos,2026-11-27,venta,8035.T,18,43.4917,2.0,stop fase 1,,-199.71,-20.0,2026-11-13
+momentum_pequenas_kronos,2026-11-27,venta,LCFS.TO,66,12.0582,2.0,stop fase 1,,-199.44,-19.72,2026-11-13
+maximo_52s_kronos,2026-11-27,compra,DIS,8,114.3351,2.0,"máximo 52 semanas, volumen x1.8",,,,
+momentum_semaforo,2026-11-27,venta,8035.T,18,43.4917,2.0,stop fase 1,,-199.71,-20.0,2026-11-13
+puntuacion_tamano,2026-11-27,venta,8035.T,35,43.4917,2.0,stop fase 1,,-384.55,-20.0,2026-11-13
+momentum,2026-11-27,venta,8035.T,18,43.4917,2.0,stop fase 1,,-199.71,-20.0,2026-11-13
+momentum_pequenas,2026-12-01,compra,ECU.V,800,1.081,2.0,momentum 12-1: +113 %,,,,
+momentum_pequenas,2026-12-01,compra,LDB.MI,63,13.65,2.0,momentum 12-1: +86 %,,,,
+kronos_prevision,2026-12-01,compra,NVDA,6,144.2993,2.0,Kronos prevé +16.7 % en 10 sesiones,,,,
 puntuacion_fija,2026-12-01,compra,BAYN.DE,16,53.32,2.0,"puntuación 0.89, tamaño x1.00",,,,
-puntuacion_fija_amplio,2026-12-01,compra,INTC,16,55.1506,2.0,"puntuación 0.98, tamaño x1.00",,,,
-puntuacion_fija_amplio,2026-12-01,compra,DELL,3,306.7004,2.0,"puntuación 0.98, tamaño x1.00",,,,
-momentum_kronos,2026-12-01,compra,CNQ.TO,20,43.9365,2.0,momentum 12-1: +75 %,,,,
-momentum_kronos,2026-12-01,compra,BAYN.DE,17,53.32,2.0,momentum 12-1: +66 %,,,,
+maximo_52s_kronos,2026-12-01,compra,ALICA.PA,96,10.5,2.0,"máximo 52 semanas, volumen x4.2",,,,
+puntuacion_tamano,2026-12-01,compra,EQNR.OL,40,36.3469,2.0,"puntuación 0.91, tamaño x1.73",,,,
+puntuacion_tamano,2026-12-01,compra,NOKIA.HE,207,7.32,2.0,"puntuación 0.93, tamaño x1.79",,,,
+maximo_52s,2026-12-01,compra,ALICA.PA,96,10.5,2.0,"máximo 52 semanas, volumen x4.2",,,,
+puntuacion_fija,2026-12-01,compra,REP.MC,23,28.67,2.0,"puntuación 0.86, tamaño x1.00",,,,
 momentum_kronos,2026-12-01,compra,XOM,5,151.1449,2.0,momentum 12-1: +66 %,,,,
+momentum_kronos,2026-12-01,compra,BAYN.DE,17,53.32,2.0,momentum 12-1: +66 %,,,,
+momentum_kronos,2026-12-01,compra,CNQ.TO,20,43.9365,2.0,momentum 12-1: +75 %,,,,
+puntuacion_fija,2026-12-01,compra,IDR.MC,14,59.1,2.0,"puntuación 0.86, tamaño x1.00",,,,
+puntuacion_fija,2026-12-01,compra,CPG.L,27,32.7669,2.0,"puntuación 0.87, tamaño x1.00",,,,
+rebote_kronos,2026-12-01,compra,VOW3.DE,14,69.6,2.0,"rebote, caída 64 % desde máximo 5 años",,,,
+momentum_reserva,2026-12-01,compra,COP,7,129.5607,2.0,momentum 12-1: +79 %,,,,
+azar_grandes_kronos,2026-12-01,compra,KBC.BR,8,111.45,2.0,azar,,,,
+puntuacion_fija_amplio,2026-12-01,compra,DELL,3,306.7004,2.0,"puntuación 0.98, tamaño x1.00",,,,
+puntuacion_sorpresa_25_15_amplio,2026-12-01,compra,DELL,3,306.7004,2.0,"puntuación 0.98, tamaño x1.00",,,,
+puntuacion_sorpresa_25_10_amplio,2026-12-01,compra,DELL,3,306.7004,2.0,"puntuación 0.98, tamaño x1.00",,,,
+momentum_semaforo_amplio,2026-12-01,compra,6976.T,22,41.2896,2.0,momentum 12-1: +184 %,,,,
+momentum_amplio,2026-12-01,compra,6976.T,22,41.2896,2.0,momentum 12-1: +184 %,,,,
+momentum_externa_amplio,2026-12-01,compra,AMD,2,403.3563,2.0,momentum 12-1: +174 %,,,,
+azar_grandes,2026-12-01,compra,KBC.BR,8,111.45,2.0,azar,,,,
+rebote,2026-12-01,compra,VOW3.DE,14,69.6,2.0,"rebote, caída 64 % desde máximo 5 años",,,,
+puntuacion_fija_amplio,2026-12-01,compra,INTC,16,55.1506,2.0,"puntuación 0.98, tamaño x1.00",,,,
+puntuacion_externa_amplio,2026-12-01,compra,3436.T,73,12.8555,2.0,"puntuación 0.98, tamaño x1.00",,,,
+puntuacion_fija_amplio,2026-12-01,compra,EOS.AX,183,5.02,2.0,"puntuación 0.98, tamaño x1.00",,,,
+momentum_externa_amplio,2026-12-01,compra,028050.KS,21,42.5246,2.0,momentum 12-1: +176 %,,,,
+momentum_semaforo,2026-12-01,compra,XOM,5,151.1449,2.0,momentum 12-1: +66 %,,,,
+momentum_semaforo,2026-12-01,compra,CNQ.TO,20,43.9365,2.0,momentum 12-1: +75 %,,,,
+momentum,2026-12-01,compra,XOM,5,151.1449,2.0,momentum 12-1: +66 %,,,,
+momentum,2026-12-01,compra,BAYN.DE,17,53.32,2.0,momentum 12-1: +66 %,,,,
 momentum,2026-12-01,compra,CNQ.TO,20,43.9365,2.0,momentum 12-1: +75 %,,,,
+momentum_pequenas_kronos,2026-12-01,compra,ECU.V,800,1.081,2.0,momentum 12-1: +113 %,,,,
+momentum_analistas_amplio,2026-12-01,compra,AMD,2,403.3563,2.0,momentum 12-1: +174 %,,,,
+momentum_pequenas_kronos,2026-12-01,compra,LDB.MI,63,13.65,2.0,momentum 12-1: +86 %,,,,
 momentum_analistas_amplio,2026-12-01,compra,028050.KS,20,42.5246,2.0,momentum 12-1: +176 %,,,,
 momentum_analistas_amplio,2026-12-01,compra,MRNA,4,222.3665,2.0,momentum 12-1: +823 %,,,,
-puntuacion_fija_amplio,2026-12-01,compra,EOS.AX,183,5.02,2.0,"puntuación 0.98, tamaño x1.00",,,,
-maximo_52s,2026-12-01,compra,ALICA.PA,96,10.5,2.0,"máximo 52 semanas, volumen x4.2",,,,
-momentum_externa_amplio,2026-12-01,compra,028050.KS,21,42.5246,2.0,momentum 12-1: +176 %,,,,
-momentum_externa_amplio,2026-12-01,compra,AMD,2,403.3563,2.0,momentum 12-1: +174 %,,,,
-puntuacion_sorpresa_25_10_amplio,2026-12-01,compra,DELL,3,306.7004,2.0,"puntuación 0.98, tamaño x1.00",,,,
-puntuacion_externa_amplio,2026-12-01,compra,3436.T,73,12.8555,2.0,"puntuación 0.98, tamaño x1.00",,,,
-rebote_kronos,2026-12-01,compra,VOW3.DE,14,69.6,2.0,"rebote, caída 64 % desde máximo 5 años",,,,
-momentum_pequenas,2026-12-01,compra,LDB.MI,63,13.65,2.0,momentum 12-1: +86 %,,,,
-momentum_pequenas,2026-12-01,compra,ECU.V,800,1.081,2.0,momentum 12-1: +113 %,,,,
-puntuacion_sorpresa_amplio,2026-12-01,compra,EOS.AX,187,5.02,2.0,"puntuación 0.98, tamaño x1.00",,,,
-puntuacion_sorpresa_25_15_amplio,2026-12-01,compra,DELL,3,306.7004,2.0,"puntuación 0.98, tamaño x1.00",,,,
-puntuacion_fija,2026-12-01,compra,IDR.MC,14,59.1,2.0,"puntuación 0.86, tamaño x1.00",,,,
-puntuacion_fija,2026-12-01,compra,REP.MC,23,28.67,2.0,"puntuación 0.86, tamaño x1.00",,,,
-momentum_analistas_amplio,2026-12-01,compra,AMD,2,403.3563,2.0,momentum 12-1: +174 %,,,,
-azar_grandes_kronos,2026-12-01,compra,KBC.BR,8,111.45,2.0,azar,,,,
-momentum_pequenas_kronos,2026-12-01,compra,ECU.V,800,1.081,2.0,momentum 12-1: +113 %,,,,
-momentum_semaforo,2026-12-01,compra,CNQ.TO,20,43.9365,2.0,momentum 12-1: +75 %,,,,
 momentum_semaforo,2026-12-01,compra,BAYN.DE,17,53.32,2.0,momentum 12-1: +66 %,,,,
-momentum_semaforo,2026-12-01,compra,XOM,5,151.1449,2.0,momentum 12-1: +66 %,,,,
-momentum_reserva,2026-12-01,compra,COP,7,129.5607,2.0,momentum 12-1: +79 %,,,,
-kronos_prevision,2026-12-01,compra,NVDA,6,144.2993,2.0,Kronos prevé +16.7 % en 10 sesiones,,,,
-rebote,2026-12-01,compra,VOW3.DE,14,69.6,2.0,"rebote, caída 64 % desde máximo 5 años",,,,
-maximo_52s_kronos,2026-12-01,compra,ALICA.PA,96,10.5,2.0,"máximo 52 semanas, volumen x4.2",,,,
-momentum_pequenas_kronos,2026-12-01,compra,LDB.MI,63,13.65,2.0,momentum 12-1: +86 %,,,,
-azar_grandes,2026-12-01,compra,KBC.BR,8,111.45,2.0,azar,,,,
-momentum,2026-12-01,compra,XOM,5,151.1449,2.0,momentum 12-1: +66 %,,,,
-momentum_semaforo_amplio,2026-12-01,compra,6976.T,22,41.2896,2.0,momentum 12-1: +184 %,,,,
-puntuacion_tamano,2026-12-01,compra,EQNR.OL,40,36.3469,2.0,"puntuación 0.91, tamaño x1.73",,,,
-momentum_amplio,2026-12-01,compra,6976.T,22,41.2896,2.0,momentum 12-1: +184 %,,,,
-puntuacion_tamano,2026-12-01,compra,NOKIA.HE,207,7.32,2.0,"puntuación 0.93, tamaño x1.79",,,,
-pares_largo_corto,2026-12-02,compra,ISP.MI,848,5.802,4.92,diferencial vuelve (z=-1.85),ISP.MI|UNI.MC,,,
+puntuacion_sorpresa_amplio,2026-12-01,compra,EOS.AX,187,5.02,2.0,"puntuación 0.98, tamaño x1.00",,,,
 pares_solo_largo,2026-12-02,compra,ISP.MI,860,5.802,4.99,diferencial vuelve (z=-1.85),ISP.MI|UNI.MC,,,
 pares_largo_corto,2026-12-02,corto,UNI.MC,1492,3.3,4.92,diferencial vuelve (z=-1.85),ISP.MI|UNI.MC,,,
-momentum_pequenas_kronos,2026-12-03,venta,CVX.PA,196,3.7,2.0,stop fase 1,,-278.4,-27.45,2026-11-13
+pares_largo_corto,2026-12-02,compra,ISP.MI,848,5.802,4.92,diferencial vuelve (z=-1.85),ISP.MI|UNI.MC,,,
 pequenas_azar,2026-12-03,venta,CVX.PA,150,3.7,2.0,stop fase 1,,-157.0,-21.61,2026-11-24
 pequenas_azar_kronos,2026-12-03,venta,CVX.PA,150,3.7,2.0,stop fase 1,,-157.0,-21.61,2026-11-24
 momentum_pequenas,2026-12-03,venta,CVX.PA,196,3.7,2.0,stop fase 1,,-278.4,-27.45,2026-11-13
-puntuacion_sorpresa_25_10_amplio,2026-12-07,venta,BE,5,186.1929,2.0,stop fase 2,,181.23,24.84,2026-11-24
-puntuacion_sorpresa_amplio,2026-12-07,venta,BE,5,186.1929,2.0,stop fase 2,,181.23,24.84,2026-11-24
+momentum_pequenas_kronos,2026-12-03,venta,CVX.PA,196,3.7,2.0,stop fase 1,,-278.4,-27.45,2026-11-13
 puntuacion_sorpresa_25_15_amplio,2026-12-07,venta,BE,5,178.0719,2.0,stop fase 2,,140.63,19.39,2026-11-24
 puntuacion_externa_amplio,2026-12-07,venta,BE,5,186.1929,2.0,stop fase 2,,181.23,24.84,2026-11-24
+puntuacion_sorpresa_25_10_amplio,2026-12-07,venta,BE,5,186.1929,2.0,stop fase 2,,181.23,24.84,2026-11-24
 puntuacion_fija_amplio,2026-12-07,venta,BE,5,186.1929,2.0,stop fase 2,,181.23,24.84,2026-11-24
-pequenas_azar,2026-12-08,compra,SEPN,12,45.4769,2.0,pequeña al azar,,,,
-puntuacion_sorpresa_amplio,2026-12-08,compra,SNDK,11,83.0294,2.0,"puntuación 1.00, tamaño x1.00",,,,
-puntuacion_externa_amplio,2026-12-08,compra,SNDK,11,83.0294,2.0,"puntuación 1.00, tamaño x1.00",,,,
-puntuacion_sorpresa_25_15_amplio,2026-12-08,compra,SNDK,11,83.0294,2.0,"puntuación 1.00, tamaño x1.00",,,,
-momentum_reserva_amplio,2026-12-08,compra,000660.KS,1,834.953,2.0,momentum 12-1: +143 %,,,,
-momentum_reserva_amplio,2026-12-08,compra,028050.KS,19,47.2906,2.0,momentum 12-1: +169 %,,,,
+puntuacion_sorpresa_amplio,2026-12-07,venta,BE,5,186.1929,2.0,stop fase 2,,181.23,24.84,2026-11-24
 momentum_pequenas_kronos,2026-12-08,compra,AGL,8,95.6634,2.0,momentum 12-1: +549 %,,,,
-puntuacion_fija,2026-12-08,compra,MU,1,627.616,2.0,"puntuación 1.00, tamaño x1.00",,,,
-puntuacion_sorpresa_25_10_amplio,2026-12-08,compra,SNDK,11,83.0294,2.0,"puntuación 1.00, tamaño x1.00",,,,
+puntuacion_externa_amplio,2026-12-08,compra,SNDK,11,83.0294,2.0,"puntuación 1.00, tamaño x1.00",,,,
 momentum_pequenas,2026-12-08,compra,AGL,8,95.6634,2.0,momentum 12-1: +549 %,,,,
-puntuacion_fija_amplio,2026-12-08,compra,SNDK,11,83.0294,2.0,"puntuación 1.00, tamaño x1.00",,,,
 pequenas_azar_kronos,2026-12-08,compra,SEPN,12,45.4769,2.0,pequeña al azar,,,,
+puntuacion_fija,2026-12-08,compra,MU,1,627.616,2.0,"puntuación 1.00, tamaño x1.00",,,,
+momentum_reserva_amplio,2026-12-08,compra,028050.KS,19,47.2906,2.0,momentum 12-1: +169 %,,,,
 momentum_reserva_amplio,2026-12-08,compra,6098.T,9,95.0654,2.0,momentum 12-1: +140 %,,,,
+momentum_reserva_amplio,2026-12-08,compra,000660.KS,1,834.953,2.0,momentum 12-1: +143 %,,,,
+puntuacion_sorpresa_amplio,2026-12-08,compra,SNDK,11,83.0294,2.0,"puntuación 1.00, tamaño x1.00",,,,
+pequenas_azar,2026-12-08,compra,SEPN,12,45.4769,2.0,pequeña al azar,,,,
+puntuacion_fija_amplio,2026-12-08,compra,SNDK,11,83.0294,2.0,"puntuación 1.00, tamaño x1.00",,,,
+puntuacion_sorpresa_25_10_amplio,2026-12-08,compra,SNDK,11,83.0294,2.0,"puntuación 1.00, tamaño x1.00",,,,
+puntuacion_sorpresa_25_15_amplio,2026-12-08,compra,SNDK,11,83.0294,2.0,"puntuación 1.00, tamaño x1.00",,,,
 kronos_prevision,2026-12-10,venta,NVDA,6,115.4395,2.0,stop fase 1,,-175.78,-20.0,2026-12-01
-puntuacion_fija_amplio,2026-12-11,venta,DELL,3,277.5185,2.0,stop fase 1,,-91.55,-9.51,2026-12-01
-puntuacion_externa_amplio,2026-12-11,venta,DELL,3,277.5185,2.0,stop fase 1,,-26.77,-2.66,2026-11-24
-puntuacion_sorpresa_amplio,2026-12-11,venta,DELL,3,277.5185,2.0,stop fase 1,,-26.77,-2.66,2026-11-24
-puntuacion_fija_amplio,2026-12-11,venta,EOS.AX,183,4.016,2.0,stop fase 1,,-187.73,-20.0,2026-12-01
-puntuacion_sorpresa_amplio,2026-12-11,venta,EOS.AX,187,4.016,2.0,stop fase 1,,-191.75,-20.0,2026-12-01
 momentum_analistas_amplio,2026-12-11,venta,DELL,2,277.5185,2.0,stop fase 1,,-19.18,-2.66,2026-11-24
-momentum_pequenas,2026-12-14,venta,DALXF,115,8.3913,2.0,stop fase 2,,100.73,12.17,2026-11-24
-puntuacion_externa_amplio,2026-12-14,venta,EOS.AX,195,3.843,2.0,stop fase 1,,-115.09,-12.91,2026-11-24
+puntuacion_externa_amplio,2026-12-11,venta,DELL,3,277.5185,2.0,stop fase 1,,-26.77,-2.66,2026-11-24
+puntuacion_fija_amplio,2026-12-11,venta,EOS.AX,183,4.016,2.0,stop fase 1,,-187.73,-20.0,2026-12-01
+puntuacion_sorpresa_amplio,2026-12-11,venta,DELL,3,277.5185,2.0,stop fase 1,,-26.77,-2.66,2026-11-24
+puntuacion_fija_amplio,2026-12-11,venta,DELL,3,277.5185,2.0,stop fase 1,,-91.55,-9.51,2026-12-01
+puntuacion_sorpresa_amplio,2026-12-11,venta,EOS.AX,187,4.016,2.0,stop fase 1,,-191.75,-20.0,2026-12-01
 momentum_pequenas_kronos,2026-12-14,venta,DALXF,115,8.3913,2.0,stop fase 2,,100.73,12.17,2026-11-24
+puntuacion_externa_amplio,2026-12-14,venta,EOS.AX,195,3.843,2.0,stop fase 1,,-115.09,-12.91,2026-11-24
+momentum_pequenas,2026-12-14,venta,DALXF,115,8.3913,2.0,stop fase 2,,100.73,12.17,2026-11-24
+puntuacion_externa_amplio,2026-12-15,compra,SOI.PA,8,103.9,2.0,"puntuación 1.00, tamaño x1.00",,,,
+momentum_pequenas,2026-12-15,compra,SLG.V,258,3.2392,2.0,momentum 12-1: +824 %,,,,
+puntuacion_fija_amplio,2026-12-15,compra,SOI.PA,8,103.9,2.0,"puntuación 1.00, tamaño x1.00",,,,
+puntuacion_fija_amplio,2026-12-15,compra,000500.KS,5,168.0779,2.0,"puntuación 1.00, tamaño x1.00",,,,
+momentum_analistas_amplio,2026-12-15,compra,000500.KS,5,168.0779,2.0,momentum 12-1: +498 %,,,,
+momentum_reserva_amplio,2026-12-15,compra,SOI.PA,8,103.9,2.0,momentum 12-1: +329 %,,,,
+momentum_reserva_amplio,2026-12-15,compra,000500.KS,5,168.0779,2.0,momentum 12-1: +498 %,,,,
+momentum_reserva,2026-12-15,compra,MU,1,705.1426,2.0,momentum 12-1: +226 % (amarilla lenta),,,,
+puntuacion_sorpresa_amplio,2026-12-15,compra,SOI.PA,8,103.9,2.0,"puntuación 1.00, tamaño x1.00",,,,
+kronos_prevision,2026-12-15,venta,STLAM.MI,284,2.8608,2.0,stop fase 1,,-191.21,-18.73,2026-11-13
+momentum_pequenas_kronos,2026-12-15,venta,SCRI.NE,44,27.6412,2.0,stop fase 2,,226.38,23.37,2026-11-13
+momentum_pequenas_kronos,2026-12-15,compra,SLG.V,258,3.2392,2.0,momentum 12-1: +824 %,,,,
+puntuacion_externa_amplio,2026-12-15,compra,000500.KS,5,168.0779,2.0,"puntuación 1.00, tamaño x1.00",,,,
+puntuacion_sorpresa_amplio,2026-12-15,compra,000500.KS,5,168.0779,2.0,"puntuación 1.00, tamaño x1.00",,,,
