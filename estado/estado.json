@@ -1,7 +1,7 @@
 {
  "pares_largo_corto": {
   "nombre": "pares_largo_corto",
-  "efectivo": 49903.09385686327,
+  "efectivo": 49902.67916605885,
   "capital_inicial": 50000.0,
   "posiciones": {
    "NVDA": {
@@ -72,7 +72,7 @@
      "p": 0.019645139068363383,
      "armado": 0,
      "abierto": null,
-     "z": -2.11
+     "z": -2.12
     },
     {
      "a": "ISP.MI",
@@ -202,6 +202,10 @@
    [
     "2026-12-16",
     47899.22
+   ],
+   [
+    "2026-12-17",
+    47948.47
    ]
   ],
   "operaciones": [
@@ -246,7 +250,7 @@
     "grupo": "ISP.MI|UNI.MC"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "pares_solo_largo": {
   "nombre": "pares_solo_largo",
@@ -305,7 +309,7 @@
      "p": 0.019645139068363383,
      "armado": 0,
      "abierto": null,
-     "z": -2.11
+     "z": -2.12
     },
     {
      "a": "ISP.MI",
@@ -435,6 +439,10 @@
    [
     "2026-12-16",
     48650.61
+   ],
+   [
+    "2026-12-17",
+    48610.19
    ]
   ],
   "operaciones": [
@@ -459,7 +467,7 @@
     "grupo": "ISP.MI|UNI.MC"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "pequenas_azar": {
   "nombre": "pequenas_azar",
@@ -674,6 +682,10 @@
    [
     "2026-12-16",
     9316.86
+   ],
+   [
+    "2026-12-17",
+    9307.88
    ]
   ],
   "operaciones": [
@@ -831,7 +843,7 @@
     "motivo": "pequeña al azar"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "momentum_pequenas": {
   "nombre": "momentum_pequenas",
@@ -914,8 +926,8 @@
     "fecha_entrada": "2026-12-15",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 3.3811467374151882,
-    "stop": 2.7049173899321506,
+    "maximo": 3.533980705377975,
+    "stop": 2.82718456430238,
     "fase": 1
    }
   },
@@ -1035,6 +1047,10 @@
    [
     "2026-12-16",
     8392.05
+   ],
+   [
+    "2026-12-17",
+    8513.29
    ]
   ],
   "operaciones": [
@@ -1363,7 +1379,7 @@
     "fecha_entrada": "2026-11-13"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "maximo_52s": {
   "nombre": "maximo_52s",
@@ -1426,8 +1442,8 @@
     "fecha_entrada": "2026-11-24",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 22.07325175931169,
-    "stop": 19.865926583380524,
+    "maximo": 22.489440072385655,
+    "stop": 20.24049606514709,
     "fase": 2
    },
    "SAN.PA": {
@@ -1574,6 +1590,10 @@
    [
     "2026-12-16",
     10486.13
+   ],
+   [
+    "2026-12-17",
+    10517.89
    ]
   ],
   "operaciones": [
@@ -1668,7 +1688,7 @@
     "motivo": "máximo 52 semanas, volumen x4.2"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "puntuacion_fija": {
   "nombre": "puntuacion_fija",
@@ -1887,6 +1907,10 @@
    [
     "2026-12-16",
     8808.24
+   ],
+   [
+    "2026-12-17",
+    8773.54
    ]
   ],
   "operaciones": [
@@ -2128,7 +2152,7 @@
     "motivo": "puntuación 1.00, tamaño x1.00"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "puntuacion_tamano": {
   "nombre": "puntuacion_tamano",
@@ -2304,6 +2328,10 @@
    [
     "2026-12-16",
     8071.48
+   ],
+   [
+    "2026-12-17",
+    8058.43
    ]
   ],
   "operaciones": [
@@ -2446,7 +2474,7 @@
     "motivo": "puntuación 0.91, tamaño x1.73"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "kronos_prevision": {
   "nombre": "kronos_prevision",
@@ -2642,6 +2670,10 @@
    [
     "2026-12-16",
     9128.25
+   ],
+   [
+    "2026-12-17",
+    9095.79
    ]
   ],
   "operaciones": [
@@ -2802,7 +2834,7 @@
     "fecha_entrada": "2026-11-13"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "momentum": {
   "nombre": "momentum",
@@ -3019,6 +3051,10 @@
    [
     "2026-12-16",
     8618.21
+   ],
+   [
+    "2026-12-17",
+    8613.01
    ]
   ],
   "operaciones": [
@@ -3218,7 +3254,7 @@
     "motivo": "momentum 12-1: +66 %"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "momentum_semaforo": {
   "nombre": "momentum_semaforo",
@@ -3336,7 +3372,7 @@
      "minimo": 0,
      "precio_stop": 566.6425,
      "precio_compra": 708.303125,
-     "fuera": 0,
+     "fuera": 1,
      "liberada": "2026-12-14"
     },
     "AMD": {
@@ -3346,17 +3382,18 @@
      "minimo": 0,
      "precio_stop": 410.3378,
      "precio_compra": 512.92225,
-     "fuera": 0,
+     "fuera": 1,
      "liberada": "2026-12-16"
     },
     "005930.KS": {
-     "estado": "rojo",
-     "tipo": "nueva",
+     "estado": "amarillo",
+     "tipo": "lenta",
      "desde": "2026-11-25",
      "minimo": 0,
      "precio_stop": 116.1458,
      "precio_compra": 145.18224999999998,
-     "fuera": 0
+     "fuera": 0,
+     "liberada": "2026-12-17"
     },
     "TXN": {
      "estado": "rojo",
@@ -3365,7 +3402,7 @@
      "minimo": 0,
      "precio_stop": 225.7187,
      "precio_compra": 282.148375,
-     "fuera": 0
+     "fuera": 1
     },
     "8035.T": {
      "estado": "rojo",
@@ -3486,6 +3523,10 @@
    [
     "2026-12-16",
     8618.21
+   ],
+   [
+    "2026-12-17",
+    8613.01
    ]
   ],
   "operaciones": [
@@ -3685,7 +3726,7 @@
     "motivo": "momentum 12-1: +66 %"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "momentum_reserva": {
   "nombre": "momentum_reserva",
@@ -3783,17 +3824,18 @@
      "minimo": 0,
      "precio_stop": 410.3378,
      "precio_compra": 512.92225,
-     "fuera": 0,
+     "fuera": 1,
      "liberada": "2026-12-16"
     },
     "005930.KS": {
-     "estado": "rojo",
-     "tipo": "nueva",
+     "estado": "amarillo",
+     "tipo": "lenta",
      "desde": "2026-11-25",
      "minimo": 0,
      "precio_stop": 116.1458,
      "precio_compra": 145.18224999999998,
-     "fuera": 0
+     "fuera": 0,
+     "liberada": "2026-12-17"
     },
     "TXN": {
      "estado": "rojo",
@@ -3802,7 +3844,7 @@
      "minimo": 0,
      "precio_stop": 225.7187,
      "precio_compra": 282.148375,
-     "fuera": 0
+     "fuera": 1
     },
     "8035.T": {
      "estado": "rojo",
@@ -3923,6 +3965,10 @@
    [
     "2026-12-16",
     8733.8
+   ],
+   [
+    "2026-12-17",
+    8747.79
    ]
   ],
   "operaciones": [
@@ -4095,7 +4141,7 @@
     "motivo": "momentum 12-1: +226 % (amarilla lenta)"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "tendencia_200": {
   "nombre": "tendencia_200",
@@ -4308,6 +4354,10 @@
    [
     "2026-12-16",
     9351.94
+   ],
+   [
+    "2026-12-17",
+    9318.18
    ]
   ],
   "operaciones": [
@@ -4423,7 +4473,7 @@
     "motivo": "cruza media 200"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "rebote": {
   "nombre": "rebote",
@@ -4574,6 +4624,10 @@
    [
     "2026-12-16",
     9866.49
+   ],
+   [
+    "2026-12-17",
+    9813.73
    ]
   ],
   "operaciones": [
@@ -4614,7 +4668,7 @@
     "motivo": "rebote, caída 64 % desde máximo 5 años"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "baja_volatilidad": {
   "nombre": "baja_volatilidad",
@@ -4825,6 +4879,10 @@
    [
     "2026-12-16",
     9762.52
+   ],
+   [
+    "2026-12-17",
+    9748.49
    ]
   ],
   "operaciones": [
@@ -4919,7 +4977,7 @@
     "motivo": "volatilidad 19 % anual"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "azar_grandes": {
   "nombre": "azar_grandes",
@@ -5133,6 +5191,10 @@
    [
     "2026-12-16",
     9220.81
+   ],
+   [
+    "2026-12-17",
+    9122.52
    ]
   ],
   "operaciones": [
@@ -5269,7 +5331,7 @@
     "motivo": "azar"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "momentum_amplio": {
   "nombre": "momentum_amplio",
@@ -5487,6 +5549,10 @@
    [
     "2026-12-16",
     9178.67
+   ],
+   [
+    "2026-12-17",
+    9269.66
    ]
   ],
   "operaciones": [
@@ -5707,7 +5773,7 @@
     "motivo": "momentum 12-1: +184 %"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "momentum_semaforo_amplio": {
   "nombre": "momentum_semaforo_amplio",
@@ -5835,7 +5901,7 @@
      "minimo": 0,
      "precio_stop": 82.0258,
      "precio_compra": 103.60717443476064,
-     "fuera": 0,
+     "fuera": 1,
      "liberada": "2026-12-16"
     },
     "MU": {
@@ -5845,7 +5911,7 @@
      "minimo": 0,
      "precio_stop": 566.6425,
      "precio_compra": 708.303125,
-     "fuera": 0,
+     "fuera": 1,
      "liberada": "2026-12-14"
     },
     "DELL": {
@@ -5855,17 +5921,7 @@
      "minimo": 0,
      "precio_stop": 266.0655,
      "precio_compra": 332.58187499999997,
-     "fuera": 0,
-     "liberada": "2026-12-03"
-    },
-    "LITE": {
-     "estado": "amarillo",
-     "tipo": "rapida",
-     "desde": "2026-11-20",
-     "minimo": 0,
-     "precio_stop": 443.7924,
-     "precio_compra": 554.7405,
-     "fuera": 9,
+     "fuera": 1,
      "liberada": "2026-12-03"
     },
     "402340.KS": {
@@ -5989,6 +6045,10 @@
    [
     "2026-12-16",
     9178.67
+   ],
+   [
+    "2026-12-17",
+    9269.66
    ]
   ],
   "operaciones": [
@@ -6209,7 +6269,7 @@
     "motivo": "momentum 12-1: +184 %"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "momentum_reserva_amplio": {
   "nombre": "momentum_reserva_amplio",
@@ -6337,7 +6397,7 @@
      "minimo": 0,
      "precio_stop": 82.0258,
      "precio_compra": 103.60717443476064,
-     "fuera": 0,
+     "fuera": 1,
      "liberada": "2026-12-16"
     },
     "MU": {
@@ -6347,7 +6407,7 @@
      "minimo": 0,
      "precio_stop": 566.6425,
      "precio_compra": 708.303125,
-     "fuera": 0,
+     "fuera": 1,
      "liberada": "2026-12-14"
     },
     "DELL": {
@@ -6357,17 +6417,7 @@
      "minimo": 0,
      "precio_stop": 266.0655,
      "precio_compra": 332.58187499999997,
-     "fuera": 0,
-     "liberada": "2026-12-03"
-    },
-    "LITE": {
-     "estado": "amarillo",
-     "tipo": "rapida",
-     "desde": "2026-11-20",
-     "minimo": 0,
-     "precio_stop": 443.7924,
-     "precio_compra": 554.7405,
-     "fuera": 9,
+     "fuera": 1,
      "liberada": "2026-12-03"
     },
     "402340.KS": {
@@ -6491,6 +6541,10 @@
    [
     "2026-12-16",
     8956.01
+   ],
+   [
+    "2026-12-17",
+    9103.28
    ]
   ],
   "operaciones": [
@@ -6711,7 +6765,7 @@
     "motivo": "momentum 12-1: +329 %"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "puntuacion_fija_amplio": {
   "nombre": "puntuacion_fija_amplio",
@@ -6932,6 +6986,10 @@
    [
     "2026-12-16",
     8952.28
+   ],
+   [
+    "2026-12-17",
+    9006.88
    ]
   ],
   "operaciones": [
@@ -7215,7 +7273,7 @@
     "motivo": "puntuación 1.00, tamaño x1.00"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "momentum_externa_amplio": {
   "nombre": "momentum_externa_amplio",
@@ -7433,6 +7491,10 @@
    [
     "2026-12-16",
     9153.31
+   ],
+   [
+    "2026-12-17",
+    9224.81
    ]
   ],
   "operaciones": [
@@ -7653,7 +7715,7 @@
     "motivo": "momentum 12-1: +174 %"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "puntuacion_externa_amplio": {
   "nombre": "puntuacion_externa_amplio",
@@ -7874,6 +7936,10 @@
    [
     "2026-12-16",
     9088.56
+   ],
+   [
+    "2026-12-17",
+    9214.56
    ]
   ],
   "operaciones": [
@@ -8157,7 +8223,7 @@
     "motivo": "puntuación 1.00, tamaño x1.00"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "puntuacion_sorpresa_amplio": {
   "nombre": "puntuacion_sorpresa_amplio",
@@ -8378,6 +8444,10 @@
    [
     "2026-12-16",
     9127.53
+   ],
+   [
+    "2026-12-17",
+    9182.13
    ]
   ],
   "operaciones": [
@@ -8661,7 +8731,7 @@
     "motivo": "puntuación 1.00, tamaño x1.00"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "puntuacion_sorpresa_25_15_amplio": {
   "nombre": "puntuacion_sorpresa_25_15_amplio",
@@ -8889,6 +8959,10 @@
    [
     "2026-12-16",
     9195.82
+   ],
+   [
+    "2026-12-17",
+    9231.59
    ]
   ],
   "operaciones": [
@@ -9109,7 +9183,7 @@
     "motivo": "puntuación 1.00, tamaño x1.00"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "puntuacion_sorpresa_25_10_amplio": {
   "nombre": "puntuacion_sorpresa_25_10_amplio",
@@ -9337,6 +9411,10 @@
    [
     "2026-12-16",
     9236.43
+   ],
+   [
+    "2026-12-17",
+    9272.19
    ]
   ],
   "operaciones": [
@@ -9557,7 +9635,7 @@
     "motivo": "puntuación 1.00, tamaño x1.00"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "momentum_analistas_amplio": {
   "nombre": "momentum_analistas_amplio",
@@ -9777,6 +9855,10 @@
    [
     "2026-12-16",
     8786.94
+   ],
+   [
+    "2026-12-17",
+    8870.74
    ]
   ],
   "operaciones": [
@@ -10039,7 +10121,7 @@
     "motivo": "momentum 12-1: +498 %"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "azar_amplio": {
   "nombre": "azar_amplio",
@@ -10250,6 +10332,10 @@
    [
     "2026-12-16",
     9661.92
+   ],
+   [
+    "2026-12-17",
+    9650.18
    ]
   ],
   "operaciones": [
@@ -10344,7 +10430,7 @@
     "motivo": "azar"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "ref_mundo": {
   "nombre": "ref_mundo",
@@ -10462,6 +10548,10 @@
    [
     "2026-12-16",
     9494.43
+   ],
+   [
+    "2026-12-17",
+    9473.43
    ]
   ],
   "operaciones": [
@@ -10475,7 +10565,7 @@
     "motivo": "referencia"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "ref_sp500": {
   "nombre": "ref_sp500",
@@ -10593,6 +10683,10 @@
    [
     "2026-12-16",
     9418.74
+   ],
+   [
+    "2026-12-17",
+    9418.74
    ]
   ],
   "operaciones": [
@@ -10606,7 +10700,7 @@
     "motivo": "referencia"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "ref_mundo_sin_eeuu": {
   "nombre": "ref_mundo_sin_eeuu",
@@ -10724,6 +10818,10 @@
    [
     "2026-12-16",
     9436.73
+   ],
+   [
+    "2026-12-17",
+    9436.73
    ]
   ],
   "operaciones": [
@@ -10737,7 +10835,7 @@
     "motivo": "referencia"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "ref_europa": {
   "nombre": "ref_europa",
@@ -10855,6 +10953,10 @@
    [
     "2026-12-16",
     9600.78
+   ],
+   [
+    "2026-12-17",
+    9527.28
    ]
   ],
   "operaciones": [
@@ -10868,7 +10970,7 @@
     "motivo": "referencia"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "ref_bono_eeuu": {
   "nombre": "ref_bono_eeuu",
@@ -10986,6 +11088,10 @@
    [
     "2026-12-16",
     10488.33
+   ],
+   [
+    "2026-12-17",
+    10488.33
    ]
   ],
   "operaciones": [
@@ -10999,7 +11105,7 @@
     "motivo": "referencia"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "ref_bono_china": {
   "nombre": "ref_bono_china",
@@ -11117,6 +11223,10 @@
    [
     "2026-12-16",
     10189.48
+   ],
+   [
+    "2026-12-17",
+    10189.48
    ]
   ],
   "operaciones": [
@@ -11130,7 +11240,7 @@
     "motivo": "referencia"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "pequenas_azar_kronos": {
   "nombre": "pequenas_azar_kronos",
@@ -11345,6 +11455,10 @@
    [
     "2026-12-16",
     9316.86
+   ],
+   [
+    "2026-12-17",
+    9307.88
    ]
   ],
   "operaciones": [
@@ -11502,7 +11616,7 @@
     "motivo": "pequeña al azar"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "momentum_pequenas_kronos": {
   "nombre": "momentum_pequenas_kronos",
@@ -11585,8 +11699,8 @@
     "fecha_entrada": "2026-12-15",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 3.3811467374151882,
-    "stop": 2.7049173899321506,
+    "maximo": 3.533980705377975,
+    "stop": 2.82718456430238,
     "fase": 1
    }
   },
@@ -11706,6 +11820,10 @@
    [
     "2026-12-16",
     8418.49
+   ],
+   [
+    "2026-12-17",
+    8539.73
    ]
   ],
   "operaciones": [
@@ -12034,7 +12152,7 @@
     "fecha_entrada": "2026-11-13"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "maximo_52s_kronos": {
   "nombre": "maximo_52s_kronos",
@@ -12097,10 +12215,10 @@
     "fecha_entrada": "2026-11-24",
     "comision_entrada": 2.0,
     "dividendos": 0.0,
-    "maximo": 22.07325175931169,
-    "stop": 20.307391618566758,
+    "maximo": 22.489440072385655,
+    "stop": 20.690284866594805,
     "fase": 2,
-    "prevision_kronos": -39.5,
+    "prevision_kronos": -60.97,
     "distancia_stop": 0.08
    },
    "SAN.PA": {
@@ -12247,6 +12365,10 @@
    [
     "2026-12-16",
     10486.13
+   ],
+   [
+    "2026-12-17",
+    10517.89
    ]
   ],
   "operaciones": [
@@ -12341,7 +12463,7 @@
     "motivo": "máximo 52 semanas, volumen x4.2"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "momentum_kronos": {
   "nombre": "momentum_kronos",
@@ -12558,6 +12680,10 @@
    [
     "2026-12-16",
     8618.21
+   ],
+   [
+    "2026-12-17",
+    8613.01
    ]
   ],
   "operaciones": [
@@ -12757,7 +12883,7 @@
     "motivo": "momentum 12-1: +66 %"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "tendencia_200_kronos": {
   "nombre": "tendencia_200_kronos",
@@ -12970,6 +13096,10 @@
    [
     "2026-12-16",
     9351.94
+   ],
+   [
+    "2026-12-17",
+    9318.18
    ]
   ],
   "operaciones": [
@@ -13085,7 +13215,7 @@
     "motivo": "cruza media 200"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "rebote_kronos": {
   "nombre": "rebote_kronos",
@@ -13236,6 +13366,10 @@
    [
     "2026-12-16",
     9866.49
+   ],
+   [
+    "2026-12-17",
+    9813.73
    ]
   ],
   "operaciones": [
@@ -13276,7 +13410,7 @@
     "motivo": "rebote, caída 64 % desde máximo 5 años"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "baja_volatilidad_kronos": {
   "nombre": "baja_volatilidad_kronos",
@@ -13487,6 +13621,10 @@
    [
     "2026-12-16",
     9762.52
+   ],
+   [
+    "2026-12-17",
+    9748.49
    ]
   ],
   "operaciones": [
@@ -13581,7 +13719,7 @@
     "motivo": "volatilidad 19 % anual"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  },
  "azar_grandes_kronos": {
   "nombre": "azar_grandes_kronos",
@@ -13795,6 +13933,10 @@
    [
     "2026-12-16",
     9220.81
+   ],
+   [
+    "2026-12-17",
+    9122.52
    ]
   ],
   "operaciones": [
@@ -13931,6 +14073,6 @@
     "motivo": "azar"
    }
   ],
-  "ultima_fecha": "2026-12-16"
+  "ultima_fecha": "2026-12-17"
  }
 }
