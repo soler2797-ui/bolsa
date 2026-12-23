@@ -13478,6 +13478,14 @@ MRVL|2026-08-21 13:08:09|Oppenheimer,MRVL,2026-08-21 13:08:09,Oppenheimer,main,O
 MRVL|2026-08-21 09:47:22|BMO Capital,MRVL,2026-08-21 09:47:22,BMO Capital,init,Outperform,Outperform
 NVDA|2026-08-21 10:55:03|BMO Capital,NVDA,2026-08-21 10:55:03,BMO Capital,init,Outperform,Outperform
 OKTA|2026-08-21 16:11:24|JP Morgan,OKTA,2026-08-21 16:11:24,JP Morgan,main,Overweight,Overweight
+AGL|2026-08-24 13:56:27|JP Morgan,AGL,2026-08-24 13:56:27,JP Morgan,main,Underweight,Underweight
+DELL|2026-08-24 15:37:39|Morgan Stanley,DELL,2026-08-24 15:37:39,Morgan Stanley,main,Equal-Weight,Equal-Weight
+MRNA|2026-08-24 18:41:07|Barclays,MRNA,2026-08-24 18:41:07,Barclays,main,Equal-Weight,Equal-Weight
+MRVL|2026-08-24 15:56:02|Morgan Stanley,MRVL,2026-08-24 15:56:02,Morgan Stanley,main,Equal-Weight,Equal-Weight
+MRVL|2026-08-24 14:40:11|Wells Fargo,MRVL,2026-08-24 14:40:11,Wells Fargo,main,Overweight,Overweight
+NVDA|2026-08-24 12:53:52|Rosenblatt,NVDA,2026-08-24 12:53:52,Rosenblatt,main,Buy,Buy
+NVDA|2026-08-24 12:37:09|Keybanc,NVDA,2026-08-24 12:37:09,Keybanc,reit,Overweight,Overweight
+NVDA|2026-08-24 10:35:02|Cantor Fitzgerald,NVDA,2026-08-24 10:35:02,Cantor Fitzgerald,reit,Overweight,Overweight
 ADBE|2026-11-11 14:50:22|RBC Capital,ADBE,2026-11-11 14:50:22,RBC Capital,reit,Outperform,Outperform
 ADBE|2026-11-04 20:55:31|Citigroup,ADBE,2026-11-04 20:55:31,Citigroup,down,Neutral,Sell
 ADBE|2026-10-13 13:08:05|HSBC,ADBE,2026-10-13 13:08:05,HSBC,down,Buy,Hold
@@ -13504,7 +13512,6 @@ ADBE|2026-08-31 14:15:46|Jefferies,ADBE,2026-08-31 14:15:46,Jefferies,main,Hold,
 AGL|2026-11-11 13:33:15|StoneX,AGL,2026-11-11 13:33:15,StoneX,main,Buy,Buy
 AGL|2026-11-05 14:01:27|Evercore ISI Group,AGL,2026-11-05 14:01:27,Evercore ISI Group,main,In-Line,In-Line
 AGL|2026-09-15 12:02:52|Bernstein,AGL,2026-09-15 12:02:52,Bernstein,up,Market Perform,Outperform
-AGL|2026-08-24 13:56:27|JP Morgan,AGL,2026-08-24 13:56:27,JP Morgan,main,Underweight,Underweight
 AMD|2026-11-12 17:41:04|B of A Securities,AMD,2026-11-12 17:41:04,B of A Securities,main,Buy,Buy
 AMD|2026-11-12 14:52:04|RBC Capital,AMD,2026-11-12 14:52:04,RBC Capital,reit,Sector Perform,Sector Perform
 AMD|2026-11-12 12:24:23|William Blair,AMD,2026-11-12 12:24:23,William Blair,up,Market Perform,Outperform
@@ -13659,7 +13666,6 @@ DELL|2026-09-02 11:30:40|B of A Securities,DELL,2026-09-02 11:30:40,B of A Secur
 DELL|2026-09-01 17:58:11|Deutsche Bank,DELL,2026-09-01 17:58:11,Deutsche Bank,init,Buy,Hold
 DELL|2026-08-31 10:33:34|B of A Securities,DELL,2026-08-31 10:33:34,B of A Securities,main,Buy,Buy
 DELL|2026-08-26 12:53:16|UBS,DELL,2026-08-26 12:53:16,UBS,main,Neutral,Neutral
-DELL|2026-08-24 15:37:39|Morgan Stanley,DELL,2026-08-24 15:37:39,Morgan Stanley,main,Equal-Weight,Equal-Weight
 DIS|2026-10-16 20:35:59|Citigroup,DIS,2026-10-16 20:35:59,Citigroup,main,Buy,Buy
 DIS|2026-10-09 11:36:40|Needham,DIS,2026-10-09 11:36:40,Needham,reit,Buy,Buy
 DIS|2026-10-05 17:26:23|Raymond James,DIS,2026-10-05 17:26:23,Raymond James,main,Outperform,Outperform
@@ -13808,7 +13814,6 @@ MRNA|2026-09-30 10:21:51|Citigroup,MRNA,2026-09-30 10:21:51,Citigroup,down,Neutr
 MRNA|2026-09-03 11:50:06|Rothschild & Co,MRNA,2026-09-03 11:50:06,Rothschild & Co,down,Neutral,Sell
 MRNA|2026-08-28 11:49:28|Argus Research,MRNA,2026-08-28 11:49:28,Argus Research,up,Hold,Buy
 MRNA|2026-08-25 14:28:41|Wolfe Research,MRNA,2026-08-25 14:28:41,Wolfe Research,up,Underperform,Peer Perform
-MRNA|2026-08-24 18:41:07|Barclays,MRNA,2026-08-24 18:41:07,Barclays,main,Equal-Weight,Equal-Weight
 MRVL|2026-11-09 14:59:20|B. Riley Securities,MRVL,2026-11-09 14:59:20,B. Riley Securities,main,Buy,Buy
 MRVL|2026-11-03 16:17:03|B. Riley Securities,MRVL,2026-11-03 16:17:03,B. Riley Securities,main,Buy,Buy
 MRVL|2026-11-03 15:40:49|Wells Fargo,MRVL,2026-11-03 15:40:49,Wells Fargo,main,Overweight,Overweight
@@ -13847,8 +13852,6 @@ MRVL|2026-08-28 12:28:59|Cantor Fitzgerald,MRVL,2026-08-28 12:28:59,Cantor Fitzg
 MRVL|2026-08-28 10:57:25|Needham,MRVL,2026-08-28 10:57:25,Needham,main,Buy,Buy
 MRVL|2026-08-25 12:39:31|Susquehanna,MRVL,2026-08-25 12:39:31,Susquehanna,main,Positive,Positive
 MRVL|2026-08-25 12:06:28|Rosenblatt,MRVL,2026-08-25 12:06:28,Rosenblatt,main,Buy,Buy
-MRVL|2026-08-24 15:56:02|Morgan Stanley,MRVL,2026-08-24 15:56:02,Morgan Stanley,main,Equal-Weight,Equal-Weight
-MRVL|2026-08-24 14:40:11|Wells Fargo,MRVL,2026-08-24 14:40:11,Wells Fargo,main,Overweight,Overweight
 MU|2026-10-22 12:59:44|Rosenblatt,MU,2026-10-22 12:59:44,Rosenblatt,main,Buy,Buy
 MU|2026-10-22 09:55:50|Needham,MU,2026-10-22 09:55:50,Needham,reit,Buy,Buy
 MU|2026-10-13 12:16:41|Rosenblatt,MU,2026-10-13 12:16:41,Rosenblatt,main,Buy,Buy
@@ -13969,9 +13972,6 @@ NVDA|2026-08-27 11:55:18|Cantor Fitzgerald,NVDA,2026-08-27 11:55:18,Cantor Fitzg
 NVDA|2026-08-27 11:49:27|Needham,NVDA,2026-08-27 11:49:27,Needham,main,Buy,Buy
 NVDA|2026-08-27 11:46:13|Raymond James,NVDA,2026-08-27 11:46:13,Raymond James,main,Strong Buy,Strong Buy
 NVDA|2026-08-25 10:01:49|Raymond James,NVDA,2026-08-25 10:01:49,Raymond James,main,Strong Buy,Strong Buy
-NVDA|2026-08-24 12:53:52|Rosenblatt,NVDA,2026-08-24 12:53:52,Rosenblatt,main,Buy,Buy
-NVDA|2026-08-24 12:37:09|Keybanc,NVDA,2026-08-24 12:37:09,Keybanc,reit,Overweight,Overweight
-NVDA|2026-08-24 10:35:02|Cantor Fitzgerald,NVDA,2026-08-24 10:35:02,Cantor Fitzgerald,reit,Overweight,Overweight
 NXPI|2026-10-28 22:05:01|Jefferies,NXPI,2026-10-28 22:05:01,Jefferies,main,Buy,Buy
 NXPI|2026-10-28 20:03:26|Citigroup,NXPI,2026-10-28 20:03:26,Citigroup,main,Neutral,Neutral
 NXPI|2026-10-28 17:05:51|Truist Securities,NXPI,2026-10-28 17:05:51,Truist Securities,main,Buy,Buy
