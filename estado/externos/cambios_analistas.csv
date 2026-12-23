@@ -1179,25 +1179,6 @@ AOS|2026-07-31 19:45:26|Citigroup,AOS,2026-07-31 19:45:26,Citigroup,main,Neutral
 AOS|2026-07-31 13:32:28|Stifel,AOS,2026-07-31 13:32:28,Stifel,main,Buy,Buy
 AOS|2026-07-20 14:39:38|Stifel,AOS,2026-07-20 14:39:38,Stifel,main,Buy,Buy
 AOS|2026-06-10 18:00:10|Oppenheimer,AOS,2026-06-10 18:00:10,Oppenheimer,main,Outperform,Outperform
-APA|2026-11-12 12:53:41|Bernstein,APA,2026-11-12 12:53:41,Bernstein,main,Market Perform,Market Perform
-APA|2026-11-09 13:22:09|Truist Securities,APA,2026-11-09 13:22:09,Truist Securities,main,Hold,Hold
-APA|2026-11-05 18:07:28|Barclays,APA,2026-11-05 18:07:28,Barclays,main,Equal-Weight,Equal-Weight
-APA|2026-11-05 14:40:28|Stephens & Co.,APA,2026-11-05 14:40:28,Stephens & Co.,main,Equal-Weight,Equal-Weight
-APA|2026-11-05 14:05:59|Evercore ISI Group,APA,2026-11-05 14:05:59,Evercore ISI Group,main,In-Line,In-Line
-APA|2026-10-20 11:37:37|Susquehanna,APA,2026-10-20 11:37:37,Susquehanna,main,Positive,Positive
-APA|2026-10-15 20:25:42|Scotiabank,APA,2026-10-15 20:25:42,Scotiabank,init,,Sector Perform
-APA|2026-10-15 17:45:26|Mizuho,APA,2026-10-15 17:45:26,Mizuho,main,Underperform,Underperform
-APA|2026-10-15 15:56:32|Morgan Stanley,APA,2026-10-15 15:56:32,Morgan Stanley,main,Underweight,Underweight
-APA|2026-10-15 15:03:25|RBC Capital,APA,2026-10-15 15:03:25,RBC Capital,main,Sector Perform,Sector Perform
-APA|2026-10-14 14:18:35|Wells Fargo,APA,2026-10-14 14:18:35,Wells Fargo,main,Equal-Weight,Equal-Weight
-APA|2026-10-12 21:13:36|UBS,APA,2026-10-12 21:13:36,UBS,main,Neutral,Neutral
-APA|2026-10-12 18:13:01|Truist Securities,APA,2026-10-12 18:13:01,Truist Securities,main,Hold,Hold
-APA|2026-10-09 12:28:29|Stephens & Co.,APA,2026-10-09 12:28:29,Stephens & Co.,reit,Equal-Weight,Equal-Weight
-APA|2026-09-21 12:56:30|Truist Securities,APA,2026-09-21 12:56:30,Truist Securities,main,Hold,Hold
-APA|2026-09-14 19:02:14|UBS,APA,2026-09-14 19:02:14,UBS,main,Neutral,Neutral
-APA|2026-09-03 09:40:46|Seaport Global,APA,2026-09-03 09:40:46,Seaport Global,init,,Neutral
-APA|2026-09-02 14:25:34|Raymond James,APA,2026-09-02 14:25:34,Raymond James,main,Outperform,Outperform
-APA|2026-09-02 14:00:42|Wells Fargo,APA,2026-09-02 14:00:42,Wells Fargo,main,Equal-Weight,Equal-Weight
 APA|2026-08-20 18:57:52|Citigroup,APA,2026-08-20 18:57:52,Citigroup,main,Neutral,Neutral
 APA|2026-08-19 12:49:23|Argus Research,APA,2026-08-19 12:49:23,Argus Research,up,Hold,Buy
 APA|2026-08-17 13:16:08|Barclays,APA,2026-08-17 13:16:08,Barclays,main,Equal-Weight,Equal-Weight
@@ -1660,27 +1641,6 @@ BDX|2026-08-07 13:51:42|Wells Fargo,BDX,2026-08-07 13:51:42,Wells Fargo,main,Equ
 BDX|2026-08-05 19:39:30|TD Cowen,BDX,2026-08-05 19:39:30,TD Cowen,main,Hold,Hold
 BDX|2026-07-28 18:22:00|UBS,BDX,2026-07-28 18:22:00,UBS,init,,Buy
 BDX|2026-07-06 15:40:37|Evercore ISI Group,BDX,2026-07-06 15:40:37,Evercore ISI Group,main,Outperform,Outperform
-BE|2026-11-09 13:48:22|RBC Capital,BE,2026-11-09 13:48:22,RBC Capital,reit,Outperform,Outperform
-BE|2026-11-03 11:54:55|Barclays,BE,2026-11-03 11:54:55,Barclays,up,Equal-Weight,Overweight
-BE|2026-10-29 20:18:42|Citigroup,BE,2026-10-29 20:18:42,Citigroup,main,Neutral,Neutral
-BE|2026-10-26 14:35:29|Barclays,BE,2026-10-26 14:35:29,Barclays,main,Equal-Weight,Equal-Weight
-BE|2026-10-26 13:44:45|Wells Fargo,BE,2026-10-26 13:44:45,Wells Fargo,main,Equal-Weight,Equal-Weight
-BE|2026-10-23 16:42:20|JP Morgan,BE,2026-10-23 16:42:20,JP Morgan,main,Overweight,Overweight
-BE|2026-10-23 13:57:52|RBC Capital,BE,2026-10-23 13:57:52,RBC Capital,reit,Outperform,Outperform
-BE|2026-10-23 12:38:22|Keybanc,BE,2026-10-23 12:38:22,Keybanc,reit,Sector Weight,Sector Weight
-BE|2026-10-23 11:58:51|Morgan Stanley,BE,2026-10-23 11:58:51,Morgan Stanley,main,Overweight,Overweight
-BE|2026-10-23 10:04:17|Bernstein,BE,2026-10-23 10:04:17,Bernstein,main,Market Perform,Market Perform
-BE|2026-10-23 09:57:22|BTIG,BE,2026-10-23 09:57:22,BTIG,main,Buy,Buy
-BE|2026-10-16 11:58:58|Truist Securities,BE,2026-10-16 11:58:58,Truist Securities,main,Hold,Hold
-BE|2026-10-15 11:51:32|Baird,BE,2026-10-15 11:51:32,Baird,main,Outperform,Outperform
-BE|2026-10-07 21:27:01|UBS,BE,2026-10-07 21:27:01,UBS,main,Buy,Buy
-BE|2026-10-07 11:27:54|Bernstein,BE,2026-10-07 11:27:54,Bernstein,reit,Market Perform,Market Perform
-BE|2026-10-02 14:44:12|Barclays,BE,2026-10-02 14:44:12,Barclays,main,Equal-Weight,Equal-Weight
-BE|2026-10-01 15:51:00|Barclays,BE,2026-10-01 15:51:00,Barclays,main,Equal-Weight,Equal-Weight
-BE|2026-09-29 13:50:36|Jefferies,BE,2026-09-29 13:50:36,Jefferies,main,Hold,Hold
-BE|2026-09-28 20:27:07|RBC Capital,BE,2026-09-28 20:27:07,RBC Capital,main,Outperform,Outperform
-BE|2026-09-14 17:56:23|Mizuho,BE,2026-09-14 17:56:23,Mizuho,main,Outperform,Outperform
-BE|2026-08-27 12:54:46|Bernstein,BE,2026-08-27 12:54:46,Bernstein,reit,Market Perform,Market Perform
 BE|2026-08-14 12:42:26|Jefferies,BE,2026-08-14 12:42:26,Jefferies,main,Hold,Hold
 BE|2026-07-30 13:39:06|Wells Fargo,BE,2026-07-30 13:39:06,Wells Fargo,main,Equal-Weight,Equal-Weight
 BE|2026-07-30 10:17:13|Mizuho,BE,2026-07-30 10:17:13,Mizuho,up,Neutral,Outperform
@@ -3261,61 +3221,6 @@ CRM|2026-07-09 10:04:02|Keybanc,CRM,2026-07-09 10:04:02,Keybanc,down,Overweight,
 CRM|2026-07-01 12:39:58|Guggenheim,CRM,2026-07-01 12:39:58,Guggenheim,up,Neutral,Buy
 CRM|2026-06-16 16:05:58|Needham,CRM,2026-06-16 16:05:58,Needham,reit,Buy,Buy
 CRM|2026-06-16 15:46:54|Canaccord Genuity,CRM,2026-06-16 15:46:54,Canaccord Genuity,main,Buy,Buy
-CRWD|2026-11-09 17:12:00|Bernstein,CRWD,2026-11-09 17:12:00,Bernstein,main,Market Perform,Market Perform
-CRWD|2026-11-02 11:12:13|Deutsche Bank,CRWD,2026-11-02 11:12:13,Deutsche Bank,up,Hold,Buy
-CRWD|2026-10-22 11:56:38|Mizuho,CRWD,2026-10-22 11:56:38,Mizuho,main,Outperform,Outperform
-CRWD|2026-10-16 13:17:44|Keybanc,CRWD,2026-10-16 13:17:44,Keybanc,main,Overweight,Overweight
-CRWD|2026-10-15 18:32:42|Citigroup,CRWD,2026-10-15 18:32:42,Citigroup,main,Buy,Buy
-CRWD|2026-10-14 19:59:43|Freedom Broker,CRWD,2026-10-14 19:59:43,Freedom Broker,main,Buy,Buy
-CRWD|2026-10-14 10:39:11|BTIG,CRWD,2026-10-14 10:39:11,BTIG,main,Buy,Buy
-CRWD|2026-10-13 15:11:26|Wells Fargo,CRWD,2026-10-13 15:11:26,Wells Fargo,main,Overweight,Overweight
-CRWD|2026-10-09 10:13:15|Needham,CRWD,2026-10-09 10:13:15,Needham,main,Buy,Buy
-CRWD|2026-10-08 14:39:33|BMO Capital,CRWD,2026-10-08 14:39:33,BMO Capital,main,Outperform,Outperform
-CRWD|2026-10-08 12:29:35|Amerx,CRWD,2026-10-08 12:29:35,Amerx,init,,Underweight
-CRWD|2026-10-06 12:37:23|StoneX,CRWD,2026-10-06 12:37:23,StoneX,main,Buy,Buy
-CRWD|2026-10-02 13:53:59|TD Cowen,CRWD,2026-10-02 13:53:59,TD Cowen,main,Buy,Buy
-CRWD|2026-09-21 17:53:47|Morgan Stanley,CRWD,2026-09-21 17:53:47,Morgan Stanley,main,Overweight,Overweight
-CRWD|2026-09-18 17:53:00|B of A Securities,CRWD,2026-09-18 17:53:00,B of A Securities,main,Neutral,Neutral
-CRWD|2026-09-18 12:46:14|Stephens & Co.,CRWD,2026-09-18 12:46:14,Stephens & Co.,main,Overweight,Overweight
-CRWD|2026-09-17 11:53:22|Bernstein,CRWD,2026-09-17 11:53:22,Bernstein,main,Market Perform,Market Perform
-CRWD|2026-09-04 19:37:00|Macquarie,CRWD,2026-09-04 19:37:00,Macquarie,main,Neutral,Neutral
-CRWD|2026-09-04 17:44:26|Roth Capital,CRWD,2026-09-04 17:44:26,Roth Capital,main,Buy,Buy
-CRWD|2026-09-04 13:39:20|Scotiabank,CRWD,2026-09-04 13:39:20,Scotiabank,main,Sector Outperform,Sector Outperform
-CRWD|2026-09-04 11:39:30|Rosenblatt,CRWD,2026-09-04 11:39:30,Rosenblatt,main,Buy,Buy
-CRWD|2026-09-03 18:21:59|Raymond James,CRWD,2026-09-03 18:21:59,Raymond James,main,Outperform,Outperform
-CRWD|2026-09-03 15:33:20|TD Cowen,CRWD,2026-09-03 15:33:20,TD Cowen,reit,Buy,Buy
-CRWD|2026-09-03 13:58:43|RBC Capital,CRWD,2026-09-03 13:58:43,RBC Capital,reit,Outperform,Outperform
-CRWD|2026-09-03 11:49:45|Baird,CRWD,2026-09-03 11:49:45,Baird,main,Neutral,Neutral
-CRWD|2026-09-03 11:24:47|Needham,CRWD,2026-09-03 11:24:47,Needham,reit,Buy,Buy
-CRWD|2026-09-03 09:24:56|BTIG,CRWD,2026-09-03 09:24:56,BTIG,reit,Buy,Buy
-CRWD|2026-09-02 13:22:05|DA Davidson,CRWD,2026-09-02 13:22:05,DA Davidson,main,Buy,Buy
-CRWD|2026-09-01 15:57:37|Truist Securities,CRWD,2026-09-01 15:57:37,Truist Securities,main,Buy,Buy
-CRWD|2026-08-28 16:54:02|Wells Fargo,CRWD,2026-08-28 16:54:02,Wells Fargo,main,Overweight,Overweight
-CRWD|2026-08-28 14:12:12|Argus Research,CRWD,2026-08-28 14:12:12,Argus Research,main,Buy,Buy
-CRWD|2026-08-27 19:28:00|Citigroup,CRWD,2026-08-27 19:28:00,Citigroup,main,Buy,Buy
-CRWD|2026-08-27 18:31:46|Mizuho,CRWD,2026-08-27 18:31:46,Mizuho,main,Outperform,Outperform
-CRWD|2026-08-27 18:14:04|BMO Capital,CRWD,2026-08-27 18:14:04,BMO Capital,main,Outperform,Outperform
-CRWD|2026-08-27 17:58:03|Jefferies,CRWD,2026-08-27 17:58:03,Jefferies,main,Buy,Buy
-CRWD|2026-08-27 17:57:08|Baird,CRWD,2026-08-27 17:57:08,Baird,main,Neutral,Neutral
-CRWD|2026-08-27 16:43:27|Piper Sandler,CRWD,2026-08-27 16:43:27,Piper Sandler,main,Overweight,Overweight
-CRWD|2026-08-27 16:09:39|Canaccord Genuity,CRWD,2026-08-27 16:09:39,Canaccord Genuity,main,Hold,Hold
-CRWD|2026-08-27 15:57:48|Macquarie,CRWD,2026-08-27 15:57:48,Macquarie,main,Neutral,Neutral
-CRWD|2026-08-27 15:27:44|TD Cowen,CRWD,2026-08-27 15:27:44,TD Cowen,main,Buy,Buy
-CRWD|2026-08-27 15:08:18|Bernstein,CRWD,2026-08-27 15:08:18,Bernstein,main,Market Perform,Market Perform
-CRWD|2026-08-27 14:33:46|RBC Capital,CRWD,2026-08-27 14:33:46,RBC Capital,main,Outperform,Outperform
-CRWD|2026-08-27 14:02:14|UBS,CRWD,2026-08-27 14:02:14,UBS,main,Buy,Buy
-CRWD|2026-08-27 13:58:26|Citizens,CRWD,2026-08-27 13:58:26,Citizens,reit,Market Outperform,Market Outperform
-CRWD|2026-08-27 13:29:32|Rosenblatt,CRWD,2026-08-27 13:29:32,Rosenblatt,main,Buy,Buy
-CRWD|2026-08-27 13:26:35|Guggenheim,CRWD,2026-08-27 13:26:35,Guggenheim,reit,Neutral,Neutral
-CRWD|2026-08-27 13:23:38|Scotiabank,CRWD,2026-08-27 13:23:38,Scotiabank,main,Sector Outperform,Sector Outperform
-CRWD|2026-08-27 13:16:40|Morgan Stanley,CRWD,2026-08-27 13:16:40,Morgan Stanley,main,Overweight,Overweight
-CRWD|2026-08-27 13:12:06|DA Davidson,CRWD,2026-08-27 13:12:06,DA Davidson,main,Buy,Buy
-CRWD|2026-08-27 13:07:04|Benchmark,CRWD,2026-08-27 13:07:04,Benchmark,reit,Buy,Buy
-CRWD|2026-08-27 12:39:18|Keybanc,CRWD,2026-08-27 12:39:18,Keybanc,main,Overweight,Overweight
-CRWD|2026-08-27 12:38:31|Evercore ISI Group,CRWD,2026-08-27 12:38:31,Evercore ISI Group,main,In-Line,In-Line
-CRWD|2026-08-27 11:32:26|Needham,CRWD,2026-08-27 11:32:26,Needham,main,Buy,Buy
-CRWD|2026-08-27 11:00:13|Cantor Fitzgerald,CRWD,2026-08-27 11:00:13,Cantor Fitzgerald,reit,Overweight,Overweight
-CRWD|2026-08-27 10:29:03|BTIG,CRWD,2026-08-27 10:29:03,BTIG,main,Buy,Buy
 CRWD|2026-08-24 17:58:56|Jefferies,CRWD,2026-08-24 17:58:56,Jefferies,main,Buy,Buy
 CRWD|2026-08-21 12:46:07|Scotiabank,CRWD,2026-08-21 12:46:07,Scotiabank,main,Sector Outperform,Sector Outperform
 CRWD|2026-08-21 12:31:25|Keybanc,CRWD,2026-08-21 12:31:25,Keybanc,main,Overweight,Overweight
@@ -7270,22 +7175,6 @@ LIN.DE|2026-08-03 14:28:34|Bernstein,LIN.DE,2026-08-03 14:28:34,Bernstein,main,O
 LIN.DE|2026-07-17 16:53:13|Bernstein,LIN.DE,2026-07-17 16:53:13,Bernstein,main,Outperform,Outperform
 LIN.DE|2026-07-10 17:12:32|Evercore ISI Group,LIN.DE,2026-07-10 17:12:32,Evercore ISI Group,main,Outperform,Outperform
 LIN.DE|2026-06-24 19:21:13|Citigroup,LIN.DE,2026-06-24 19:21:13,Citigroup,main,Buy,Buy
-LITE|2026-11-10 20:31:14|UBS,LITE,2026-11-10 20:31:14,UBS,main,Neutral,Neutral
-LITE|2026-11-10 14:39:50|Bernstein,LITE,2026-11-10 14:39:50,Bernstein,main,Outperform,Outperform
-LITE|2026-11-03 16:30:32|B. Riley Securities,LITE,2026-11-03 16:30:32,B. Riley Securities,down,Buy,Neutral
-LITE|2026-11-03 15:49:34|TD Cowen,LITE,2026-11-03 15:49:34,TD Cowen,main,Hold,Hold
-LITE|2026-11-03 13:48:38|Susquehanna,LITE,2026-11-03 13:48:38,Susquehanna,main,Positive,Positive
-LITE|2026-11-03 12:43:12|Rosenblatt,LITE,2026-11-03 12:43:12,Rosenblatt,main,Buy,Buy
-LITE|2026-11-03 10:39:01|Needham,LITE,2026-11-03 10:39:01,Needham,main,Buy,Buy
-LITE|2026-10-26 13:32:54|StoneX,LITE,2026-10-26 13:32:54,StoneX,init,,Buy
-LITE|2026-10-21 16:18:00|Jefferies,LITE,2026-10-21 16:18:00,Jefferies,main,Buy,Buy
-LITE|2026-10-05 12:18:21|Rosenblatt,LITE,2026-10-05 12:18:21,Rosenblatt,main,Buy,Buy
-LITE|2026-10-05 11:12:33|Stifel,LITE,2026-10-05 11:12:33,Stifel,main,Buy,Buy
-LITE|2026-09-30 10:45:08|Bernstein,LITE,2026-09-30 10:45:08,Bernstein,init,,Outperform
-LITE|2026-09-28 15:29:13|Citigroup,LITE,2026-09-28 15:29:13,Citigroup,main,Buy,Buy
-LITE|2026-09-23 11:45:26|Rosenblatt,LITE,2026-09-23 11:45:26,Rosenblatt,main,Buy,Buy
-LITE|2026-09-01 18:00:08|Deutsche Bank,LITE,2026-09-01 18:00:08,Deutsche Bank,init,,Buy
-LITE|2026-08-31 09:23:08|Evercore ISI Group,LITE,2026-08-31 09:23:08,Evercore ISI Group,init,,Outperform
 LITE|2026-08-12 15:25:32|Morgan Stanley,LITE,2026-08-12 15:25:32,Morgan Stanley,main,Equal-Weight,Equal-Weight
 LITE|2026-08-12 15:09:13|TD Cowen,LITE,2026-08-12 15:09:13,TD Cowen,main,Hold,Hold
 LITE|2026-08-12 14:31:20|JP Morgan,LITE,2026-08-12 14:31:20,JP Morgan,main,Overweight,Overweight
@@ -8232,23 +8121,6 @@ MOS|2026-08-13 16:37:46|Freedom Broker,MOS,2026-08-13 16:37:46,Freedom Broker,do
 MOS|2026-06-30 12:58:43|Morgan Stanley,MOS,2026-06-30 12:58:43,Morgan Stanley,main,Equal-Weight,Equal-Weight
 MOS|2026-06-26 12:51:48|Rothschild & Co,MOS,2026-06-26 12:51:48,Rothschild & Co,init,,Buy
 MOS|2026-06-17 18:27:45|Freedom Broker,MOS,2026-06-17 18:27:45,Freedom Broker,up,Sell,Buy
-MPC|2026-11-05 16:37:39|Piper Sandler,MPC,2026-11-05 16:37:39,Piper Sandler,main,Overweight,Overweight
-MPC|2026-11-04 14:19:39|Wells Fargo,MPC,2026-11-04 14:19:39,Wells Fargo,main,Overweight,Overweight
-MPC|2026-11-04 13:10:23|Morgan Stanley,MPC,2026-11-04 13:10:23,Morgan Stanley,main,Overweight,Overweight
-MPC|2026-10-22 13:57:52|TD Cowen,MPC,2026-10-22 13:57:52,TD Cowen,main,Buy,Buy
-MPC|2026-10-14 14:32:39|Wells Fargo,MPC,2026-10-14 14:32:39,Wells Fargo,main,Overweight,Overweight
-MPC|2026-10-13 22:05:36|Citigroup,MPC,2026-10-13 22:05:36,Citigroup,main,Neutral,Neutral
-MPC|2026-10-12 19:37:46|Barclays,MPC,2026-10-12 19:37:46,Barclays,main,Overweight,Overweight
-MPC|2026-10-12 16:08:54|Evercore ISI Group,MPC,2026-10-12 16:08:54,Evercore ISI Group,main,In-Line,In-Line
-MPC|2026-10-08 11:23:10|Mizuho,MPC,2026-10-08 11:23:10,Mizuho,main,Neutral,Neutral
-MPC|2026-10-02 11:12:05|B of A Securities,MPC,2026-10-02 11:12:05,B of A Securities,main,Neutral,Neutral
-MPC|2026-09-22 12:07:20|Jefferies,MPC,2026-09-22 12:07:20,Jefferies,down,Buy,Hold
-MPC|2026-09-21 11:00:50|Goldman Sachs,MPC,2026-09-21 11:00:50,Goldman Sachs,main,Buy,Buy
-MPC|2026-09-14 18:11:46|Raymond James,MPC,2026-09-14 18:11:46,Raymond James,main,Outperform,Outperform
-MPC|2026-09-14 15:08:48|Morgan Stanley,MPC,2026-09-14 15:08:48,Morgan Stanley,main,Overweight,Overweight
-MPC|2026-09-08 14:55:33|UBS,MPC,2026-09-08 14:55:33,UBS,main,Buy,Buy
-MPC|2026-09-03 17:12:52|Piper Sandler,MPC,2026-09-03 17:12:52,Piper Sandler,main,Overweight,Overweight
-MPC|2026-09-01 14:03:42|Wells Fargo,MPC,2026-09-01 14:03:42,Wells Fargo,main,Overweight,Overweight
 MPC|2026-08-11 11:44:22|Mizuho,MPC,2026-08-11 11:44:22,Mizuho,main,Neutral,Neutral
 MPC|2026-08-06 16:34:17|Piper Sandler,MPC,2026-08-06 16:34:17,Piper Sandler,main,Overweight,Overweight
 MPC|2026-08-06 14:34:15|Barclays,MPC,2026-08-06 14:34:15,Barclays,main,Overweight,Overweight
@@ -9285,32 +9157,6 @@ OXY|2026-07-17 18:26:03|Citigroup,OXY,2026-07-17 18:26:03,Citigroup,main,Neutral
 OXY|2026-07-14 13:59:09|Stephens & Co.,OXY,2026-07-14 13:59:09,Stephens & Co.,main,Overweight,Overweight
 OXY|2026-07-08 09:42:42|Evercore ISI Group,OXY,2026-07-08 09:42:42,Evercore ISI Group,up,Underperform,Outperform
 OXY|2026-06-29 17:33:33|Morgan Stanley,OXY,2026-06-29 17:33:33,Morgan Stanley,main,Equal-Weight,Equal-Weight
-P|2026-11-12 15:06:08|UBS,P,2026-11-12 15:06:08,UBS,main,Sell,Sell
-P|2026-10-12 13:20:57|Guggenheim,P,2026-10-12 13:20:57,Guggenheim,main,Buy,Buy
-P|2026-10-08 09:50:48|Needham,P,2026-10-08 09:50:48,Needham,main,Buy,Buy
-P|2026-09-25 12:32:34|Barclays,P,2026-09-25 12:32:34,Barclays,main,Equal-Weight,Equal-Weight
-P|2026-09-24 17:56:12|Morgan Stanley,P,2026-09-24 17:56:12,Morgan Stanley,main,Overweight,Overweight
-P|2026-09-24 17:54:17|Lake Street,P,2026-09-24 17:54:17,Lake Street,main,Buy,Buy
-P|2026-09-24 17:15:51|Piper Sandler,P,2026-09-24 17:15:51,Piper Sandler,main,Overweight,Overweight
-P|2026-09-24 15:47:55|Citigroup,P,2026-09-24 15:47:55,Citigroup,main,Buy,Buy
-P|2026-09-24 14:20:22|Evercore ISI Group,P,2026-09-24 14:20:22,Evercore ISI Group,main,Outperform,Outperform
-P|2026-09-24 12:56:46|Guggenheim,P,2026-09-24 12:56:46,Guggenheim,reit,Buy,Buy
-P|2026-09-24 12:43:39|Wedbush,P,2026-09-24 12:43:39,Wedbush,reit,Outperform,Outperform
-P|2026-09-24 12:28:12|Wells Fargo,P,2026-09-24 12:28:12,Wells Fargo,main,Overweight,Overweight
-P|2026-09-24 11:04:35|Needham,P,2026-09-24 11:04:35,Needham,main,Buy,Buy
-P|2026-09-17 11:04:44|Needham,P,2026-09-17 11:04:44,Needham,reit,Buy,Buy
-P|2026-08-28 14:57:20|Barclays,P,2026-08-28 14:57:20,Barclays,main,Equal-Weight,Equal-Weight
-P|2026-08-28 14:49:00|Northland Capital Markets,P,2026-08-28 14:49:00,Northland Capital Markets,main,Outperform,Outperform
-P|2026-08-27 19:34:19|Citigroup,P,2026-08-27 19:34:19,Citigroup,main,Buy,Buy
-P|2026-08-27 18:19:38|B of A Securities,P,2026-08-27 18:19:38,B of A Securities,up,Neutral,Buy
-P|2026-08-27 18:13:06|JP Morgan,P,2026-08-27 18:13:06,JP Morgan,main,Overweight,Overweight
-P|2026-08-27 17:33:31|Piper Sandler,P,2026-08-27 17:33:31,Piper Sandler,reit,Overweight,Overweight
-P|2026-08-27 14:34:20|UBS,P,2026-08-27 14:34:20,UBS,main,Sell,Sell
-P|2026-08-27 13:46:14|Wells Fargo,P,2026-08-27 13:46:14,Wells Fargo,main,Overweight,Overweight
-P|2026-08-27 13:32:33|Guggenheim,P,2026-08-27 13:32:33,Guggenheim,reit,Buy,Buy
-P|2026-08-27 13:17:19|Morgan Stanley,P,2026-08-27 13:17:19,Morgan Stanley,main,Overweight,Overweight
-P|2026-08-27 13:13:22|Wedbush,P,2026-08-27 13:13:22,Wedbush,main,Outperform,Outperform
-P|2026-08-27 11:22:47|Needham,P,2026-08-27 11:22:47,Needham,main,Buy,Buy
 P|2026-08-24 14:21:59|Evercore ISI Group,P,2026-08-24 14:21:59,Evercore ISI Group,main,Outperform,Outperform
 P|2026-08-21 13:19:22|Wedbush,P,2026-08-21 13:19:22,Wedbush,main,Outperform,Outperform
 P|2026-08-18 14:28:15|TD Cowen,P,2026-08-18 14:28:15,TD Cowen,main,Buy,Buy
@@ -9319,33 +9165,6 @@ P|2026-08-11 19:17:52|Citigroup,P,2026-08-11 19:17:52,Citigroup,up,Neutral,Buy
 P|2026-08-11 12:57:01|Evercore ISI Group,P,2026-08-11 12:57:01,Evercore ISI Group,main,Outperform,Outperform
 P|2026-08-10 13:11:58|Susquehanna,P,2026-08-10 13:11:58,Susquehanna,up,Neutral,Positive
 P|2026-08-10 11:31:54|Morgan Stanley,P,2026-08-10 11:31:54,Morgan Stanley,up,Equal-Weight,Overweight
-PANW|2026-11-12 18:22:14|Jefferies,PANW,2026-11-12 18:22:14,Jefferies,main,Buy,Buy
-PANW|2026-10-15 18:52:33|Citigroup,PANW,2026-10-15 18:52:33,Citigroup,main,Buy,Buy
-PANW|2026-10-13 15:16:24|Wells Fargo,PANW,2026-10-13 15:16:24,Wells Fargo,main,Overweight,Overweight
-PANW|2026-10-08 12:31:24|Amerx,PANW,2026-10-08 12:31:24,Amerx,init,,Hold
-PANW|2026-10-02 13:55:58|TD Cowen,PANW,2026-10-02 13:55:58,TD Cowen,main,Buy,Buy
-PANW|2026-09-28 10:15:10|BTIG,PANW,2026-09-28 10:15:10,BTIG,main,Buy,Buy
-PANW|2026-09-21 17:54:45|Morgan Stanley,PANW,2026-09-21 17:54:45,Morgan Stanley,main,Overweight,Overweight
-PANW|2026-09-17 11:46:08|Bernstein,PANW,2026-09-17 11:46:08,Bernstein,down,Outperform,Market Perform
-PANW|2026-09-03 13:29:22|Argus Research,PANW,2026-09-03 13:29:22,Argus Research,reit,Buy,Buy
-PANW|2026-09-02 18:38:40|Citigroup,PANW,2026-09-02 18:38:40,Citigroup,main,Buy,Buy
-PANW|2026-09-02 17:45:31|Roth Capital,PANW,2026-09-02 17:45:31,Roth Capital,main,Neutral,Neutral
-PANW|2026-09-02 16:57:08|Oppenheimer,PANW,2026-09-02 16:57:08,Oppenheimer,main,Outperform,Outperform
-PANW|2026-09-02 16:14:42|Piper Sandler,PANW,2026-09-02 16:14:42,Piper Sandler,reit,Overweight,Overweight
-PANW|2026-09-02 13:25:31|DA Davidson,PANW,2026-09-02 13:25:31,DA Davidson,main,Buy,Buy
-PANW|2026-09-02 13:03:52|Barclays,PANW,2026-09-02 13:03:52,Barclays,main,Overweight,Overweight
-PANW|2026-09-02 13:01:30|RBC Capital,PANW,2026-09-02 13:01:30,RBC Capital,main,Outperform,Outperform
-PANW|2026-09-02 12:41:03|Guggenheim,PANW,2026-09-02 12:41:03,Guggenheim,reit,Neutral,Neutral
-PANW|2026-09-02 12:29:24|Susquehanna,PANW,2026-09-02 12:29:24,Susquehanna,main,Positive,Positive
-PANW|2026-09-02 12:00:28|Morgan Stanley,PANW,2026-09-02 12:00:28,Morgan Stanley,main,Overweight,Overweight
-PANW|2026-09-02 11:49:01|Rosenblatt,PANW,2026-09-02 11:49:01,Rosenblatt,main,Buy,Buy
-PANW|2026-09-02 11:15:39|Needham,PANW,2026-09-02 11:15:39,Needham,reit,Buy,Buy
-PANW|2026-09-02 11:04:08|Cantor Fitzgerald,PANW,2026-09-02 11:04:08,Cantor Fitzgerald,reit,Overweight,Overweight
-PANW|2026-09-02 09:51:53|BTIG,PANW,2026-09-02 09:51:53,BTIG,main,Buy,Buy
-PANW|2026-08-31 19:54:26|Scotiabank,PANW,2026-08-31 19:54:26,Scotiabank,main,Sector Outperform,Sector Outperform
-PANW|2026-08-28 14:19:17|Jefferies,PANW,2026-08-28 14:19:17,Jefferies,main,Buy,Buy
-PANW|2026-08-26 10:04:50|BTIG,PANW,2026-08-26 10:04:50,BTIG,reit,Buy,Buy
-PANW|2026-08-25 12:48:49|JP Morgan,PANW,2026-08-25 12:48:49,JP Morgan,main,Overweight,Overweight
 PANW|2026-08-24 12:33:36|Benchmark,PANW,2026-08-24 12:33:36,Benchmark,main,Buy,Buy
 PANW|2026-08-20 17:27:48|BMO Capital,PANW,2026-08-20 17:27:48,BMO Capital,main,Outperform,Outperform
 PANW|2026-08-19 17:48:06|Mizuho,PANW,2026-08-19 17:48:06,Mizuho,main,Outperform,Outperform
@@ -9960,25 +9779,6 @@ PSKY|2026-09-14 13:25:09|Citizens,PSKY,2026-09-14 13:25:09,Citizens,init,,Market
 PSKY|2026-08-05 19:52:04|UBS,PSKY,2026-08-05 19:52:04,UBS,main,Sell,Sell
 PSKY|2026-08-05 19:50:22|TD Cowen,PSKY,2026-08-05 19:50:22,TD Cowen,main,Hold,Hold
 PSKY|2026-08-05 18:50:20|Benchmark,PSKY,2026-08-05 18:50:20,Benchmark,main,Buy,Buy
-PSX|2026-11-04 21:53:08|Citigroup,PSX,2026-11-04 21:53:08,Citigroup,main,Neutral,Neutral
-PSX|2026-11-02 17:41:34|Morgan Stanley,PSX,2026-11-02 17:41:34,Morgan Stanley,main,Overweight,Overweight
-PSX|2026-10-31 01:32:13|Freedom Broker,PSX,2026-10-31 01:32:13,Freedom Broker,up,Sell,Hold
-PSX|2026-10-29 13:55:00|Wells Fargo,PSX,2026-10-29 13:55:00,Wells Fargo,main,Overweight,Overweight
-PSX|2026-10-29 13:46:18|Piper Sandler,PSX,2026-10-29 13:46:18,Piper Sandler,main,Neutral,Neutral
-PSX|2026-10-22 14:21:12|TD Cowen,PSX,2026-10-22 14:21:12,TD Cowen,main,Buy,Buy
-PSX|2026-10-14 14:34:18|Wells Fargo,PSX,2026-10-14 14:34:18,Wells Fargo,main,Overweight,Overweight
-PSX|2026-10-13 22:07:39|Citigroup,PSX,2026-10-13 22:07:39,Citigroup,main,Neutral,Neutral
-PSX|2026-10-12 19:39:51|Barclays,PSX,2026-10-12 19:39:51,Barclays,main,Equal-Weight,Equal-Weight
-PSX|2026-10-12 16:09:45|Evercore ISI Group,PSX,2026-10-12 16:09:45,Evercore ISI Group,main,Outperform,Outperform
-PSX|2026-10-08 11:18:04|Mizuho,PSX,2026-10-08 11:18:04,Mizuho,down,Outperform,Neutral
-PSX|2026-10-01 17:41:33|Goldman Sachs,PSX,2026-10-01 17:41:33,Goldman Sachs,main,Neutral,Neutral
-PSX|2026-09-30 12:34:25|TD Cowen,PSX,2026-09-30 12:34:25,TD Cowen,main,Buy,Buy
-PSX|2026-09-17 12:43:29|BMO Capital,PSX,2026-09-17 12:43:29,BMO Capital,main,Outperform,Outperform
-PSX|2026-09-14 18:09:26|Raymond James,PSX,2026-09-14 18:09:26,Raymond James,main,Outperform,Outperform
-PSX|2026-09-14 15:22:02|Morgan Stanley,PSX,2026-09-14 15:22:02,Morgan Stanley,main,Overweight,Overweight
-PSX|2026-09-08 14:53:28|UBS,PSX,2026-09-08 14:53:28,UBS,main,Buy,Buy
-PSX|2026-09-03 17:13:52|Piper Sandler,PSX,2026-09-03 17:13:52,Piper Sandler,main,Neutral,Neutral
-PSX|2026-09-01 14:05:05|Wells Fargo,PSX,2026-09-01 14:05:05,Wells Fargo,main,Overweight,Overweight
 PSX|2026-08-10 18:31:10|Piper Sandler,PSX,2026-08-10 18:31:10,Piper Sandler,main,Neutral,Neutral
 PSX|2026-08-06 19:55:00|TD Cowen,PSX,2026-08-06 19:55:00,TD Cowen,main,Buy,Buy
 PSX|2026-08-06 17:26:08|Wells Fargo,PSX,2026-08-06 17:26:08,Wells Fargo,main,Overweight,Overweight
@@ -10837,13 +10637,6 @@ SMCI|2026-07-22 10:08:40|Needham,SMCI,2026-07-22 10:08:40,Needham,main,Buy,Buy
 SMCI|2026-07-13 17:55:28|Citigroup,SMCI,2026-07-13 17:55:28,Citigroup,main,Neutral,Neutral
 SMCI|2026-06-11 11:58:13|Wolfe Research,SMCI,2026-06-11 11:58:13,Wolfe Research,init,,Peer Perform
 SMCI|2026-06-01 11:50:02|Mizuho,SMCI,2026-06-01 11:50:02,Mizuho,main,Neutral,Neutral
-SN|2026-11-09 15:37:12|Guggenheim,SN,2026-11-09 15:37:12,Guggenheim,main,Buy,Buy
-SN|2026-11-05 23:42:45|JP Morgan,SN,2026-11-05 23:42:45,JP Morgan,main,Overweight,Overweight
-SN|2026-11-05 09:30:28|BTIG,SN,2026-11-05 09:30:28,BTIG,main,Buy,Buy
-SN|2026-11-02 11:13:45|BTIG,SN,2026-11-02 11:13:45,BTIG,init,,Buy
-SN|2026-10-28 14:33:09|Piper Sandler,SN,2026-10-28 14:33:09,Piper Sandler,main,Overweight,Overweight
-SN|2026-10-27 14:28:53|TD Cowen,SN,2026-10-27 14:28:53,TD Cowen,main,Buy,Buy
-SN|2026-10-19 19:51:14|JP Morgan,SN,2026-10-19 19:51:14,JP Morgan,main,Overweight,Overweight
 SN|2026-08-07 21:09:45|TD Cowen,SN,2026-08-07 21:09:45,TD Cowen,main,Buy,Buy
 SN|2026-08-06 23:05:10|Canaccord Genuity,SN,2026-08-06 23:05:10,Canaccord Genuity,main,Buy,Buy
 SN|2026-08-06 20:54:31|JP Morgan,SN,2026-08-06 20:54:31,JP Morgan,main,Overweight,Overweight
@@ -12367,26 +12160,6 @@ VICI|2026-07-15 11:41:12|Wells Fargo,VICI,2026-07-15 11:41:12,Wells Fargo,main,E
 VICI|2026-07-08 17:16:18|Morgan Stanley,VICI,2026-07-08 17:16:18,Morgan Stanley,main,Equal-Weight,Equal-Weight
 VICI|2026-06-25 14:50:20|RBC Capital,VICI,2026-06-25 14:50:20,RBC Capital,init,,Sector Perform
 VICI|2026-06-18 15:01:29|Scotiabank,VICI,2026-06-18 15:01:29,Scotiabank,main,Sector Perform,Sector Perform
-VLO|2026-11-02 17:48:53|Morgan Stanley,VLO,2026-11-02 17:48:53,Morgan Stanley,main,Equal-Weight,Equal-Weight
-VLO|2026-10-23 20:42:19|Freedom Broker,VLO,2026-10-23 20:42:19,Freedom Broker,down,Hold,Sell
-VLO|2026-10-23 19:25:54|Citigroup,VLO,2026-10-23 19:25:54,Citigroup,main,Neutral,Neutral
-VLO|2026-10-23 13:58:13|Wells Fargo,VLO,2026-10-23 13:58:13,Wells Fargo,main,Overweight,Overweight
-VLO|2026-10-23 13:43:45|Barclays,VLO,2026-10-23 13:43:45,Barclays,main,Overweight,Overweight
-VLO|2026-10-22 14:22:34|TD Cowen,VLO,2026-10-22 14:22:34,TD Cowen,main,Hold,Hold
-VLO|2026-10-14 14:35:25|Wells Fargo,VLO,2026-10-14 14:35:25,Wells Fargo,main,Overweight,Overweight
-VLO|2026-10-13 22:08:53|Citigroup,VLO,2026-10-13 22:08:53,Citigroup,main,Neutral,Neutral
-VLO|2026-10-12 16:11:06|Evercore ISI Group,VLO,2026-10-12 16:11:06,Evercore ISI Group,main,In-Line,In-Line
-VLO|2026-10-08 20:15:31|Jefferies,VLO,2026-10-08 20:15:31,Jefferies,main,Hold,Hold
-VLO|2026-10-08 11:26:05|Mizuho,VLO,2026-10-08 11:26:05,Mizuho,main,Neutral,Neutral
-VLO|2026-10-06 14:41:48|Barclays,VLO,2026-10-06 14:41:48,Barclays,main,Overweight,Overweight
-VLO|2026-10-02 11:14:07|B of A Securities,VLO,2026-10-02 11:14:07,B of A Securities,main,Neutral,Neutral
-VLO|2026-09-23 11:24:30|Goldman Sachs,VLO,2026-09-23 11:24:30,Goldman Sachs,main,Buy,Buy
-VLO|2026-09-22 12:05:52|Jefferies,VLO,2026-09-22 12:05:52,Jefferies,down,Buy,Hold
-VLO|2026-09-14 18:07:05|Raymond James,VLO,2026-09-14 18:07:05,Raymond James,main,Strong Buy,Strong Buy
-VLO|2026-09-14 15:43:21|Morgan Stanley,VLO,2026-09-14 15:43:21,Morgan Stanley,main,Equal-Weight,Equal-Weight
-VLO|2026-09-08 14:48:31|UBS,VLO,2026-09-08 14:48:31,UBS,main,Buy,Buy
-VLO|2026-09-03 17:16:47|Piper Sandler,VLO,2026-09-03 17:16:47,Piper Sandler,main,Overweight,Overweight
-VLO|2026-09-01 14:06:22|Wells Fargo,VLO,2026-09-01 14:06:22,Wells Fargo,main,Overweight,Overweight
 VLO|2026-08-04 18:51:20|Mizuho,VLO,2026-08-04 18:51:20,Mizuho,main,Neutral,Neutral
 VLO|2026-08-03 17:57:07|TD Cowen,VLO,2026-08-03 17:57:07,TD Cowen,main,Hold,Hold
 VLO|2026-07-31 21:57:01|UBS,VLO,2026-07-31 21:57:01,UBS,main,Buy,Buy
@@ -13486,6 +13259,8 @@ MRVL|2026-08-24 14:40:11|Wells Fargo,MRVL,2026-08-24 14:40:11,Wells Fargo,main,O
 NVDA|2026-08-24 12:53:52|Rosenblatt,NVDA,2026-08-24 12:53:52,Rosenblatt,main,Buy,Buy
 NVDA|2026-08-24 12:37:09|Keybanc,NVDA,2026-08-24 12:37:09,Keybanc,reit,Overweight,Overweight
 NVDA|2026-08-24 10:35:02|Cantor Fitzgerald,NVDA,2026-08-24 10:35:02,Cantor Fitzgerald,reit,Overweight,Overweight
+AMD|2026-08-25 09:53:23|Raymond James,AMD,2026-08-25 09:53:23,Raymond James,up,Outperform,Strong Buy
+NVDA|2026-08-25 10:01:49|Raymond James,NVDA,2026-08-25 10:01:49,Raymond James,main,Strong Buy,Strong Buy
 ADBE|2026-11-11 14:50:22|RBC Capital,ADBE,2026-11-11 14:50:22,RBC Capital,reit,Outperform,Outperform
 ADBE|2026-11-04 20:55:31|Citigroup,ADBE,2026-11-04 20:55:31,Citigroup,down,Neutral,Sell
 ADBE|2026-10-13 13:08:05|HSBC,ADBE,2026-10-13 13:08:05,HSBC,down,Buy,Hold
@@ -13543,7 +13318,25 @@ AMD|2026-09-29 13:37:31|StoneX,AMD,2026-09-29 13:37:31,StoneX,reit,Buy,Buy
 AMD|2026-09-29 12:16:19|Rosenblatt,AMD,2026-09-29 12:16:19,Rosenblatt,main,Buy,Buy
 AMD|2026-09-25 11:40:30|B of A Securities,AMD,2026-09-25 11:40:30,B of A Securities,main,Buy,Buy
 AMD|2026-09-10 14:10:53|Piper Sandler,AMD,2026-09-10 14:10:53,Piper Sandler,init,,Overweight
-AMD|2026-08-25 09:53:23|Raymond James,AMD,2026-08-25 09:53:23,Raymond James,up,Outperform,Strong Buy
+APA|2026-11-12 12:53:41|Bernstein,APA,2026-11-12 12:53:41,Bernstein,main,Market Perform,Market Perform
+APA|2026-11-09 13:22:09|Truist Securities,APA,2026-11-09 13:22:09,Truist Securities,main,Hold,Hold
+APA|2026-11-05 18:07:28|Barclays,APA,2026-11-05 18:07:28,Barclays,main,Equal-Weight,Equal-Weight
+APA|2026-11-05 14:40:28|Stephens & Co.,APA,2026-11-05 14:40:28,Stephens & Co.,main,Equal-Weight,Equal-Weight
+APA|2026-11-05 14:05:59|Evercore ISI Group,APA,2026-11-05 14:05:59,Evercore ISI Group,main,In-Line,In-Line
+APA|2026-10-20 11:37:37|Susquehanna,APA,2026-10-20 11:37:37,Susquehanna,main,Positive,Positive
+APA|2026-10-15 20:25:42|Scotiabank,APA,2026-10-15 20:25:42,Scotiabank,init,,Sector Perform
+APA|2026-10-15 17:45:26|Mizuho,APA,2026-10-15 17:45:26,Mizuho,main,Underperform,Underperform
+APA|2026-10-15 15:56:32|Morgan Stanley,APA,2026-10-15 15:56:32,Morgan Stanley,main,Underweight,Underweight
+APA|2026-10-15 15:03:25|RBC Capital,APA,2026-10-15 15:03:25,RBC Capital,main,Sector Perform,Sector Perform
+APA|2026-10-14 14:18:35|Wells Fargo,APA,2026-10-14 14:18:35,Wells Fargo,main,Equal-Weight,Equal-Weight
+APA|2026-10-12 21:13:36|UBS,APA,2026-10-12 21:13:36,UBS,main,Neutral,Neutral
+APA|2026-10-12 18:13:01|Truist Securities,APA,2026-10-12 18:13:01,Truist Securities,main,Hold,Hold
+APA|2026-10-09 12:28:29|Stephens & Co.,APA,2026-10-09 12:28:29,Stephens & Co.,reit,Equal-Weight,Equal-Weight
+APA|2026-09-21 12:56:30|Truist Securities,APA,2026-09-21 12:56:30,Truist Securities,main,Hold,Hold
+APA|2026-09-14 19:02:14|UBS,APA,2026-09-14 19:02:14,UBS,main,Neutral,Neutral
+APA|2026-09-03 09:40:46|Seaport Global,APA,2026-09-03 09:40:46,Seaport Global,init,,Neutral
+APA|2026-09-02 14:25:34|Raymond James,APA,2026-09-02 14:25:34,Raymond James,main,Outperform,Outperform
+APA|2026-09-02 14:00:42|Wells Fargo,APA,2026-09-02 14:00:42,Wells Fargo,main,Equal-Weight,Equal-Weight
 AVGO|2026-10-27 19:52:06|Rosenblatt,AVGO,2026-10-27 19:52:06,Rosenblatt,main,Buy,Buy
 AVGO|2026-10-27 12:54:49|DA Davidson,AVGO,2026-10-27 12:54:49,DA Davidson,up,Neutral,Buy
 AVGO|2026-10-22 13:14:59|Tigress Financial,AVGO,2026-10-22 13:14:59,Tigress Financial,init,,Buy
@@ -13582,6 +13375,27 @@ BA|2026-10-09 15:15:02|TD Cowen,BA,2026-10-09 15:15:02,TD Cowen,main,Buy,Buy
 BA|2026-10-09 13:40:04|Barclays,BA,2026-10-09 13:40:04,Barclays,init,,Overweight
 BA|2026-09-21 17:40:45|Jefferies,BA,2026-09-21 17:40:45,Jefferies,main,Buy,Buy
 BA|2026-09-18 18:01:59|B of A Securities,BA,2026-09-18 18:01:59,B of A Securities,reit,Buy,Buy
+BE|2026-11-09 13:48:22|RBC Capital,BE,2026-11-09 13:48:22,RBC Capital,reit,Outperform,Outperform
+BE|2026-11-03 11:54:55|Barclays,BE,2026-11-03 11:54:55,Barclays,up,Equal-Weight,Overweight
+BE|2026-10-29 20:18:42|Citigroup,BE,2026-10-29 20:18:42,Citigroup,main,Neutral,Neutral
+BE|2026-10-26 14:35:29|Barclays,BE,2026-10-26 14:35:29,Barclays,main,Equal-Weight,Equal-Weight
+BE|2026-10-26 13:44:45|Wells Fargo,BE,2026-10-26 13:44:45,Wells Fargo,main,Equal-Weight,Equal-Weight
+BE|2026-10-23 16:42:20|JP Morgan,BE,2026-10-23 16:42:20,JP Morgan,main,Overweight,Overweight
+BE|2026-10-23 13:57:52|RBC Capital,BE,2026-10-23 13:57:52,RBC Capital,reit,Outperform,Outperform
+BE|2026-10-23 12:38:22|Keybanc,BE,2026-10-23 12:38:22,Keybanc,reit,Sector Weight,Sector Weight
+BE|2026-10-23 11:58:51|Morgan Stanley,BE,2026-10-23 11:58:51,Morgan Stanley,main,Overweight,Overweight
+BE|2026-10-23 10:04:17|Bernstein,BE,2026-10-23 10:04:17,Bernstein,main,Market Perform,Market Perform
+BE|2026-10-23 09:57:22|BTIG,BE,2026-10-23 09:57:22,BTIG,main,Buy,Buy
+BE|2026-10-16 11:58:58|Truist Securities,BE,2026-10-16 11:58:58,Truist Securities,main,Hold,Hold
+BE|2026-10-15 11:51:32|Baird,BE,2026-10-15 11:51:32,Baird,main,Outperform,Outperform
+BE|2026-10-07 21:27:01|UBS,BE,2026-10-07 21:27:01,UBS,main,Buy,Buy
+BE|2026-10-07 11:27:54|Bernstein,BE,2026-10-07 11:27:54,Bernstein,reit,Market Perform,Market Perform
+BE|2026-10-02 14:44:12|Barclays,BE,2026-10-02 14:44:12,Barclays,main,Equal-Weight,Equal-Weight
+BE|2026-10-01 15:51:00|Barclays,BE,2026-10-01 15:51:00,Barclays,main,Equal-Weight,Equal-Weight
+BE|2026-09-29 13:50:36|Jefferies,BE,2026-09-29 13:50:36,Jefferies,main,Hold,Hold
+BE|2026-09-28 20:27:07|RBC Capital,BE,2026-09-28 20:27:07,RBC Capital,main,Outperform,Outperform
+BE|2026-09-14 17:56:23|Mizuho,BE,2026-09-14 17:56:23,Mizuho,main,Outperform,Outperform
+BE|2026-08-27 12:54:46|Bernstein,BE,2026-08-27 12:54:46,Bernstein,reit,Market Perform,Market Perform
 "BEN|2026-11-09 17:50:01|Keefe, Bruyette & Woods",BEN,2026-11-09 17:50:01,"Keefe, Bruyette & Woods",reit,Market Perform,Market Perform
 BEN|2026-11-09 16:01:01|TD Cowen,BEN,2026-11-09 16:01:01,TD Cowen,main,Buy,Buy
 BEN|2026-11-09 15:34:08|Barclays,BEN,2026-11-09 15:34:08,Barclays,main,Equal-Weight,Equal-Weight
@@ -13638,6 +13452,61 @@ COP|2026-10-07 18:27:18|Jefferies,COP,2026-10-07 18:27:18,Jefferies,main,Buy,Buy
 COP|2026-10-07 15:48:42|Truist Securities,COP,2026-10-07 15:48:42,Truist Securities,main,Hold,Hold
 COP|2026-09-14 14:23:33|UBS,COP,2026-09-14 14:23:33,UBS,main,Buy,Buy
 COP|2026-09-03 09:33:58|Seaport Global,COP,2026-09-03 09:33:58,Seaport Global,init,,Neutral
+CRWD|2026-11-09 17:12:00|Bernstein,CRWD,2026-11-09 17:12:00,Bernstein,main,Market Perform,Market Perform
+CRWD|2026-11-02 11:12:13|Deutsche Bank,CRWD,2026-11-02 11:12:13,Deutsche Bank,up,Hold,Buy
+CRWD|2026-10-22 11:56:38|Mizuho,CRWD,2026-10-22 11:56:38,Mizuho,main,Outperform,Outperform
+CRWD|2026-10-16 13:17:44|Keybanc,CRWD,2026-10-16 13:17:44,Keybanc,main,Overweight,Overweight
+CRWD|2026-10-15 18:32:42|Citigroup,CRWD,2026-10-15 18:32:42,Citigroup,main,Buy,Buy
+CRWD|2026-10-14 19:59:43|Freedom Broker,CRWD,2026-10-14 19:59:43,Freedom Broker,main,Buy,Buy
+CRWD|2026-10-14 10:39:11|BTIG,CRWD,2026-10-14 10:39:11,BTIG,main,Buy,Buy
+CRWD|2026-10-13 15:11:26|Wells Fargo,CRWD,2026-10-13 15:11:26,Wells Fargo,main,Overweight,Overweight
+CRWD|2026-10-09 10:13:15|Needham,CRWD,2026-10-09 10:13:15,Needham,main,Buy,Buy
+CRWD|2026-10-08 14:39:33|BMO Capital,CRWD,2026-10-08 14:39:33,BMO Capital,main,Outperform,Outperform
+CRWD|2026-10-08 12:29:35|Amerx,CRWD,2026-10-08 12:29:35,Amerx,init,,Underweight
+CRWD|2026-10-06 12:37:23|StoneX,CRWD,2026-10-06 12:37:23,StoneX,main,Buy,Buy
+CRWD|2026-10-02 13:53:59|TD Cowen,CRWD,2026-10-02 13:53:59,TD Cowen,main,Buy,Buy
+CRWD|2026-09-21 17:53:47|Morgan Stanley,CRWD,2026-09-21 17:53:47,Morgan Stanley,main,Overweight,Overweight
+CRWD|2026-09-18 17:53:00|B of A Securities,CRWD,2026-09-18 17:53:00,B of A Securities,main,Neutral,Neutral
+CRWD|2026-09-18 12:46:14|Stephens & Co.,CRWD,2026-09-18 12:46:14,Stephens & Co.,main,Overweight,Overweight
+CRWD|2026-09-17 11:53:22|Bernstein,CRWD,2026-09-17 11:53:22,Bernstein,main,Market Perform,Market Perform
+CRWD|2026-09-04 19:37:00|Macquarie,CRWD,2026-09-04 19:37:00,Macquarie,main,Neutral,Neutral
+CRWD|2026-09-04 17:44:26|Roth Capital,CRWD,2026-09-04 17:44:26,Roth Capital,main,Buy,Buy
+CRWD|2026-09-04 13:39:20|Scotiabank,CRWD,2026-09-04 13:39:20,Scotiabank,main,Sector Outperform,Sector Outperform
+CRWD|2026-09-04 11:39:30|Rosenblatt,CRWD,2026-09-04 11:39:30,Rosenblatt,main,Buy,Buy
+CRWD|2026-09-03 18:21:59|Raymond James,CRWD,2026-09-03 18:21:59,Raymond James,main,Outperform,Outperform
+CRWD|2026-09-03 15:33:20|TD Cowen,CRWD,2026-09-03 15:33:20,TD Cowen,reit,Buy,Buy
+CRWD|2026-09-03 13:58:43|RBC Capital,CRWD,2026-09-03 13:58:43,RBC Capital,reit,Outperform,Outperform
+CRWD|2026-09-03 11:49:45|Baird,CRWD,2026-09-03 11:49:45,Baird,main,Neutral,Neutral
+CRWD|2026-09-03 11:24:47|Needham,CRWD,2026-09-03 11:24:47,Needham,reit,Buy,Buy
+CRWD|2026-09-03 09:24:56|BTIG,CRWD,2026-09-03 09:24:56,BTIG,reit,Buy,Buy
+CRWD|2026-09-02 13:22:05|DA Davidson,CRWD,2026-09-02 13:22:05,DA Davidson,main,Buy,Buy
+CRWD|2026-09-01 15:57:37|Truist Securities,CRWD,2026-09-01 15:57:37,Truist Securities,main,Buy,Buy
+CRWD|2026-08-28 16:54:02|Wells Fargo,CRWD,2026-08-28 16:54:02,Wells Fargo,main,Overweight,Overweight
+CRWD|2026-08-28 14:12:12|Argus Research,CRWD,2026-08-28 14:12:12,Argus Research,main,Buy,Buy
+CRWD|2026-08-27 19:28:00|Citigroup,CRWD,2026-08-27 19:28:00,Citigroup,main,Buy,Buy
+CRWD|2026-08-27 18:31:46|Mizuho,CRWD,2026-08-27 18:31:46,Mizuho,main,Outperform,Outperform
+CRWD|2026-08-27 18:14:04|BMO Capital,CRWD,2026-08-27 18:14:04,BMO Capital,main,Outperform,Outperform
+CRWD|2026-08-27 17:58:03|Jefferies,CRWD,2026-08-27 17:58:03,Jefferies,main,Buy,Buy
+CRWD|2026-08-27 17:57:08|Baird,CRWD,2026-08-27 17:57:08,Baird,main,Neutral,Neutral
+CRWD|2026-08-27 16:43:27|Piper Sandler,CRWD,2026-08-27 16:43:27,Piper Sandler,main,Overweight,Overweight
+CRWD|2026-08-27 16:09:39|Canaccord Genuity,CRWD,2026-08-27 16:09:39,Canaccord Genuity,main,Hold,Hold
+CRWD|2026-08-27 15:57:48|Macquarie,CRWD,2026-08-27 15:57:48,Macquarie,main,Neutral,Neutral
+CRWD|2026-08-27 15:27:44|TD Cowen,CRWD,2026-08-27 15:27:44,TD Cowen,main,Buy,Buy
+CRWD|2026-08-27 15:08:18|Bernstein,CRWD,2026-08-27 15:08:18,Bernstein,main,Market Perform,Market Perform
+CRWD|2026-08-27 14:33:46|RBC Capital,CRWD,2026-08-27 14:33:46,RBC Capital,main,Outperform,Outperform
+CRWD|2026-08-27 14:02:14|UBS,CRWD,2026-08-27 14:02:14,UBS,main,Buy,Buy
+CRWD|2026-08-27 13:58:26|Citizens,CRWD,2026-08-27 13:58:26,Citizens,reit,Market Outperform,Market Outperform
+CRWD|2026-08-27 13:29:32|Rosenblatt,CRWD,2026-08-27 13:29:32,Rosenblatt,main,Buy,Buy
+CRWD|2026-08-27 13:26:35|Guggenheim,CRWD,2026-08-27 13:26:35,Guggenheim,reit,Neutral,Neutral
+CRWD|2026-08-27 13:23:38|Scotiabank,CRWD,2026-08-27 13:23:38,Scotiabank,main,Sector Outperform,Sector Outperform
+CRWD|2026-08-27 13:16:40|Morgan Stanley,CRWD,2026-08-27 13:16:40,Morgan Stanley,main,Overweight,Overweight
+CRWD|2026-08-27 13:12:06|DA Davidson,CRWD,2026-08-27 13:12:06,DA Davidson,main,Buy,Buy
+CRWD|2026-08-27 13:07:04|Benchmark,CRWD,2026-08-27 13:07:04,Benchmark,reit,Buy,Buy
+CRWD|2026-08-27 12:39:18|Keybanc,CRWD,2026-08-27 12:39:18,Keybanc,main,Overweight,Overweight
+CRWD|2026-08-27 12:38:31|Evercore ISI Group,CRWD,2026-08-27 12:38:31,Evercore ISI Group,main,In-Line,In-Line
+CRWD|2026-08-27 11:32:26|Needham,CRWD,2026-08-27 11:32:26,Needham,main,Buy,Buy
+CRWD|2026-08-27 11:00:13|Cantor Fitzgerald,CRWD,2026-08-27 11:00:13,Cantor Fitzgerald,reit,Overweight,Overweight
+CRWD|2026-08-27 10:29:03|BTIG,CRWD,2026-08-27 10:29:03,BTIG,main,Buy,Buy
 CSCO|2026-11-05 11:24:15|Morgan Stanley,CSCO,2026-11-05 11:24:15,Morgan Stanley,down,Overweight,Equal-Weight
 CSCO|2026-09-30 10:40:04|Bernstein,CSCO,2026-09-30 10:40:04,Bernstein,init,,Market Perform
 CSCO|2026-09-22 16:08:44|Piper Sandler,CSCO,2026-09-22 16:08:44,Piper Sandler,main,Neutral,Neutral
@@ -13803,6 +13672,39 @@ K.TO|2026-10-08 18:08:50|UBS,K.TO,2026-10-08 18:08:50,UBS,main,Buy,Buy
 K.TO|2026-09-25 15:18:02|CIBC,K.TO,2026-09-25 15:18:02,CIBC,main,Outperformer,Outperformer
 K.TO|2026-09-24 18:19:11|TD Securities,K.TO,2026-09-24 18:19:11,TD Securities,main,Buy,Buy
 K.TO|2026-09-24 12:48:21|Scotiabank,K.TO,2026-09-24 12:48:21,Scotiabank,main,Sector Outperform,Sector Outperform
+LITE|2026-11-10 20:31:14|UBS,LITE,2026-11-10 20:31:14,UBS,main,Neutral,Neutral
+LITE|2026-11-10 14:39:50|Bernstein,LITE,2026-11-10 14:39:50,Bernstein,main,Outperform,Outperform
+LITE|2026-11-03 16:30:32|B. Riley Securities,LITE,2026-11-03 16:30:32,B. Riley Securities,down,Buy,Neutral
+LITE|2026-11-03 15:49:34|TD Cowen,LITE,2026-11-03 15:49:34,TD Cowen,main,Hold,Hold
+LITE|2026-11-03 13:48:38|Susquehanna,LITE,2026-11-03 13:48:38,Susquehanna,main,Positive,Positive
+LITE|2026-11-03 12:43:12|Rosenblatt,LITE,2026-11-03 12:43:12,Rosenblatt,main,Buy,Buy
+LITE|2026-11-03 10:39:01|Needham,LITE,2026-11-03 10:39:01,Needham,main,Buy,Buy
+LITE|2026-10-26 13:32:54|StoneX,LITE,2026-10-26 13:32:54,StoneX,init,,Buy
+LITE|2026-10-21 16:18:00|Jefferies,LITE,2026-10-21 16:18:00,Jefferies,main,Buy,Buy
+LITE|2026-10-05 12:18:21|Rosenblatt,LITE,2026-10-05 12:18:21,Rosenblatt,main,Buy,Buy
+LITE|2026-10-05 11:12:33|Stifel,LITE,2026-10-05 11:12:33,Stifel,main,Buy,Buy
+LITE|2026-09-30 10:45:08|Bernstein,LITE,2026-09-30 10:45:08,Bernstein,init,,Outperform
+LITE|2026-09-28 15:29:13|Citigroup,LITE,2026-09-28 15:29:13,Citigroup,main,Buy,Buy
+LITE|2026-09-23 11:45:26|Rosenblatt,LITE,2026-09-23 11:45:26,Rosenblatt,main,Buy,Buy
+LITE|2026-09-01 18:00:08|Deutsche Bank,LITE,2026-09-01 18:00:08,Deutsche Bank,init,,Buy
+LITE|2026-08-31 09:23:08|Evercore ISI Group,LITE,2026-08-31 09:23:08,Evercore ISI Group,init,,Outperform
+MPC|2026-11-05 16:37:39|Piper Sandler,MPC,2026-11-05 16:37:39,Piper Sandler,main,Overweight,Overweight
+MPC|2026-11-04 14:19:39|Wells Fargo,MPC,2026-11-04 14:19:39,Wells Fargo,main,Overweight,Overweight
+MPC|2026-11-04 13:10:23|Morgan Stanley,MPC,2026-11-04 13:10:23,Morgan Stanley,main,Overweight,Overweight
+MPC|2026-10-22 13:57:52|TD Cowen,MPC,2026-10-22 13:57:52,TD Cowen,main,Buy,Buy
+MPC|2026-10-14 14:32:39|Wells Fargo,MPC,2026-10-14 14:32:39,Wells Fargo,main,Overweight,Overweight
+MPC|2026-10-13 22:05:36|Citigroup,MPC,2026-10-13 22:05:36,Citigroup,main,Neutral,Neutral
+MPC|2026-10-12 19:37:46|Barclays,MPC,2026-10-12 19:37:46,Barclays,main,Overweight,Overweight
+MPC|2026-10-12 16:08:54|Evercore ISI Group,MPC,2026-10-12 16:08:54,Evercore ISI Group,main,In-Line,In-Line
+MPC|2026-10-08 11:23:10|Mizuho,MPC,2026-10-08 11:23:10,Mizuho,main,Neutral,Neutral
+MPC|2026-10-02 11:12:05|B of A Securities,MPC,2026-10-02 11:12:05,B of A Securities,main,Neutral,Neutral
+MPC|2026-09-22 12:07:20|Jefferies,MPC,2026-09-22 12:07:20,Jefferies,down,Buy,Hold
+MPC|2026-09-21 11:00:50|Goldman Sachs,MPC,2026-09-21 11:00:50,Goldman Sachs,main,Buy,Buy
+MPC|2026-09-14 18:11:46|Raymond James,MPC,2026-09-14 18:11:46,Raymond James,main,Outperform,Outperform
+MPC|2026-09-14 15:08:48|Morgan Stanley,MPC,2026-09-14 15:08:48,Morgan Stanley,main,Overweight,Overweight
+MPC|2026-09-08 14:55:33|UBS,MPC,2026-09-08 14:55:33,UBS,main,Buy,Buy
+MPC|2026-09-03 17:12:52|Piper Sandler,MPC,2026-09-03 17:12:52,Piper Sandler,main,Overweight,Overweight
+MPC|2026-09-01 14:03:42|Wells Fargo,MPC,2026-09-01 14:03:42,Wells Fargo,main,Overweight,Overweight
 MRNA|2026-11-09 17:48:01|Goldman Sachs,MRNA,2026-11-09 17:48:01,Goldman Sachs,main,Neutral,Neutral
 MRNA|2026-11-09 17:12:22|Piper Sandler,MRNA,2026-11-09 17:12:22,Piper Sandler,reit,Overweight,Overweight
 MRNA|2026-10-27 12:47:59|William Blair,MRNA,2026-10-27 12:47:59,William Blair,down,Outperform,Market Perform
@@ -13971,7 +13873,6 @@ NVDA|2026-08-27 12:37:27|Keybanc,NVDA,2026-08-27 12:37:27,Keybanc,reit,Overweigh
 NVDA|2026-08-27 11:55:18|Cantor Fitzgerald,NVDA,2026-08-27 11:55:18,Cantor Fitzgerald,reit,Overweight,Overweight
 NVDA|2026-08-27 11:49:27|Needham,NVDA,2026-08-27 11:49:27,Needham,main,Buy,Buy
 NVDA|2026-08-27 11:46:13|Raymond James,NVDA,2026-08-27 11:46:13,Raymond James,main,Strong Buy,Strong Buy
-NVDA|2026-08-25 10:01:49|Raymond James,NVDA,2026-08-25 10:01:49,Raymond James,main,Strong Buy,Strong Buy
 NXPI|2026-10-28 22:05:01|Jefferies,NXPI,2026-10-28 22:05:01,Jefferies,main,Buy,Buy
 NXPI|2026-10-28 20:03:26|Citigroup,NXPI,2026-10-28 20:03:26,Citigroup,main,Neutral,Neutral
 NXPI|2026-10-28 17:05:51|Truist Securities,NXPI,2026-10-28 17:05:51,Truist Securities,main,Buy,Buy
@@ -14049,6 +13950,59 @@ OKTA|2026-08-27 12:40:34|Evercore ISI Group,OKTA,2026-08-27 12:40:34,Evercore IS
 OKTA|2026-08-27 11:17:52|Cantor Fitzgerald,OKTA,2026-08-27 11:17:52,Cantor Fitzgerald,main,Overweight,Overweight
 OKTA|2026-08-27 10:38:05|Needham,OKTA,2026-08-27 10:38:05,Needham,main,Buy,Buy
 OKTA|2026-08-27 10:35:40|BTIG,OKTA,2026-08-27 10:35:40,BTIG,main,Buy,Buy
+P|2026-11-12 15:06:08|UBS,P,2026-11-12 15:06:08,UBS,main,Sell,Sell
+P|2026-10-12 13:20:57|Guggenheim,P,2026-10-12 13:20:57,Guggenheim,main,Buy,Buy
+P|2026-10-08 09:50:48|Needham,P,2026-10-08 09:50:48,Needham,main,Buy,Buy
+P|2026-09-25 12:32:34|Barclays,P,2026-09-25 12:32:34,Barclays,main,Equal-Weight,Equal-Weight
+P|2026-09-24 17:56:12|Morgan Stanley,P,2026-09-24 17:56:12,Morgan Stanley,main,Overweight,Overweight
+P|2026-09-24 17:54:17|Lake Street,P,2026-09-24 17:54:17,Lake Street,main,Buy,Buy
+P|2026-09-24 17:15:51|Piper Sandler,P,2026-09-24 17:15:51,Piper Sandler,main,Overweight,Overweight
+P|2026-09-24 15:47:55|Citigroup,P,2026-09-24 15:47:55,Citigroup,main,Buy,Buy
+P|2026-09-24 14:20:22|Evercore ISI Group,P,2026-09-24 14:20:22,Evercore ISI Group,main,Outperform,Outperform
+P|2026-09-24 12:56:46|Guggenheim,P,2026-09-24 12:56:46,Guggenheim,reit,Buy,Buy
+P|2026-09-24 12:43:39|Wedbush,P,2026-09-24 12:43:39,Wedbush,reit,Outperform,Outperform
+P|2026-09-24 12:28:12|Wells Fargo,P,2026-09-24 12:28:12,Wells Fargo,main,Overweight,Overweight
+P|2026-09-24 11:04:35|Needham,P,2026-09-24 11:04:35,Needham,main,Buy,Buy
+P|2026-09-17 11:04:44|Needham,P,2026-09-17 11:04:44,Needham,reit,Buy,Buy
+P|2026-08-28 14:57:20|Barclays,P,2026-08-28 14:57:20,Barclays,main,Equal-Weight,Equal-Weight
+P|2026-08-28 14:49:00|Northland Capital Markets,P,2026-08-28 14:49:00,Northland Capital Markets,main,Outperform,Outperform
+P|2026-08-27 19:34:19|Citigroup,P,2026-08-27 19:34:19,Citigroup,main,Buy,Buy
+P|2026-08-27 18:19:38|B of A Securities,P,2026-08-27 18:19:38,B of A Securities,up,Neutral,Buy
+P|2026-08-27 18:13:06|JP Morgan,P,2026-08-27 18:13:06,JP Morgan,main,Overweight,Overweight
+P|2026-08-27 17:33:31|Piper Sandler,P,2026-08-27 17:33:31,Piper Sandler,reit,Overweight,Overweight
+P|2026-08-27 14:34:20|UBS,P,2026-08-27 14:34:20,UBS,main,Sell,Sell
+P|2026-08-27 13:46:14|Wells Fargo,P,2026-08-27 13:46:14,Wells Fargo,main,Overweight,Overweight
+P|2026-08-27 13:32:33|Guggenheim,P,2026-08-27 13:32:33,Guggenheim,reit,Buy,Buy
+P|2026-08-27 13:17:19|Morgan Stanley,P,2026-08-27 13:17:19,Morgan Stanley,main,Overweight,Overweight
+P|2026-08-27 13:13:22|Wedbush,P,2026-08-27 13:13:22,Wedbush,main,Outperform,Outperform
+P|2026-08-27 11:22:47|Needham,P,2026-08-27 11:22:47,Needham,main,Buy,Buy
+PANW|2026-11-12 18:22:14|Jefferies,PANW,2026-11-12 18:22:14,Jefferies,main,Buy,Buy
+PANW|2026-10-15 18:52:33|Citigroup,PANW,2026-10-15 18:52:33,Citigroup,main,Buy,Buy
+PANW|2026-10-13 15:16:24|Wells Fargo,PANW,2026-10-13 15:16:24,Wells Fargo,main,Overweight,Overweight
+PANW|2026-10-08 12:31:24|Amerx,PANW,2026-10-08 12:31:24,Amerx,init,,Hold
+PANW|2026-10-02 13:55:58|TD Cowen,PANW,2026-10-02 13:55:58,TD Cowen,main,Buy,Buy
+PANW|2026-09-28 10:15:10|BTIG,PANW,2026-09-28 10:15:10,BTIG,main,Buy,Buy
+PANW|2026-09-21 17:54:45|Morgan Stanley,PANW,2026-09-21 17:54:45,Morgan Stanley,main,Overweight,Overweight
+PANW|2026-09-17 11:46:08|Bernstein,PANW,2026-09-17 11:46:08,Bernstein,down,Outperform,Market Perform
+PANW|2026-09-03 13:29:22|Argus Research,PANW,2026-09-03 13:29:22,Argus Research,reit,Buy,Buy
+PANW|2026-09-02 18:38:40|Citigroup,PANW,2026-09-02 18:38:40,Citigroup,main,Buy,Buy
+PANW|2026-09-02 17:45:31|Roth Capital,PANW,2026-09-02 17:45:31,Roth Capital,main,Neutral,Neutral
+PANW|2026-09-02 16:57:08|Oppenheimer,PANW,2026-09-02 16:57:08,Oppenheimer,main,Outperform,Outperform
+PANW|2026-09-02 16:14:42|Piper Sandler,PANW,2026-09-02 16:14:42,Piper Sandler,reit,Overweight,Overweight
+PANW|2026-09-02 13:25:31|DA Davidson,PANW,2026-09-02 13:25:31,DA Davidson,main,Buy,Buy
+PANW|2026-09-02 13:03:52|Barclays,PANW,2026-09-02 13:03:52,Barclays,main,Overweight,Overweight
+PANW|2026-09-02 13:01:30|RBC Capital,PANW,2026-09-02 13:01:30,RBC Capital,main,Outperform,Outperform
+PANW|2026-09-02 12:41:03|Guggenheim,PANW,2026-09-02 12:41:03,Guggenheim,reit,Neutral,Neutral
+PANW|2026-09-02 12:29:24|Susquehanna,PANW,2026-09-02 12:29:24,Susquehanna,main,Positive,Positive
+PANW|2026-09-02 12:00:28|Morgan Stanley,PANW,2026-09-02 12:00:28,Morgan Stanley,main,Overweight,Overweight
+PANW|2026-09-02 11:49:01|Rosenblatt,PANW,2026-09-02 11:49:01,Rosenblatt,main,Buy,Buy
+PANW|2026-09-02 11:15:39|Needham,PANW,2026-09-02 11:15:39,Needham,reit,Buy,Buy
+PANW|2026-09-02 11:04:08|Cantor Fitzgerald,PANW,2026-09-02 11:04:08,Cantor Fitzgerald,reit,Overweight,Overweight
+PANW|2026-09-02 09:51:53|BTIG,PANW,2026-09-02 09:51:53,BTIG,main,Buy,Buy
+PANW|2026-08-31 19:54:26|Scotiabank,PANW,2026-08-31 19:54:26,Scotiabank,main,Sector Outperform,Sector Outperform
+PANW|2026-08-28 14:19:17|Jefferies,PANW,2026-08-28 14:19:17,Jefferies,main,Buy,Buy
+PANW|2026-08-26 10:04:50|BTIG,PANW,2026-08-26 10:04:50,BTIG,reit,Buy,Buy
+PANW|2026-08-25 12:48:49|JP Morgan,PANW,2026-08-25 12:48:49,JP Morgan,main,Overweight,Overweight
 PFE|2026-11-07 00:12:17|Freedom Broker,PFE,2026-11-07 00:12:17,Freedom Broker,main,Buy,Buy
 PFE|2026-11-05 15:56:39|Guggenheim,PFE,2026-11-05 15:56:39,Guggenheim,main,Buy,Buy
 PFE|2026-11-04 23:06:23|UBS,PFE,2026-11-04 23:06:23,UBS,main,Neutral,Neutral
@@ -14076,6 +14030,25 @@ PG|2026-10-14 18:22:58|Citigroup,PG,2026-10-14 18:22:58,Citigroup,main,Buy,Buy
 PG|2026-10-06 16:15:01|Evercore ISI Group,PG,2026-10-06 16:15:01,Evercore ISI Group,up,In-Line,Outperform
 PG|2026-10-06 13:12:28|RBC Capital,PG,2026-10-06 13:12:28,RBC Capital,main,Outperform,Outperform
 PG|2026-09-30 12:36:37|TD Cowen,PG,2026-09-30 12:36:37,TD Cowen,reit,Hold,Hold
+PSX|2026-11-04 21:53:08|Citigroup,PSX,2026-11-04 21:53:08,Citigroup,main,Neutral,Neutral
+PSX|2026-11-02 17:41:34|Morgan Stanley,PSX,2026-11-02 17:41:34,Morgan Stanley,main,Overweight,Overweight
+PSX|2026-10-31 01:32:13|Freedom Broker,PSX,2026-10-31 01:32:13,Freedom Broker,up,Sell,Hold
+PSX|2026-10-29 13:55:00|Wells Fargo,PSX,2026-10-29 13:55:00,Wells Fargo,main,Overweight,Overweight
+PSX|2026-10-29 13:46:18|Piper Sandler,PSX,2026-10-29 13:46:18,Piper Sandler,main,Neutral,Neutral
+PSX|2026-10-22 14:21:12|TD Cowen,PSX,2026-10-22 14:21:12,TD Cowen,main,Buy,Buy
+PSX|2026-10-14 14:34:18|Wells Fargo,PSX,2026-10-14 14:34:18,Wells Fargo,main,Overweight,Overweight
+PSX|2026-10-13 22:07:39|Citigroup,PSX,2026-10-13 22:07:39,Citigroup,main,Neutral,Neutral
+PSX|2026-10-12 19:39:51|Barclays,PSX,2026-10-12 19:39:51,Barclays,main,Equal-Weight,Equal-Weight
+PSX|2026-10-12 16:09:45|Evercore ISI Group,PSX,2026-10-12 16:09:45,Evercore ISI Group,main,Outperform,Outperform
+PSX|2026-10-08 11:18:04|Mizuho,PSX,2026-10-08 11:18:04,Mizuho,down,Outperform,Neutral
+PSX|2026-10-01 17:41:33|Goldman Sachs,PSX,2026-10-01 17:41:33,Goldman Sachs,main,Neutral,Neutral
+PSX|2026-09-30 12:34:25|TD Cowen,PSX,2026-09-30 12:34:25,TD Cowen,main,Buy,Buy
+PSX|2026-09-17 12:43:29|BMO Capital,PSX,2026-09-17 12:43:29,BMO Capital,main,Outperform,Outperform
+PSX|2026-09-14 18:09:26|Raymond James,PSX,2026-09-14 18:09:26,Raymond James,main,Outperform,Outperform
+PSX|2026-09-14 15:22:02|Morgan Stanley,PSX,2026-09-14 15:22:02,Morgan Stanley,main,Overweight,Overweight
+PSX|2026-09-08 14:53:28|UBS,PSX,2026-09-08 14:53:28,UBS,main,Buy,Buy
+PSX|2026-09-03 17:13:52|Piper Sandler,PSX,2026-09-03 17:13:52,Piper Sandler,main,Neutral,Neutral
+PSX|2026-09-01 14:05:05|Wells Fargo,PSX,2026-09-01 14:05:05,Wells Fargo,main,Overweight,Overweight
 QSR.TO|2026-10-29 13:13:39|TD Cowen,QSR.TO,2026-10-29 13:13:39,TD Cowen,reit,Hold,Hold
 QSR.TO|2026-10-20 19:13:02|Citigroup,QSR.TO,2026-10-20 19:13:02,Citigroup,main,Neutral,Neutral
 QSR.TO|2026-10-20 12:08:57|Mizuho,QSR.TO,2026-10-20 12:08:57,Mizuho,init,,Outperform
@@ -14089,6 +14062,13 @@ QSR.TO|2026-09-01 19:05:01|Citigroup,QSR.TO,2026-09-01 19:05:01,Citigroup,main,N
 SEPN|2026-11-10 14:51:07|Stifel,SEPN,2026-11-10 14:51:07,Stifel,main,Buy,Buy
 SEPN|2026-11-06 15:55:37|Guggenheim,SEPN,2026-11-06 15:55:37,Guggenheim,main,Buy,Buy
 SEPN|2026-11-04 15:33:18|Wells Fargo,SEPN,2026-11-04 15:33:18,Wells Fargo,main,Overweight,Overweight
+SN|2026-11-09 15:37:12|Guggenheim,SN,2026-11-09 15:37:12,Guggenheim,main,Buy,Buy
+SN|2026-11-05 23:42:45|JP Morgan,SN,2026-11-05 23:42:45,JP Morgan,main,Overweight,Overweight
+SN|2026-11-05 09:30:28|BTIG,SN,2026-11-05 09:30:28,BTIG,main,Buy,Buy
+SN|2026-11-02 11:13:45|BTIG,SN,2026-11-02 11:13:45,BTIG,init,,Buy
+SN|2026-10-28 14:33:09|Piper Sandler,SN,2026-10-28 14:33:09,Piper Sandler,main,Overweight,Overweight
+SN|2026-10-27 14:28:53|TD Cowen,SN,2026-10-27 14:28:53,TD Cowen,main,Buy,Buy
+SN|2026-10-19 19:51:14|JP Morgan,SN,2026-10-19 19:51:14,JP Morgan,main,Overweight,Overweight
 SNDK|2026-11-02 19:03:09|Fox Advisors,SNDK,2026-11-02 19:03:09,Fox Advisors,down,Overweight,Equal-Weight
 SNDK|2026-10-30 18:56:41|Rosenblatt,SNDK,2026-10-30 18:56:41,Rosenblatt,main,Buy,Buy
 SNDK|2026-10-30 18:42:12|Wells Fargo,SNDK,2026-10-30 18:42:12,Wells Fargo,main,Equal-Weight,Equal-Weight
@@ -14131,6 +14111,26 @@ TXN|2026-10-22 12:53:17|Rosenblatt,TXN,2026-10-22 12:53:17,Rosenblatt,main,Buy,B
 TXN|2026-10-22 12:09:59|Mizuho,TXN,2026-10-22 12:09:59,Mizuho,main,Neutral,Neutral
 TXN|2026-10-20 14:15:51|Wells Fargo,TXN,2026-10-20 14:15:51,Wells Fargo,main,Equal-Weight,Equal-Weight
 TXN|2026-10-19 09:56:52|TD Cowen,TXN,2026-10-19 09:56:52,TD Cowen,main,Buy,Buy
+VLO|2026-11-02 17:48:53|Morgan Stanley,VLO,2026-11-02 17:48:53,Morgan Stanley,main,Equal-Weight,Equal-Weight
+VLO|2026-10-23 20:42:19|Freedom Broker,VLO,2026-10-23 20:42:19,Freedom Broker,down,Hold,Sell
+VLO|2026-10-23 19:25:54|Citigroup,VLO,2026-10-23 19:25:54,Citigroup,main,Neutral,Neutral
+VLO|2026-10-23 13:58:13|Wells Fargo,VLO,2026-10-23 13:58:13,Wells Fargo,main,Overweight,Overweight
+VLO|2026-10-23 13:43:45|Barclays,VLO,2026-10-23 13:43:45,Barclays,main,Overweight,Overweight
+VLO|2026-10-22 14:22:34|TD Cowen,VLO,2026-10-22 14:22:34,TD Cowen,main,Hold,Hold
+VLO|2026-10-14 14:35:25|Wells Fargo,VLO,2026-10-14 14:35:25,Wells Fargo,main,Overweight,Overweight
+VLO|2026-10-13 22:08:53|Citigroup,VLO,2026-10-13 22:08:53,Citigroup,main,Neutral,Neutral
+VLO|2026-10-12 16:11:06|Evercore ISI Group,VLO,2026-10-12 16:11:06,Evercore ISI Group,main,In-Line,In-Line
+VLO|2026-10-08 20:15:31|Jefferies,VLO,2026-10-08 20:15:31,Jefferies,main,Hold,Hold
+VLO|2026-10-08 11:26:05|Mizuho,VLO,2026-10-08 11:26:05,Mizuho,main,Neutral,Neutral
+VLO|2026-10-06 14:41:48|Barclays,VLO,2026-10-06 14:41:48,Barclays,main,Overweight,Overweight
+VLO|2026-10-02 11:14:07|B of A Securities,VLO,2026-10-02 11:14:07,B of A Securities,main,Neutral,Neutral
+VLO|2026-09-23 11:24:30|Goldman Sachs,VLO,2026-09-23 11:24:30,Goldman Sachs,main,Buy,Buy
+VLO|2026-09-22 12:05:52|Jefferies,VLO,2026-09-22 12:05:52,Jefferies,down,Buy,Hold
+VLO|2026-09-14 18:07:05|Raymond James,VLO,2026-09-14 18:07:05,Raymond James,main,Strong Buy,Strong Buy
+VLO|2026-09-14 15:43:21|Morgan Stanley,VLO,2026-09-14 15:43:21,Morgan Stanley,main,Equal-Weight,Equal-Weight
+VLO|2026-09-08 14:48:31|UBS,VLO,2026-09-08 14:48:31,UBS,main,Buy,Buy
+VLO|2026-09-03 17:16:47|Piper Sandler,VLO,2026-09-03 17:16:47,Piper Sandler,main,Overweight,Overweight
+VLO|2026-09-01 14:06:22|Wells Fargo,VLO,2026-09-01 14:06:22,Wells Fargo,main,Overweight,Overweight
 WDC|2026-10-26 13:26:27|Argus Research,WDC,2026-10-26 13:26:27,Argus Research,main,Buy,Buy
 WDC|2026-10-23 19:38:12|UBS,WDC,2026-10-23 19:38:12,UBS,main,Neutral,Neutral
 WDC|2026-10-23 18:25:22|Citigroup,WDC,2026-10-23 18:25:22,Citigroup,main,Buy,Buy
