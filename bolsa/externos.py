@@ -130,10 +130,13 @@ def noticias(tickers, nombres, ruta):
         return
     df = pd.DataFrame(filas)
     if os.path.exists(ruta):
-        ya = set(pd.read_csv(ruta, dtype=str).id)
-        df = df[~df.id.isin(ya)]
+        v = pd.read_csv(ruta, dtype=str)
+        ya = set(zip(v.id, v.ticker))
+        df = df[[x not in ya for x in zip(df.id.astype(str), df.ticker)]]
+    if not len(df):
+        return
     df["tono"] = tono(list(df.titulo))
-    _anadir(ruta, df, "id")
+    _anadir(ruta, df, ["id", "ticker"])  # una misma noticia puede ser de varias acciones
     print(f"  noticias nuevas: {len(df)}")
 
 
@@ -268,12 +271,12 @@ def interesantes(estados, estrategias, m, d, n=40):
     return sorted(t for t in ts if t in m.close.columns and t not in refs and not t.startswith("^") and "=" not in t)
 
 
-def actualizar(carpeta_estado, estados, estrategias, m, univ):
+def actualizar(carpeta_estado, estados, estrategias, m, univ, d=None):
     """Descarga y guarda la información externa del día. No falla nunca: si algo no responde, se salta."""
     if not config.EXTERNOS.get("activo", True):
         return
     t0 = time.time()
-    d = m.fechas[-1]
+    d = m.fechas[-1] if d is None else d
     hoy = str(dt.date.today())
     try:
         ts = interesantes(estados, estrategias, m, d)

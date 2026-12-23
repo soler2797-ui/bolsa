@@ -514,7 +514,8 @@ class ConKronos(Base):
 
     def distancias_fase2(self, est, d, m):
         from . import kronos_ia
-        fase2 = [t for t, p in est["posiciones"].items() if p.get("fase") == 2 and not np.isnan(m.close.at[d, t])]
+        fase2 = [t for t, p in est["posiciones"].items() if p.get("fase") == 2
+                 and t in m.close.columns and not np.isnan(m.close.at[d, t])]
         if not fase2:
             return {}
         prev = kronos_ia.prever(m, fase2, d)

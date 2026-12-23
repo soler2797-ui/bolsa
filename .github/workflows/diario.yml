@@ -2,8 +2,8 @@ name: Simulacion diaria
 
 on:
   schedule:
-    # De lunes a viernes a las 22:30 UTC, con todas las bolsas cerradas
-    - cron: "30 22 * * 1-5"
+    # De lunes a viernes a las 22:07 UTC, con EE. UU. cerrado (GitHub suele retrasarla entre 1 y 5 horas)
+    - cron: "7 22 * * 1-5"
   workflow_dispatch:   # botón "Run workflow" para lanzarlo a mano
 
 permissions:

@@ -9,6 +9,8 @@ import config
 RAIZ = os.path.dirname(os.path.dirname(__file__))
 F_GRANDES = os.path.join(RAIZ, "universos", "grandes.csv")
 F_PEQUENAS = os.path.join(RAIZ, "universos", "pequenas.csv")
+F_PEQUENAS_FECHA = os.path.join(RAIZ, "universos", "pequenas_fecha.txt")  # día de la última búsqueda
+F_PEQUENAS_ANTES = os.path.join(RAIZ, "universos", "pequenas_anteriores.csv")  # las que salieron de la lista
 F_AMPLIO = os.path.join(RAIZ, "universos", "amplio.csv")
 MONEDAS_VALIDAS = {"EUR", "USD", "GBp", "GBP", "CAD", "CHF", "SEK", "DKK", "NOK", "JPY", "HKD", "AUD", "KRW", "INR",
                    "PLN", "TWD"}
@@ -72,9 +74,17 @@ def buscar_pequenas():
                     obtenidas += 1
             if obtenidas >= cfg["max_por_region"]:
                 break
-    if filas:
-        df = pd.DataFrame(filas).drop_duplicates("ticker")
+    df = pd.DataFrame(filas).drop_duplicates("ticker") if filas else pd.DataFrame()
+    vieja = pd.read_csv(F_PEQUENAS) if os.path.exists(F_PEQUENAS) else pd.DataFrame()
+    if len(df) and len(df) >= 0.5 * len(vieja):  # con menos de la mitad, el buscador ha fallado a medias
+        # las que salen se guardan aparte: puede haber posiciones abiertas y hace falta su moneda y su nombre
+        if len(vieja):
+            antes = pd.read_csv(F_PEQUENAS_ANTES) if os.path.exists(F_PEQUENAS_ANTES) else pd.DataFrame()
+            antes = pd.concat([antes, vieja]).drop_duplicates("ticker", keep="last")
+            antes[~antes.ticker.isin(df.ticker)].to_csv(F_PEQUENAS_ANTES, index=False)
         df.to_csv(F_PEQUENAS, index=False)
+        with open(F_PEQUENAS_FECHA, "w") as f:
+            f.write(hoy.date().isoformat())
         print(f"Lista de acciones pequeñas actualizada: {len(df)} valores")
     else:
         print("No se ha podido actualizar la lista de acciones pequeñas; se mantiene la anterior")
@@ -110,8 +120,10 @@ def cargar(refrescar_pequenas=True, desde=None):
     else:
         universos["amplio"] = universos["amplio_hoy"] = universos["amplio_hoy_hist"] = []
     if refrescar_pequenas:
+        # la fecha va en un archivo: en GitHub Actions el archivo de la lista siempre parece recién creado
+        ultima = open(F_PEQUENAS_FECHA).read().strip() if os.path.exists(F_PEQUENAS_FECHA) else "2000-01-01"
         viejo = (not os.path.exists(F_PEQUENAS) or
-                 (dt.datetime.now().timestamp() - os.path.getmtime(F_PEQUENAS)) / 86400 > config.PEQUENAS["dias_refresco"])
+                 (dt.date.today() - dt.date.fromisoformat(ultima)).days > config.PEQUENAS["dias_refresco"])
         if viejo:
             try:
                 buscar_pequenas()
@@ -122,6 +134,10 @@ def cargar(refrescar_pequenas=True, desde=None):
         universos["pequenas"] = list(p.ticker)
         universos["pequenas_primera"] = dict(zip(p.ticker, p.primera_cotizacion))
         from .datos import MONEDAS_CONOCIDAS
+        if os.path.exists(F_PEQUENAS_ANTES):
+            a = pd.read_csv(F_PEQUENAS_ANTES)
+            MONEDAS_CONOCIDAS.update({t: mo for t, mo in zip(a.ticker, a.moneda.fillna("")) if mo in MONEDAS_VALIDAS})
+            universos["nombres"].update(dict(zip(a.ticker, a.nombre.fillna(""))))
         MONEDAS_CONOCIDAS.update({t: mo for t, mo in zip(p.ticker, p.moneda.fillna("")) if mo in MONEDAS_VALIDAS})
         universos["nombres"].update(dict(zip(p.ticker, p.nombre.fillna(""))))
     else:

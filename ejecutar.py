@@ -15,9 +15,9 @@ import sys
 import pandas as pd
 
 import config
-from bolsa import analisis, datos, informe, universos
+from bolsa import analisis, control, datos, informe, universos
 from bolsa.estrategias import crear_estrategias
-from bolsa.motor import nuevo_estado, procesar_dia
+from bolsa.motor import ajustar_splits, nuevo_estado, procesar_dia
 
 RAIZ = os.path.dirname(os.path.abspath(__file__))
 
@@ -30,14 +30,15 @@ def _guardar(estados, ruta):
     os.replace(tmp, ruta)
 
 
-def preparar(con_pequenas=True, mercado=None, anios=None, desde=None):
+def preparar(con_pequenas=True, mercado=None, anios=None, desde=None, extra=()):
+    """extra: valores que hay que descargar aunque ya no estén en ninguna lista (posiciones abiertas)."""
     univ = universos.cargar(refrescar_pequenas=con_pequenas, desde=desde)
     if not con_pequenas:
         univ["pequenas"], univ["pequenas_primera"] = [], {}
     estrategias = crear_estrategias(univ)
     if not con_pequenas:
         estrategias = [e for e in estrategias if not e.nombre.startswith(("pequenas_azar", "momentum_pequenas"))]
-    tickers = sorted({t for e in estrategias for t in e.tickers_necesarios()})
+    tickers = sorted({t for e in estrategias for t in e.tickers_necesarios()} | set(extra))
     m = mercado or datos.cargar_mercado(tickers, anios or config.ANIOS_HISTORIA)
     return univ, estrategias, m
 
@@ -50,9 +51,9 @@ def diario(mercado=None, carpeta_estado=None, ahora=None, rehacer_desde=None):
     estados = json.load(open(ruta, encoding="utf-8")) if os.path.exists(ruta) else {}
     if rehacer_desde:
         estados = {}
-    univ, estrategias, m = preparar(True, mercado)
-    from bolsa import externos
-    externos.actualizar(carpeta_estado, estados, estrategias, m, univ)
+    en_cartera = {t for e in estados.values() for t in e["posiciones"]} | \
+                 {o["ticker"] for e in estados.values() for o in e["pendientes"]}
+    univ, estrategias, m = preparar(True, mercado, extra=en_cartera)
     fechas = m.fechas
     ahora = ahora or dt.datetime.now(dt.timezone.utc)
     # solo días con EE. UU. cerrado: fuera las fechas posteriores a hoy (UTC), que existen porque Australia y Japón
@@ -60,6 +61,9 @@ def diario(mercado=None, carpeta_estado=None, ahora=None, rehacer_desde=None):
     while len(fechas) and (fechas[-1].date() > ahora.date() or
                            (fechas[-1].date() == ahora.date() and ahora.hour < 22)):
         fechas = fechas[:-1]
+    # con el último día completo: en la barra de mañana solo hay Asia y las candidatas saldrían todas asiáticas
+    from bolsa import externos
+    externos.actualizar(carpeta_estado, estados, estrategias, m, univ, d=fechas[-1])
     for e in estrategias:
         est = estados.get(e.nombre) or nuevo_estado(e.nombre)
         if rehacer_desde:
@@ -68,22 +72,24 @@ def diario(mercado=None, carpeta_estado=None, ahora=None, rehacer_desde=None):
             nuevas = fechas[-1:]  # el primer día solo se decide; se compra en la apertura siguiente
         else:
             nuevas = fechas[fechas > pd.Timestamp(est["ultima_fecha"])]
-        primera = str(nuevas[0].date()) if len(nuevas) else None
+        ajustar_splits(est, m)
         for d in nuevas:
-            procesar_dia(est, e, d, m, splits_antes_de=primera)
+            procesar_dia(est, e, d, m)
+        ajustar_splits(est, m, solo_marcar=True)
         estados[e.nombre] = est
         if len(nuevas):
             print(f"{e.nombre}: {len(nuevas)} día(s) procesados hasta {est['ultima_fecha']}")
     _guardar(estados, ruta)
     desc = {e.nombre: e.descripcion for e in estrategias}
     extra = analisis.html_stops(analisis.analizar_stops(estados, m))
-    extra = externos.html_senales(carpeta_estado, estados, univ.get("sector_amplio", {}), univ["nombres"]) + extra
+    extra = control.html_avisos(control.revisar(estados, m, fechas, carpeta_estado)) + \
+        externos.html_senales(carpeta_estado, estados, univ.get("sector_amplio", {}), univ["nombres"]) + extra
     if config.KRONOS["activo"]:
         from bolsa import kronos_ia
         kronos_ia.comprobar(m)
         ruta_k = os.path.join(carpeta_estado, "kronos_previsiones.csv")
         try:
-            kronos_ia.registrar(m, estados, ruta_k)
+            kronos_ia.registrar(m, estados, ruta_k, hasta=fechas[-1])
             seguimiento = kronos_ia.html_seguimiento(kronos_ia.evaluar(m, ruta_k))
         except Exception as e:
             print(f"  aviso: fallo en el seguimiento de Kronos: {e}")

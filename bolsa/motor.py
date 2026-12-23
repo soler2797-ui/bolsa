@@ -11,6 +11,7 @@ Orden de cada día d:
 import math
 
 import numpy as np
+import pandas as pd
 
 import config
 
@@ -35,7 +36,7 @@ def valor_cartera(est, d, m):
     for t, p in est["posiciones"].items():
         px = m.close_ffill.at[d, t] if t in m.close_ffill.columns else np.nan
         if np.isnan(px):
-            px = p["precio_entrada"]
+            px = p.get("ultimo", p["precio_entrada"])  # sin datos hoy: último precio conocido
         v += p["acciones"] * px
     return v
 
@@ -115,6 +116,34 @@ def actualizar_stop(pos, precio, distancia_fase2=None):
         pos["stop"] = max(pos["stop"], pos["maximo"] * (1 - d2))
 
 
+def ajustar_splits(est, m, solo_marcar=False):
+    """Ajusta lo guardado en ejecuciones anteriores a los splits que han aparecido desde entonces.
+
+    Yahoo reescribe todo el histórico en cuanto conoce el split, así que hay que ajustar antes de procesar ningún día,
+    con todos los splits de la descarga (también los de la barra de mañana, que Asia ya tiene cuando corre la diaria).
+    split_hasta guarda la última barra de esa acción vista, para no aplicar dos veces el mismo split.
+    solo_marcar: al terminar de procesar; las posiciones nuevas ya se compraron a precios ajustados."""
+    fichas = list(est["posiciones"].items()) + list(est["extra"].get("semaforo", {}).items())
+    for t, p in fichas:
+        if t not in m.close.columns:
+            continue
+        ult = m.close[t].last_valid_index()
+        if ult is None:
+            continue
+        desde = p.get("split_hasta") or est["ultima_fecha"]
+        if desde and not solo_marcar:
+            s = m.split[t]
+            s = s[(s.index > pd.Timestamp(desde)) & (s.index <= ult) & (s > 0) & (s != 1)]
+            r = float(s.prod()) if len(s) else 1.0
+            if r != 1:
+                if "acciones" in p:
+                    p["acciones"] *= r
+                for k in ("precio_entrada", "stop", "maximo", "ultimo", "precio_stop", "precio_compra"):
+                    if p.get(k) is not None:
+                        p[k] /= r
+        p["split_hasta"] = max(str(ult.date()), p.get("split_hasta") or "")
+
+
 def procesar_dia(est, estrategia, d, m, splits_antes_de=None):
     """splits_antes_de: Yahoo da el histórico ya ajustado por splits, así que solo hay que ajustar
     las posiciones guardadas en ejecuciones anteriores (abiertas antes de esa fecha). En backtest, None."""
@@ -161,7 +190,7 @@ def procesar_dia(est, estrategia, d, m, splits_antes_de=None):
     # 4. stops
     if estrategia.usa_stop:
         for t, p in list(pos.items()):
-            if "stop" not in p:
+            if "stop" not in p or t not in m.close.columns:
                 continue
             lo, op = m.low.at[d, t], m.open.at[d, t]
             if np.isnan(lo):
@@ -172,7 +201,7 @@ def procesar_dia(est, estrategia, d, m, splits_antes_de=None):
         # 5a. el stop sube con el cierre (las variantes con Kronos eligen la distancia en fase 2)
         distancias = estrategia.distancias_fase2(est, d, m) if hasattr(estrategia, "distancias_fase2") else {}
         for t, p in pos.items():
-            if "stop" in p:
+            if "stop" in p and t in m.close.columns:
                 c = m.close.at[d, t]
                 if not np.isnan(c):
                     actualizar_stop(p, c, distancias.get(t))
@@ -182,6 +211,10 @@ def procesar_dia(est, estrategia, d, m, splits_antes_de=None):
     est["pendientes"].extend(nuevas)
 
     # 6. valor
+    for t, p in pos.items():
+        px = m.close.at[d, t] if t in m.close.columns else np.nan
+        if not np.isnan(px):
+            p["ultimo"] = float(px)
     est["historial"].append([str(d.date()), round(valor_cartera(est, d, m), 2)])
     est["ultima_fecha"] = str(d.date())
 

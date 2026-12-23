@@ -121,8 +121,9 @@ def distancia_fase2(prevision):
 COLUMNAS = ["fecha", "ticker", "precio", "prevision_pct", "horizonte"]
 
 
-def registrar(m, estados, ruta):
-    """Guarda la previsión de hoy para las acciones que tiene alguna estrategia (más SPY como referencia)."""
+def registrar(m, estados, ruta, hasta=None):
+    """Guarda la previsión de hoy para las acciones que tiene alguna estrategia (más SPY como referencia).
+    hasta: último día completo; las barras posteriores (Asia, a medio día) no se usan."""
     if _cargar() is None:
         return
     cfg = config.KRONOS
@@ -138,7 +139,7 @@ def registrar(m, estados, ruta):
     hechas = set(zip(previas["fecha"].astype(str), previas["ticker"]))
     por_fecha = {}
     for t in tickers:
-        d = m.close[t].dropna().index[-1]
+        d = m.close[t].loc[:hasta].dropna().index[-1]
         if (str(d.date()), t) not in hechas:
             por_fecha.setdefault(d, []).append(t)
     filas = []

@@ -1,0 +1,88 @@
+"""Casos de datos raros de Yahoo que han fallado (o podían fallar) en la simulación diaria.
+Uso: python pruebas/test_datos_raros.py"""
+import os
+import sys
+
+import numpy as np
+import pandas as pd
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from bolsa.datos import Mercado  # noqa: E402
+from bolsa.motor import ajustar_splits, nuevo_estado, procesar_dia  # noqa: E402
+
+
+class E:
+    usa_stop = True
+
+    def al_cierre(self, est, d, m):
+        if str(d.date()) == "2026-12-14" and not est["operaciones"]:
+            return [dict(accion="comprar", ticker="A.MC", importe=1000)]
+
+
+def mercado(px, split=None, t="A.MC"):
+    f = pd.bdate_range("2026-12-14", periods=len(px))
+    c = pd.DataFrame({t: px}, index=f, dtype=float)
+    s = c * 0
+    s = s.fillna(0)
+    if split:
+        s.iloc[split[0], 0] = split[1]
+    return Mercado(dict(open=c.copy(), high=c.copy(), low=c.copy(), close=c.copy(), volume=c * 0 + 1, div=s * 0, split=s),
+                   pd.DataFrame())
+
+
+def noche(est, m, hasta):
+    """Una ejecución de la diaria: procesa los días nuevos hasta `hasta` (índice)."""
+    ajustar_splits(est, m)
+    fs = m.fechas[:hasta + 1]
+    for d in fs[fs > pd.Timestamp(est["ultima_fecha"] or "2000-01-01")]:
+        procesar_dia(est, E(), d, m)
+    ajustar_splits(est, m, solo_marcar=True)
+
+
+def ventas(est):
+    return [o for o in est["operaciones"] if o["tipo"] == "venta"]
+
+
+def comprado():
+    est = nuevo_estado("x")
+    noche(est, mercado([90, 90, 90]), 2)
+    assert "A.MC" in est["posiciones"]
+    return est
+
+
+# split 3:1 el día 4: la noche del día 3 Yahoo ya da la barra del 4 y todo el histórico ajustado
+est = comprado()
+m = mercado([30] * 5, (4, 3))
+noche(est, m, 3)
+noche(est, m, 4)
+noche(est, mercado([30] * 6, (4, 3)), 5)
+assert not ventas(est) and {h[1] for h in est["historial"][1:]} == {9998.0}, est["historial"]
+assert est["posiciones"]["A.MC"]["acciones"] == 33
+# dos días en una ejecución, split en el segundo
+est = comprado()
+noche(est, mercado([30] * 5, (4, 3)), 4)
+assert not ventas(est) and est["historial"][-1][1] == 9998.0
+# comprada la misma noche en que ya se ve el split de mañana: precio ya ajustado, no se toca
+est = nuevo_estado("x")
+m = mercado([30] * 4, (3, 3))
+noche(est, m, 2)
+noche(est, m, 3)
+assert est["posiciones"]["A.MC"]["acciones"] == 33 and est["historial"][-1][1] == 9998.0
+# precio 0
+est = comprado()
+noche(est, mercado([90, 90, 90, 0, 90]), 4)
+assert not ventas(est) and est["historial"][-1][1] == 9998.0 and est["historial"][-2][1] == 9998.0
+# descarga vacía de una acción en cartera: vale el último precio conocido
+est = nuevo_estado("x")
+noche(est, mercado([90, 90, 100]), 2)
+noche(est, mercado([np.nan] * 4), 3)
+assert est["historial"][-1][1] == est["historial"][-2][1]
+# acción que ya no viene en la descarga
+est = comprado()
+noche(est, mercado([90] * 4, t="B.MC"), 3)
+assert "A.MC" in est["posiciones"] and est["historial"][-1][1] == 9998.0
+# un stop de verdad sigue saltando
+est = comprado()
+noche(est, mercado([90, 90, 90, 60]), 3)
+assert len(ventas(est)) == 1 and ventas(est)[0]["precio"] == 60
+print("Todo bien")

@@ -145,6 +145,9 @@ class Mercado:
         self.fechas = fechas
         conv = pd.DataFrame(1.0, index=fechas, columns=close.columns)
         fx = fx.reindex(fechas).ffill().bfill() if fx is not None and len(fx.columns) else None
+        # Yahoo da a veces precio 0 (el 21-12-2026, a tres valores .IL): un precio que no es positivo es un dato que falta
+        for k in ("open", "high", "low", "close"):
+            crudo[k] = crudo[k].where(crudo[k] > 0)
         # Yahoo da a veces barras de Londres en libras en vez de peniques (100 veces menos), sobre todo la última:
         # se corrigen las barras que difieren unas 100 veces de la mediana de los 10 cierres anteriores
         for t in close.columns:
