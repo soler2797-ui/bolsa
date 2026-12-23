@@ -1,0 +1,155 @@
+yfinance 1.9.0
+0AAR.IL                             Open    Low  Close
+Date                                          
+2026-12-10 00:00:00+00:00  14.80  14.80  13.04
+2026-12-11 00:00:00+00:00  14.66  14.66  13.04
+2026-12-14 00:00:00+00:00  14.81  14.81  13.04
+2026-12-15 00:00:00+00:00  13.04  13.04  13.04
+2026-12-16 00:00:00+00:00  14.82  14.82  13.04
+2026-12-17 00:00:00+00:00  14.74  14.74  13.04
+2026-12-18 00:00:00+00:00  14.82  14.82  13.04
+2026-12-21 00:00:00+00:00  14.84  14.84  13.04
+2026-12-22 00:00:00+00:00  14.74  14.74  13.04
+0ABF.IL                                 Open        Low      Close
+Date                                                      
+2026-12-10 00:00:00+00:00  37.974998  37.250000  37.250000
+2026-12-11 00:00:00+00:00  37.000000  36.200001  36.650002
+2026-12-14 00:00:00+00:00  36.750000  36.750000  37.299999
+2026-12-15 00:00:00+00:00  37.200001  36.900002  36.900002
+2026-12-16 00:00:00+00:00  36.549999  36.349998  36.450001
+2026-12-17 00:00:00+00:00  36.849998  36.349998  36.400002
+2026-12-18 00:00:00+00:00  36.349998  36.349998  37.000000
+2026-12-21 00:00:00+00:00  36.875000  36.875000  37.349998
+2026-12-22 00:00:00+00:00  37.650002  37.224998  37.299999
+2026-12-23 00:00:00+00:00  36.650002  36.500000  36.599998
+0SKN.IL                                 Open        Low      Close
+Date                                                      
+2026-12-10 00:00:00+00:00  65.500000  65.500000  65.500000
+2026-12-11 00:00:00+00:00  63.700001  63.500000  63.900002
+2026-12-14 00:00:00+00:00  64.099998  63.299999  63.400002
+2026-12-15 00:00:00+00:00  63.500000  63.500000  64.900002
+2026-12-16 00:00:00+00:00  64.849998  64.400002  64.750000
+2026-12-17 00:00:00+00:00  63.950001  63.200001  63.599998
+2026-12-18 00:00:00+00:00  64.099998  63.599998  64.099998
+2026-12-21 00:00:00+00:00  63.299999  62.700001  62.900002
+2026-12-22 00:00:00+00:00  63.799999  63.599998  63.700001
+último cambio de recomendación NVDA 2026-11-12 18:17:25 941
+último cambio de recomendación AAPL 2026-11-11 13:02:36 970
+último cambio de recomendación JPM 2026-11-02 21:58:18 452
+último cambio de recomendación TSLA 2026-11-05 21:25:25 968
+Lista de acciones pequeñas actualizada: 452 valores
+Descargando 2383 valores desde 2014-12-23...
+  ronda 1: 2383 pedidos
+  1 valores sin datos; se vuelven a pedir (ronda 2)
+  ronda 2: 1 pedidos
+  1 valores sin datos; se vuelven a pedir (ronda 3)
+  ronda 3: 1 pedidos
+  ronda 1: 14 pedidos
+  Sin datos (1): ROG.SW
+Candidatas y posiciones por mercado: {'US': 43, 'KS': 24, 'MI': 14, 'T': 13, 'DE': 8, 'TO': 8, 'PA': 7, 'MC': 7, 'HK': 5, 'L': 5, 'AX': 3, 'OL': 3, 'WA': 2, 'V': 2, 'AT': 2, 'CO': 2, 'BR': 2, 'TW': 1, 'AS': 1, 'VI': 1, 'NS': 1, 'XC': 1, 'HE': 1, 'SW': 1}
+Información externa de 157 acciones...
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 7541.55it/s]
+006110.KS: No earnings dates found, symbol may be delisted
+007340.KS: No earnings dates found, symbol may be delisted
+4DX.AX: No earnings dates found, symbol may be delisted
+ADV.MI: No earnings dates found, symbol may be delisted
+CY4.MI: No earnings dates found, symbol may be delisted
+ESPE.MI: No earnings dates found, symbol may be delisted
+FAE.MI: No earnings dates found, symbol may be delisted
+GF.MI: No earnings dates found, symbol may be delisted
+LDB.MI: No earnings dates found, symbol may be delisted
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: CVO.TO"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: RBY.TO"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: YUBCF"}}}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  noticias nuevas: 86
+  posts de Trump nuevos: 28
+  información externa en 333 s
+pares_largo_corto: 1 día(s) procesados hasta 2026-12-22
+pares_solo_largo: 1 día(s) procesados hasta 2026-12-22
+pequenas_azar: 1 día(s) procesados hasta 2026-12-22
+momentum_pequenas: 1 día(s) procesados hasta 2026-12-22
+maximo_52s: 1 día(s) procesados hasta 2026-12-22
+puntuacion_fija: 1 día(s) procesados hasta 2026-12-22
+puntuacion_tamano: 1 día(s) procesados hasta 2026-12-22
+kronos_prevision: 1 día(s) procesados hasta 2026-12-22
+momentum: 1 día(s) procesados hasta 2026-12-22
+momentum_semaforo: 1 día(s) procesados hasta 2026-12-22
+momentum_reserva: 1 día(s) procesados hasta 2026-12-22
+tendencia_200: 1 día(s) procesados hasta 2026-12-22
+rebote: 1 día(s) procesados hasta 2026-12-22
+baja_volatilidad: 1 día(s) procesados hasta 2026-12-22
+azar_grandes: 1 día(s) procesados hasta 2026-12-22
+momentum_amplio: 1 día(s) procesados hasta 2026-12-22
+momentum_semaforo_amplio: 1 día(s) procesados hasta 2026-12-22
+momentum_reserva_amplio: 1 día(s) procesados hasta 2026-12-22
+puntuacion_fija_amplio: 1 día(s) procesados hasta 2026-12-22
+momentum_externa_amplio: 1 día(s) procesados hasta 2026-12-22
+puntuacion_externa_amplio: 1 día(s) procesados hasta 2026-12-22
+puntuacion_sorpresa_amplio: 1 día(s) procesados hasta 2026-12-22
+puntuacion_sorpresa_25_15_amplio: 1 día(s) procesados hasta 2026-12-22
+puntuacion_sorpresa_25_10_amplio: 1 día(s) procesados hasta 2026-12-22
+momentum_analistas_amplio: 1 día(s) procesados hasta 2026-12-22
+azar_amplio: 1 día(s) procesados hasta 2026-12-22
+ref_mundo: 1 día(s) procesados hasta 2026-12-22
+ref_sp500: 1 día(s) procesados hasta 2026-12-22
+ref_mundo_sin_eeuu: 1 día(s) procesados hasta 2026-12-22
+ref_europa: 1 día(s) procesados hasta 2026-12-22
+ref_bono_eeuu: 1 día(s) procesados hasta 2026-12-22
+ref_bono_china: 1 día(s) procesados hasta 2026-12-22
+pequenas_azar_kronos: 1 día(s) procesados hasta 2026-12-22
+momentum_pequenas_kronos: 1 día(s) procesados hasta 2026-12-22
+Kronos cargado: NeoQuasar/Kronos-small
+maximo_52s_kronos: 1 día(s) procesados hasta 2026-12-22
+momentum_kronos: 1 día(s) procesados hasta 2026-12-22
+tendencia_200_kronos: 1 día(s) procesados hasta 2026-12-22
+rebote_kronos: 1 día(s) procesados hasta 2026-12-22
+baja_volatilidad_kronos: 1 día(s) procesados hasta 2026-12-22
+azar_grandes_kronos: 1 día(s) procesados hasta 2026-12-22
+  AVISO: cambios_analistas.csv: sin datos nuevos desde 2026-11-12; las estrategias que lo usan corren sin ese filtro
+Kronos: 33 previsiones guardadas
+Diaria: 735 s
+pares_largo_corto: 2026-12-22 47914.45 publicado 47939.81 dif -25.36; mismas operaciones: True; mismas posiciones: True
+pares_solo_largo: 2026-12-22 49457.92 publicado 49420.08 dif +37.84; mismas operaciones: True; mismas posiciones: True
+pequenas_azar: 2026-12-22 6564.44 publicado 6619.91 dif -55.47; mismas operaciones: True; mismas posiciones: True
+momentum_pequenas: 2026-12-22 8572.81 publicado 8621.07 dif -48.26; mismas operaciones: False; mismas posiciones: False
+maximo_52s: 2026-12-22 10924.76 publicado 10782.53 dif +142.23; mismas operaciones: True; mismas posiciones: True
+puntuacion_fija: 2026-12-22 9219.71 publicado 9199.90 dif +19.81; mismas operaciones: True; mismas posiciones: True
+puntuacion_tamano: 2026-12-22 8806.93 publicado 8836.45 dif -29.52; mismas operaciones: True; mismas posiciones: True
+kronos_prevision: 2026-12-22 9382.30 publicado 9394.05 dif -11.75; mismas operaciones: True; mismas posiciones: True
+momentum: 2026-12-22 9109.73 publicado 9095.92 dif +13.81; mismas operaciones: True; mismas posiciones: True
+momentum_semaforo: 2026-12-22 9109.73 publicado 9095.92 dif +13.81; mismas operaciones: True; mismas posiciones: True
+momentum_reserva: 2026-12-22 9140.94 publicado 9137.06 dif +3.88; mismas operaciones: True; mismas posiciones: True
+tendencia_200: 2026-12-22 9405.84 publicado 9374.60 dif +31.24; mismas operaciones: True; mismas posiciones: True
+rebote: 2026-12-22 9912.35 publicado 9875.97 dif +36.38; mismas operaciones: True; mismas posiciones: True
+baja_volatilidad: 2026-12-22 9932.61 publicado 9881.28 dif +51.33; mismas operaciones: True; mismas posiciones: True
+azar_grandes: 2026-12-22 9427.91 publicado 9388.49 dif +39.42; mismas operaciones: True; mismas posiciones: True
+momentum_amplio: 2026-12-22 9667.43 publicado 9667.43 dif +0.00; mismas operaciones: True; mismas posiciones: True
+momentum_semaforo_amplio: 2026-12-22 9667.43 publicado 9667.43 dif +0.00; mismas operaciones: True; mismas posiciones: True
+momentum_reserva_amplio: 2026-12-22 9221.45 publicado 9299.05 dif -77.60; mismas operaciones: True; mismas posiciones: True
+puntuacion_fija_amplio: 2026-12-22 9219.65 publicado 9297.25 dif -77.60; mismas operaciones: True; mismas posiciones: True
+momentum_externa_amplio: 2026-12-22 9719.82 publicado 9719.82 dif +0.00; mismas operaciones: True; mismas posiciones: True
+puntuacion_externa_amplio: 2026-12-22 9470.49 publicado 9548.09 dif -77.60; mismas operaciones: True; mismas posiciones: True
+puntuacion_sorpresa_amplio: 2026-12-22 9450.62 publicado 9528.22 dif -77.60; mismas operaciones: True; mismas posiciones: True
+puntuacion_sorpresa_25_15_amplio: 2026-12-22 9703.01 publicado 9703.01 dif +0.00; mismas operaciones: True; mismas posiciones: True
+puntuacion_sorpresa_25_10_amplio: 2026-12-22 9743.62 publicado 9743.62 dif +0.00; mismas operaciones: True; mismas posiciones: True
+momentum_analistas_amplio: 2026-12-22 9332.77 publicado 9332.77 dif +0.00; mismas operaciones: True; mismas posiciones: True
+azar_amplio: 2026-12-22 9932.73 publicado 9913.86 dif +18.87; mismas operaciones: True; mismas posiciones: True
+ref_mundo: 2026-12-22 9940.68 publicado 9749.43 dif +191.25; mismas operaciones: True; mismas posiciones: True
+ref_sp500: 2026-12-22 9948.89 publicado 9948.89 dif +0.00; mismas operaciones: True; mismas posiciones: True
+ref_mundo_sin_eeuu: 2026-12-22 9791.11 publicado 9791.11 dif +0.00; mismas operaciones: True; mismas posiciones: True
+ref_europa: 2026-12-22 9849.78 publicado 9632.28 dif +217.50; mismas operaciones: True; mismas posiciones: True
+ref_bono_eeuu: 2026-12-22 10443.52 publicado 10443.52 dif +0.00; mismas operaciones: True; mismas posiciones: True
+ref_bono_china: 2026-12-22 10252.14 publicado 10252.14 dif +0.00; mismas operaciones: True; mismas posiciones: True
+pequenas_azar_kronos: 2026-12-22 6564.44 publicado 6619.91 dif -55.47; mismas operaciones: True; mismas posiciones: True
+momentum_pequenas_kronos: 2026-12-22 8600.35 publicado 8647.51 dif -47.16; mismas operaciones: False; mismas posiciones: False
+maximo_52s_kronos: 2026-12-22 10924.76 publicado 10782.53 dif +142.23; mismas operaciones: True; mismas posiciones: True
+momentum_kronos: 2026-12-22 9109.73 publicado 9095.92 dif +13.81; mismas operaciones: True; mismas posiciones: True
+tendencia_200_kronos: 2026-12-22 9405.84 publicado 9374.60 dif +31.24; mismas operaciones: True; mismas posiciones: True
+rebote_kronos: 2026-12-22 9912.35 publicado 9875.97 dif +36.38; mismas operaciones: True; mismas posiciones: True
+baja_volatilidad_kronos: 2026-12-22 9932.61 publicado 9881.28 dif +51.33; mismas operaciones: True; mismas posiciones: True
+azar_grandes_kronos: 2026-12-22 9427.91 publicado 9388.49 dif +39.42; mismas operaciones: True; mismas posiciones: True
+ M universos/pequenas.csv
+ M universos/pequenas_fecha.txt
+?? universos/pequenas_anteriores.csv
+
