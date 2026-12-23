@@ -1,16 +1,16 @@
-name: Prueba de correcciones
+name: Rehacer desde el 14-12
 
 on:
   push:
     branches: [correcciones-23-12]
-    paths: [experimentos/prueba_correcciones.py, .github/workflows/prueba_correcciones.yml]
+    paths: [experimentos/rehacer_desde_14_12.py, .github/workflows/rehacer_desde_14_12.yml]
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: prueba-correcciones
+  group: rehacer-14-12
   cancel-in-progress: false
 
 jobs:
@@ -40,14 +40,15 @@ jobs:
           key: kronos-small-finbert-v1
       - name: Ejecutar la prueba
         run: |
-          mkdir -p docs/experimentos/prueba_correcciones
-          python experimentos/prueba_correcciones.py docs/experimentos/prueba_correcciones 2>&1 | grep -v "possibly delisted\|YFPrice\|Failed download" | tee docs/experimentos/prueba_correcciones/log.txt
+          mkdir -p docs/experimentos/rehacer_desde_14_12
+          set -o pipefail
+          python experimentos/rehacer_desde_14_12.py docs/experimentos/rehacer_desde_14_12 2>&1 | grep -v "possibly delisted\|YFPrice\|Failed download" | tee docs/experimentos/rehacer_desde_14_12/log.txt
       - name: Guardar resultados en el repositorio
         if: always()
         run: |
           git config user.name "simulador-bot"
           git config user.email "simulador-bot@users.noreply.github.com"
-          git add docs/experimentos/prueba_correcciones
-          git diff --cached --quiet || git commit -m "Experimento prueba_correcciones"
+          git add docs/experimentos/rehacer_desde_14_12
+          git diff --cached --quiet || git commit -m "Experimento rehacer_desde_14_12"
           git pull --rebase --autostash
           git push

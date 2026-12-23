@@ -495,7 +495,7 @@
  },
  "pequenas_azar": {
   "nombre": "pequenas_azar",
-  "efectivo": 32.21746219875672,
+  "efectivo": 26.21746219875672,
   "capital_inicial": 10000.0,
   "posiciones": {
    "CVO.TO": {
@@ -567,39 +567,6 @@
     "maximo": 49.46367322848531,
     "stop": 39.57093858278825,
     "fase": 1
-   },
-   "0AAR.IL": {
-    "acciones": 72,
-    "precio_entrada": 13.880000114440918,
-    "fecha_entrada": "2026-11-13",
-    "comision_entrada": 2.0,
-    "dividendos": 0.0,
-    "maximo": 13.880000114440918,
-    "stop": 11.104000091552734,
-    "fase": 1,
-    "ultimo": 13.04
-   },
-   "0ABF.IL": {
-    "acciones": 24,
-    "precio_entrada": 41.25,
-    "fecha_entrada": "2026-11-13",
-    "comision_entrada": 2.0,
-    "dividendos": 0.0,
-    "maximo": 41.29999923706055,
-    "stop": 33.039999389648436,
-    "fase": 1,
-    "ultimo": 37.35
-   },
-   "0SKN.IL": {
-    "acciones": 12,
-    "precio_entrada": 74.73825224427365,
-    "fecha_entrada": "2026-11-24",
-    "comision_entrada": 2.0,
-    "dividendos": 0.0,
-    "maximo": 74.73825224427365,
-    "stop": 59.79060179541892,
-    "fase": 1,
-    "ultimo": 67.54831
    }
   },
   "pendientes": [],
@@ -607,7 +574,10 @@
   "vendidas": {
    "EPRX.TO": "2026-11-18",
    "AGMR.TO": "2026-11-20",
-   "CVX.PA": "2026-12-03"
+   "CVX.PA": "2026-12-03",
+   "0AAR.IL": "2026-12-21",
+   "0ABF.IL": "2026-12-21",
+   "0SKN.IL": "2026-12-21"
   },
   "historial": [
    [
@@ -720,11 +690,11 @@
    ],
    [
     "2026-12-21",
-    9295.18
+    6643.32
    ],
    [
     "2026-12-22",
-    9271.77
+    6619.91
    ]
   ],
   "operaciones": [
@@ -880,6 +850,42 @@
     "precio": 45.4769,
     "comision": 2.0,
     "motivo": "pequeña al azar"
+   },
+   {
+    "fecha": "2026-12-21",
+    "tipo": "venta",
+    "ticker": "0AAR.IL",
+    "acciones": 72,
+    "precio": 0.0,
+    "comision": 2.0,
+    "motivo": "stop fase 1",
+    "resultado": -1003.36,
+    "rentabilidad_pct": -100.0,
+    "fecha_entrada": "2026-11-13"
+   },
+   {
+    "fecha": "2026-12-21",
+    "tipo": "venta",
+    "ticker": "0ABF.IL",
+    "acciones": 24,
+    "precio": 0.0,
+    "comision": 2.0,
+    "motivo": "stop fase 1",
+    "resultado": -994.0,
+    "rentabilidad_pct": -100.0,
+    "fecha_entrada": "2026-11-13"
+   },
+   {
+    "fecha": "2026-12-21",
+    "tipo": "venta",
+    "ticker": "0SKN.IL",
+    "acciones": 12,
+    "precio": 0.0,
+    "comision": 2.0,
+    "motivo": "stop fase 1",
+    "resultado": -900.86,
+    "rentabilidad_pct": -100.0,
+    "fecha_entrada": "2026-11-24"
    }
   ],
   "ultima_fecha": "2026-12-22"
@@ -11775,7 +11781,7 @@
  },
  "pequenas_azar_kronos": {
   "nombre": "pequenas_azar_kronos",
-  "efectivo": 32.21746219875672,
+  "efectivo": 26.21746219875672,
   "capital_inicial": 10000.0,
   "posiciones": {
    "CVO.TO": {
@@ -11847,39 +11853,6 @@
     "maximo": 49.46367322848531,
     "stop": 39.57093858278825,
     "fase": 1
-   },
-   "0AAR.IL": {
-    "acciones": 72,
-    "precio_entrada": 13.880000114440918,
-    "fecha_entrada": "2026-11-13",
-    "comision_entrada": 2.0,
-    "dividendos": 0.0,
-    "maximo": 13.880000114440918,
-    "stop": 11.104000091552734,
-    "fase": 1,
-    "ultimo": 13.04
-   },
-   "0ABF.IL": {
-    "acciones": 24,
-    "precio_entrada": 41.25,
-    "fecha_entrada": "2026-11-13",
-    "comision_entrada": 2.0,
-    "dividendos": 0.0,
-    "maximo": 41.29999923706055,
-    "stop": 33.039999389648436,
-    "fase": 1,
-    "ultimo": 37.35
-   },
-   "0SKN.IL": {
-    "acciones": 12,
-    "precio_entrada": 74.73825224427365,
-    "fecha_entrada": "2026-11-24",
-    "comision_entrada": 2.0,
-    "dividendos": 0.0,
-    "maximo": 74.73825224427365,
-    "stop": 59.79060179541892,
-    "fase": 1,
-    "ultimo": 67.54831
    }
   },
   "pendientes": [],
@@ -11887,7 +11860,10 @@
   "vendidas": {
    "EPRX.TO": "2026-11-18",
    "AGMR.TO": "2026-11-20",
-   "CVX.PA": "2026-12-03"
+   "CVX.PA": "2026-12-03",
+   "0AAR.IL": "2026-12-21",
+   "0ABF.IL": "2026-12-21",
+   "0SKN.IL": "2026-12-21"
   },
   "historial": [
    [
@@ -12000,11 +11976,11 @@
    ],
    [
     "2026-12-21",
-    9295.18
+    6643.32
    ],
    [
     "2026-12-22",
-    9271.77
+    6619.91
    ]
   ],
   "operaciones": [
@@ -12160,6 +12136,42 @@
     "precio": 45.4769,
     "comision": 2.0,
     "motivo": "pequeña al azar"
+   },
+   {
+    "fecha": "2026-12-21",
+    "tipo": "venta",
+    "ticker": "0AAR.IL",
+    "acciones": 72,
+    "precio": 0.0,
+    "comision": 2.0,
+    "motivo": "stop fase 1",
+    "resultado": -1003.36,
+    "rentabilidad_pct": -100.0,
+    "fecha_entrada": "2026-11-13"
+   },
+   {
+    "fecha": "2026-12-21",
+    "tipo": "venta",
+    "ticker": "0ABF.IL",
+    "acciones": 24,
+    "precio": 0.0,
+    "comision": 2.0,
+    "motivo": "stop fase 1",
+    "resultado": -994.0,
+    "rentabilidad_pct": -100.0,
+    "fecha_entrada": "2026-11-13"
+   },
+   {
+    "fecha": "2026-12-21",
+    "tipo": "venta",
+    "ticker": "0SKN.IL",
+    "acciones": 12,
+    "precio": 0.0,
+    "comision": 2.0,
+    "motivo": "stop fase 1",
+    "resultado": -900.86,
+    "rentabilidad_pct": -100.0,
+    "fecha_entrada": "2026-11-24"
    }
   ],
   "ultima_fecha": "2026-12-22"

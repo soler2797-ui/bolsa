@@ -85,4 +85,23 @@ assert "A.MC" in est["posiciones"] and est["historial"][-1][1] == 9998.0
 est = comprado()
 noche(est, mercado([90, 90, 90, 60]), 3)
 assert len(ventas(est)) == 1 and ventas(est)[0]["precio"] == 60
+
+
+# días incompletos: Yahoo sin Europa o sin América en el último día; festivos; días ya completos
+def cobertura(vacios, n=12):
+    from bolsa.control import quitar_incompletos
+    f = pd.bdate_range("2026-12-14", periods=n)
+    ts = [f"E{i}.PA" for i in range(6)] + [f"U{i}" for i in range(6)] + [f"J{i}.T" for i in range(6)]
+    c = pd.DataFrame(10.0, index=f, columns=ts)
+    for i, letra in vacios:
+        c.loc[f[i], [t for t in ts if t[0] == letra]] = np.nan
+    m = type("M", (), dict(close=c, fechas=f))
+    return len(quitar_incompletos(m, f)[0])
+
+
+assert cobertura([]) == 12
+assert cobertura([(11, "E")]) == 11 and cobertura([(11, "U")]) == 11      # falta una región el último día
+assert cobertura([(9, "E")]) == 12                                         # festivo pasado
+assert cobertura([(10, "E"), (11, "E")]) == 10                             # festivo y último día sin datos
+assert cobertura([(11, "J")]) == 12                                        # Asia cerrada: no bloquea
 print("Todo bien")

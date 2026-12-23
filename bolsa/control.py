@@ -11,9 +11,44 @@ SESIONES_SIN_PRECIO = 5
 PARADO = {"noticias.csv": 4, "trump.csv": 4, "cambios_analistas.csv": 7}
 
 
-def revisar(estados, m, fechas, carpeta_estado):
-    """Lista de avisos del último día procesado."""
+AMERICA = {"US", "TO", "V", "NE", "CN"}
+ASIA = {"T", "KS", "KQ", "HK", "AX", "NS", "BO", "TW", "SS", "SZ"}
+
+
+def region(t):
+    s = t.rsplit(".", 1)[1] if "." in t else "US"
+    return "América" if s in AMERICA else "Asia" if s in ASIA else "Europa"
+
+
+def quitar_incompletos(m, fechas, max_dias=5):
+    """Quita del final los días en los que a Yahoo todavía le faltan los precios de Europa o de América.
+
+    Pasada la medianoche UTC, Yahoo da vacía muchas veces la barra del día que acaba de cerrar y la rellena horas
+    después. Si se procesa así, ese día no se miran los stops de esa región ni se ejecutan sus compras, y ya no se
+    vuelve a mirar. Un día está pendiente si en una región hay menos de la mitad de precios de lo normal y no hay
+    ningún día posterior con precios de esa región (si lo hay, fue festivo). Pasados max_dias se procesa igual.
+    Devuelve (fechas, avisos)."""
+    c = m.close.loc[m.close.index.isin(fechas[-15:])]
+    n = {}
+    for r in ("Europa", "América"):
+        cols = [t for t in c.columns if region(t) == r]
+        if len(cols) >= 5:
+            x = c[cols].notna().sum(axis=1)
+            n[r] = x >= 0.5 * x.median()
     avisos = []
+    while len(fechas):
+        d = fechas[-1]
+        faltan = [r for r, ok in n.items() if d in ok.index and not ok.loc[d:].any()]
+        if not faltan or (m.fechas[-1] - d).days > max_dias:
+            break
+        avisos.append(f"{d.date()}: Yahoo aún no da los precios de {' ni de '.join(faltan)}; se procesará en la próxima ejecución")
+        fechas = fechas[:-1]
+    return fechas, avisos
+
+
+def revisar(estados, m, fechas, carpeta_estado, previos=()):
+    """Lista de avisos del último día procesado."""
+    avisos = list(previos)
     if not len(fechas):
         return ["No hay ningún día completo en los precios descargados"]
     ultimo = str(fechas[-1].date())
