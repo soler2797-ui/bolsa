@@ -1,0 +1,73 @@
+Lista de acciones pequeñas actualizada: 387 valores
+Descargando 2322 valores desde 2014-12-24...
+  ronda 1: 2322 pedidos
+  1 valores sin datos; se vuelven a pedir (ronda 2)
+  ronda 2: 1 pedidos
+  1 valores sin datos; se vuelven a pedir (ronda 3)
+  ronda 3: 1 pedidos
+  ronda 1: 14 pedidos
+  Sin datos (1): ROG.SW
+Información externa de 149 acciones...
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 7231.62it/s]
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: 0AAR.IL"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: 0ABF.IL"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: 0SKN.IL"}}}
+006110.KS: No earnings dates found, symbol may be delisted
+007340.KS: No earnings dates found, symbol may be delisted
+457190.KS: No earnings dates found, symbol may be delisted
+4DX.AX: No earnings dates found, symbol may be delisted
+ADV.MI: No earnings dates found, symbol may be delisted
+CY4.MI: No earnings dates found, symbol may be delisted
+ESPE.MI: No earnings dates found, symbol may be delisted
+FAE.MI: No earnings dates found, symbol may be delisted
+GF.MI: No earnings dates found, symbol may be delisted
+LDB.MI: No earnings dates found, symbol may be delisted
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: CVO.TO"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: RBY.TO"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: YUBCF"}}}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  noticias nuevas: 65
+  información externa en 284 s
+pares_largo_corto: 2 día(s) procesados hasta 2026-12-23
+pares_solo_largo: 2 día(s) procesados hasta 2026-12-23
+pequenas_azar: 2 día(s) procesados hasta 2026-12-23
+momentum_pequenas: 2 día(s) procesados hasta 2026-12-23
+maximo_52s: 2 día(s) procesados hasta 2026-12-23
+puntuacion_fija: 2 día(s) procesados hasta 2026-12-23
+puntuacion_tamano: 2 día(s) procesados hasta 2026-12-23
+kronos_prevision: 2 día(s) procesados hasta 2026-12-23
+momentum: 2 día(s) procesados hasta 2026-12-23
+momentum_semaforo: 2 día(s) procesados hasta 2026-12-23
+momentum_reserva: 2 día(s) procesados hasta 2026-12-23
+tendencia_200: 2 día(s) procesados hasta 2026-12-23
+rebote: 2 día(s) procesados hasta 2026-12-23
+baja_volatilidad: 2 día(s) procesados hasta 2026-12-23
+azar_grandes: 2 día(s) procesados hasta 2026-12-23
+momentum_amplio: 2 día(s) procesados hasta 2026-12-23
+momentum_semaforo_amplio: 2 día(s) procesados hasta 2026-12-23
+momentum_reserva_amplio: 2 día(s) procesados hasta 2026-12-23
+puntuacion_fija_amplio: 2 día(s) procesados hasta 2026-12-23
+momentum_externa_amplio: 2 día(s) procesados hasta 2026-12-23
+puntuacion_externa_amplio: 2 día(s) procesados hasta 2026-12-23
+puntuacion_sorpresa_amplio: 2 día(s) procesados hasta 2026-12-23
+puntuacion_sorpresa_25_15_amplio: 2 día(s) procesados hasta 2026-12-23
+puntuacion_sorpresa_25_10_amplio: 2 día(s) procesados hasta 2026-12-23
+momentum_analistas_amplio: 2 día(s) procesados hasta 2026-12-23
+azar_amplio: 2 día(s) procesados hasta 2026-12-23
+ref_mundo: 2 día(s) procesados hasta 2026-12-23
+ref_sp500: 2 día(s) procesados hasta 2026-12-23
+ref_mundo_sin_eeuu: 2 día(s) procesados hasta 2026-12-23
+ref_europa: 2 día(s) procesados hasta 2026-12-23
+ref_bono_eeuu: 2 día(s) procesados hasta 2026-12-23
+ref_bono_china: 2 día(s) procesados hasta 2026-12-23
+pequenas_azar_kronos: 2 día(s) procesados hasta 2026-12-23
+momentum_pequenas_kronos: 2 día(s) procesados hasta 2026-12-23
+Kronos cargado: NeoQuasar/Kronos-small
+maximo_52s_kronos: 2 día(s) procesados hasta 2026-12-23
+momentum_kronos: 2 día(s) procesados hasta 2026-12-23
+tendencia_200_kronos: 2 día(s) procesados hasta 2026-12-23
+rebote_kronos: 2 día(s) procesados hasta 2026-12-23
+baja_volatilidad_kronos: 2 día(s) procesados hasta 2026-12-23
+azar_grandes_kronos: 2 día(s) procesados hasta 2026-12-23
+  AVISO: cambios_analistas.csv: sin datos nuevos desde 2026-12-09; el filtro que los usa no ve lo más reciente
+Kronos: 65 previsiones guardadas
