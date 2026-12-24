@@ -40,6 +40,33 @@ class Pertenencia:
         return self._dia[1]
 
 
+def sin_repetidas(df):
+    """Deja una sola cotización por empresa, la de su bolsa principal, y quita las plataformas secundarias
+    (.IL, .XC, .AQ), donde casi no hay negociación y los precios de Yahoo son incoherentes."""
+    import re
+    suf = df.ticker.map(lambda t: t.rsplit(".", 1)[1] if "." in t else "US")
+    df = df[~suf.isin({"IL", "XC", "AQ"})].copy()
+    quitar = {"inc", "incorporated", "corp", "corporation", "ltd", "limited", "plc", "co", "company", "sa", "ag", "se",
+              "nv", "ab", "asa", "oyj", "spa", "uab", "holding", "holdings", "group", "grp", "the", "ord", "or", "shs", "sh", "usd"}
+
+    def clave(n):
+        n = re.sub(r"(?<=\w)\.(?=\w\b)", "", str(n).lower())  # n.v. -> nv
+        ws = [w for w in re.findall(r"[a-z0-9]+", n) if w not in quitar and len(w) > 1]
+        return " ".join(ws[:3])
+
+    def orden(t):
+        s = t.rsplit(".", 1)[1] if "." in t else "US"
+        if s == "US":
+            return 3 if len(t) == 5 and t[-1] in "FY" else 0  # cinco letras acabadas en F o Y: OTC de una extranjera
+        return {"F": 5, "MU": 5, "SG": 5, "HM": 5, "BE": 5, "DU": 5, "NE": 4, "DE": 2}.get(s, 1)
+
+    df["_c"] = df.nombre.map(clave)
+    df["_o"] = df.ticker.map(orden)
+    df = df.sort_values("_o", kind="stable")
+    df = df[(df._c == "") | ~df._c.duplicated()]
+    return df.sort_index().drop(columns=["_c", "_o"])
+
+
 def buscar_pequenas():
     """Usa el buscador de acciones de Yahoo para hacer la lista de empresas pequeñas."""
     import yfinance as yf
@@ -75,6 +102,8 @@ def buscar_pequenas():
             if obtenidas >= cfg["max_por_region"]:
                 break
     df = pd.DataFrame(filas).drop_duplicates("ticker") if filas else pd.DataFrame()
+    if len(df):
+        df = sin_repetidas(df.reset_index(drop=True))
     vieja = pd.read_csv(F_PEQUENAS) if os.path.exists(F_PEQUENAS) else pd.DataFrame()
     if len(df) and len(df) >= 0.5 * len(vieja):  # con menos de la mitad, el buscador ha fallado a medias
         # las que salen se guardan aparte: puede haber posiciones abiertas y hace falta su moneda y su nombre

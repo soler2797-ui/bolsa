@@ -105,6 +105,23 @@ def _palabras_nombre(nombre):
     return ws[:2]
 
 
+# Bancos que publican recomendaciones: sus titulares como analistas hablan de otras empresas o del mercado
+BANCOS_ANALISTAS = {"0005.HK", "HSBA.L", "JPM", "GS", "MS", "C", "BAC", "WFC", "SCHW", "RJF", "JEF", "BARC.L", "STAN.L",
+                    "UBSG.SW", "DBK.DE", "BNP.PA", "GLE.PA", "ACA.PA", "INGA.AS", "KBC.BR", "SAN.MC", "BBVA.MC",
+                    "RY.TO", "BMO.TO", "TD.TO", "BNS.TO", "CM.TO", "NA.TO", "8604.T", "8411.T", "8306.T", "8316.T",
+                    "MQG.AX", "SEB-A.ST", "DNB.OL", "DANSKE.CO", "NDA-FI.HE"}
+
+
+def como_analista(t, titulo):
+    """True si el titular cuenta lo que opina el banco sobre otros, no algo que le pasa al banco."""
+    if t not in BANCOS_ANALISTAS:
+        return False
+    s = str(titulo).lower()
+    if re.search(r"\b(upgraded|downgraded) (to|by|at)\b", s):
+        return False  # la recomendación es sobre el propio banco
+    return bool(re.search(r"\b(up|down)grade[sd]?\b|price target|initiates|coverage|s&p 500|stocks? to buy|stock picks", s))
+
+
 def noticias(tickers, nombres, ruta):
     import yfinance as yf
     filas = []
@@ -122,6 +139,8 @@ def noticias(tickers, nombres, ruta):
             texto = f"{titulo}. {resumen}".lower()
             if claves and not any(re.search(rf"\b{re.escape(k)}\b", texto) for k in claves):
                 continue  # Yahoo mezcla noticias de otras empresas: solo las que nombran a la acción
+            if como_analista(t, titulo):
+                continue
             fecha = c.get("pubDate") or c.get("providerPublishTime")
             filas.append(dict(id=c.get("id") or it.get("uuid"), ticker=t, fecha=str(fecha)[:19],
                               titulo=titulo[:300], fuente=(c.get("provider") or {}).get("displayName", "")))

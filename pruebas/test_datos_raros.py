@@ -104,4 +104,18 @@ assert cobertura([(11, "E")]) == 11 and cobertura([(11, "U")]) == 11      # falt
 assert cobertura([(9, "E")]) == 12                                         # festivo pasado
 assert cobertura([(10, "E"), (11, "E")]) == 10                             # festivo y último día sin datos
 assert cobertura([(11, "J")]) == 12                                        # Asia cerrada: no bloquea
+
+# cierre parado fuera del rango del día
+m = mercado([13.04] * 3)
+x = pd.DataFrame({"A.MC": [14.7, 14.8, 14.9]}, index=m.fechas)
+m = Mercado(dict(open=x, high=x + 0.1, low=x, close=x * 0 + 13.04, volume=x, div=x * 0, split=x * 0), pd.DataFrame())
+assert list(m.close["A.MC"]) == [14.7, 14.8, 14.9]
+
+# una empresa, una cotización; y titulares de un banco como analista
+from bolsa.externos import como_analista  # noqa: E402
+from bolsa.universos import sin_repetidas  # noqa: E402
+p = pd.DataFrame(dict(ticker=["ICOS.MI", "0AAR.IL", "CRCT", "398.F", "ARIS.MI"],
+                      nombre=["INTERCOS", "INTERCOS SPA", "Cricut, Inc.", "Cricut Inc.   R", "ARISTON HOLDING"]))
+assert list(sin_repetidas(p).ticker) == ["ICOS.MI", "CRCT", "ARIS.MI"]
+assert como_analista("0005.HK", "HSBC upgrades AstraZeneca") and not como_analista("0005.HK", "HSBC upgraded to Buy")
 print("Todo bien")

@@ -178,6 +178,10 @@ class Mercado:
         self.high = crudo["high"] * conv
         self.low = crudo["low"] * conv
         self.close = close * conv
+        # en valores poco líquidos Yahoo deja a veces el cierre parado fuera del rango del día: se lleva al rango
+        # (con un 1 % de margen, para no tocar redondeos)
+        fuera = (self.close < self.low * 0.99) | (self.close > self.high * 1.01)
+        self.close = self.close.where(~fuera, self.close.clip(lower=self.low, upper=self.high))
         self.volume = crudo.get("volume", pd.DataFrame(0, index=fechas, columns=close.columns))
         div = crudo.get("div")
         self.div = (div.fillna(0) * conv) if div is not None else pd.DataFrame(0.0, index=fechas, columns=close.columns)

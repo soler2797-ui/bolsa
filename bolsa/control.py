@@ -76,7 +76,7 @@ def revisar(estados, m, fechas, carpeta_estado, previos=()):
         ult = pd.to_datetime(pd.read_csv(ruta, dtype=str).fecha.str[:10], errors="coerce").max()
         if pd.isna(ult) or (fechas[-1] - ult).days > dias:
             avisos.append(f"{f}: sin datos nuevos desde {'' if pd.isna(ult) else ult.date()}; "
-                          "las estrategias que lo usan corren sin ese filtro")
+                          "el filtro que los usa no ve lo más reciente")
     for a in avisos:
         print(f"  AVISO: {a}")
     return avisos
