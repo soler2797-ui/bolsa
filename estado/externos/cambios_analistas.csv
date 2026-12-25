@@ -13589,6 +13589,10 @@ ADBE|2026-09-03 13:16:13|Barclays,ADBE,2026-09-03 13:16:13,Barclays,main,Equal-W
 ADBE|2026-09-02 12:52:48|RBC Capital,ADBE,2026-09-02 12:52:48,RBC Capital,main,Outperform,Outperform
 ADBE|2026-09-01 18:58:55|Citigroup,ADBE,2026-09-01 18:58:55,Citigroup,main,Neutral,Neutral
 ADBE|2026-08-31 14:15:46|Jefferies,ADBE,2026-08-31 14:15:46,Jefferies,main,Hold,Hold
+AVGO|2026-08-26 12:50:52|RBC Capital,AVGO,2026-08-26 12:50:52,RBC Capital,reit,Sector Perform,Sector Perform
+DELL|2026-08-26 12:53:16|UBS,DELL,2026-08-26 12:53:16,UBS,main,Neutral,Neutral
+NKE|2026-08-26 13:59:41|Truist Securities,NKE,2026-08-26 13:59:41,Truist Securities,down,Buy,Hold
+PANW|2026-08-26 10:04:50|BTIG,PANW,2026-08-26 10:04:50,BTIG,reit,Buy,Buy
 AGL|2026-11-11 13:33:15|StoneX,AGL,2026-11-11 13:33:15,StoneX,main,Buy,Buy
 AGL|2026-11-05 14:01:27|Evercore ISI Group,AGL,2026-11-05 14:01:27,Evercore ISI Group,main,In-Line,In-Line
 AGL|2026-09-15 12:02:52|Bernstein,AGL,2026-09-15 12:02:52,Bernstein,up,Market Perform,Outperform
@@ -13660,7 +13664,6 @@ AVGO|2026-09-03 12:53:35|Keybanc,AVGO,2026-09-03 12:53:35,Keybanc,reit,Overweigh
 AVGO|2026-09-03 11:59:17|Rosenblatt,AVGO,2026-09-03 11:59:17,Rosenblatt,main,Buy,Buy
 AVGO|2026-09-03 11:54:34|BMO Capital,AVGO,2026-09-03 11:54:34,BMO Capital,main,Outperform,Outperform
 AVGO|2026-09-03 11:26:15|Cantor Fitzgerald,AVGO,2026-09-03 11:26:15,Cantor Fitzgerald,main,Overweight,Overweight
-AVGO|2026-08-26 12:50:52|RBC Capital,AVGO,2026-08-26 12:50:52,RBC Capital,reit,Sector Perform,Sector Perform
 BA|2026-10-29 21:53:18|Bernstein,BA,2026-10-29 21:53:18,Bernstein,main,Outperform,Outperform
 BA|2026-10-28 22:14:02|Jefferies,BA,2026-10-28 22:14:02,Jefferies,main,Buy,Buy
 BA|2026-10-28 21:15:48|UBS,BA,2026-10-28 21:15:48,UBS,main,Buy,Buy
@@ -13784,7 +13787,6 @@ DELL|2026-09-02 11:59:18|Morgan Stanley,DELL,2026-09-02 11:59:18,Morgan Stanley,
 DELL|2026-09-02 11:30:40|B of A Securities,DELL,2026-09-02 11:30:40,B of A Securities,main,Buy,Buy
 DELL|2026-09-01 17:58:11|Deutsche Bank,DELL,2026-09-01 17:58:11,Deutsche Bank,init,Buy,Hold
 DELL|2026-08-31 10:33:34|B of A Securities,DELL,2026-08-31 10:33:34,B of A Securities,main,Buy,Buy
-DELL|2026-08-26 12:53:16|UBS,DELL,2026-08-26 12:53:16,UBS,main,Neutral,Neutral
 DIS|2026-10-16 20:35:59|Citigroup,DIS,2026-10-16 20:35:59,Citigroup,main,Buy,Buy
 DIS|2026-10-09 11:36:40|Needham,DIS,2026-10-09 11:36:40,Needham,reit,Buy,Buy
 DIS|2026-10-05 17:26:23|Raymond James,DIS,2026-10-05 17:26:23,Raymond James,main,Outperform,Outperform
@@ -14068,7 +14070,6 @@ NKE|2026-09-15 18:40:58|Telsey Advisory Group,NKE,2026-09-15 18:40:58,Telsey Adv
 NKE|2026-09-14 17:31:00|Baird,NKE,2026-09-14 17:31:00,Baird,down,Outperform,Neutral
 NKE|2026-09-14 13:41:55|Citigroup,NKE,2026-09-14 13:41:55,Citigroup,main,Neutral,Neutral
 NKE|2026-09-09 12:54:54|BMO Capital,NKE,2026-09-09 12:54:54,BMO Capital,init,,Underperform
-NKE|2026-08-26 13:59:41|Truist Securities,NKE,2026-08-26 13:59:41,Truist Securities,down,Buy,Hold
 NVDA|2026-11-12 18:17:25|Melius Research,NVDA,2026-11-12 18:17:25,Melius Research,down,Buy,Hold
 NVDA|2026-11-12 18:13:07|DA Davidson,NVDA,2026-11-12 18:13:07,DA Davidson,main,Buy,Buy
 NVDA|2026-11-12 17:52:20|Craig-Hallum,NVDA,2026-11-12 17:52:20,Craig-Hallum,down,Buy,Hold
@@ -14220,7 +14221,6 @@ PANW|2026-09-02 11:04:08|Cantor Fitzgerald,PANW,2026-09-02 11:04:08,Cantor Fitzg
 PANW|2026-09-02 09:51:53|BTIG,PANW,2026-09-02 09:51:53,BTIG,main,Buy,Buy
 PANW|2026-08-31 19:54:26|Scotiabank,PANW,2026-08-31 19:54:26,Scotiabank,main,Sector Outperform,Sector Outperform
 PANW|2026-08-28 14:19:17|Jefferies,PANW,2026-08-28 14:19:17,Jefferies,main,Buy,Buy
-PANW|2026-08-26 10:04:50|BTIG,PANW,2026-08-26 10:04:50,BTIG,reit,Buy,Buy
 PFE|2026-11-07 00:12:17|Freedom Broker,PFE,2026-11-07 00:12:17,Freedom Broker,main,Buy,Buy
 PFE|2026-11-05 15:56:39|Guggenheim,PFE,2026-11-05 15:56:39,Guggenheim,main,Buy,Buy
 PFE|2026-11-04 23:06:23|UBS,PFE,2026-11-04 23:06:23,UBS,main,Neutral,Neutral
